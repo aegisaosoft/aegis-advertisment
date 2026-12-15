@@ -81,7 +81,7 @@ LANGS['uk'] = dict(
 
 # ----------------------------------------------------------------------------------------------- uz
 LANGS['uz'] = dict(
-    title="Yo'l to'lovi bildirishnomasi yoki jarimani ijarachiga o'tkazing",
+    title="Yo'l to'lovi yoki jarimani ijarachiga o'tkazing",
     sub="Portal organga xat yozadi — siz imzolab yuborasiz, ijarachining kartasidan pul yechilmaydi",
     lines=[
         dict(text="AQShning ko'p shtatlarida yo'l to'lovi bildirishnomasi yoki jarimani ijarachiga o'tkazish "
