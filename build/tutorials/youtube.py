@@ -92,6 +92,20 @@ Portal: owner.myeztoll.com""",
 }
 
 
+# The other languages (youtube_langs.py) slot into the same tables.
+from youtube_langs import META as _META
+for _l, _m in _META.items():
+    BLURB[_l] = _m['blurb']
+    PARTNER_BLURB[_l] = _m.get('partner_blurb', _m['blurb'])
+    FOOTER[_l] = _m['footer']
+    TAGS[_l] = _m['tags']
+    SERIES_NAME[_l] = _m['series']
+    PARTNER_NAME[_l] = _m['partner']
+    PLAYLIST[_l] = {'title': _m['playlist_title'], 'language': _m['language'],
+                    'description': _m['playlist_description']}
+ALL_LANGS = ['en', 'es'] + list(_META)
+
+
 def clock(seconds):
     m, s = divmod(int(seconds), 60)
     h, m = divmod(m, 60)
@@ -122,7 +136,7 @@ def chapters(film, lang):
 
 
 def main(argv):
-    langs = [a for a in argv if a in ('en', 'es')] or ['en', 'es']
+    langs = [a for a in argv if a in ALL_LANGS] or ALL_LANGS
     # publish.py uploads from mp4/upload-queue.json; it is written here from the same data as the
     # .md files, so the descriptions and chapters it uploads are always the current ones.
     qpath = os.path.join(HERE, 'mp4', 'upload-queue.json')
@@ -164,7 +178,9 @@ def main(argv):
                       (name, name, clock(film['total'])), '',
                       '**Title**', '', '```', title, '```', '',
                       '**Description**', '', '```']
-            blurb = getattr(ep, 'blurb', None) or (PARTNER_BLURB if ep.audience == 'partner' else BLURB)
+            blurb = getattr(ep, 'blurb', None) or {}
+            if lang not in blurb:
+                blurb = PARTNER_BLURB if ep.audience == 'partner' else BLURB
             body = ['%s' % ep.sub[lang], '', blurb[lang], '']
             marks = chapters(film, lang)
             if len(marks) >= 3:

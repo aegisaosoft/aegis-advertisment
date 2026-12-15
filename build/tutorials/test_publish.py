@@ -85,8 +85,10 @@ def test_every_youtube_title_fits_the_100_character_limit():
     import episodes
     import youtube
     for ep in episodes.SERIES:
-        for lang in ('en', 'es'):
-            title = '%s — %d. %s' % (youtube.SERIES_NAME[lang], ep.num, ep.title[lang])
+        # The name youtube.py puts in front: a partner episode goes out under the partner guide's name.
+        series = youtube.PARTNER_NAME if ep.audience == 'partner' else youtube.SERIES_NAME
+        for lang in ep.langs:
+            title = '%s — %d. %s' % (series[lang], ep.num, ep.title[lang])
             assert len(title) <= 100, (ep.num, lang, len(title))
 
 
@@ -380,3 +382,22 @@ def test_drop_from_groups_removes_the_old_video_from_its_topic_playlists(monkeyp
     publish.drop_from_groups(YT(), {'num': 46, 'lang': 'en'}, 'GONE')   # not in the playlist: nothing
     publish.drop_from_groups(YT(), {'num': 46, 'lang': 'es'}, 'OLD46')  # no Spanish id recorded: nothing
     assert deleted == []
+
+
+def test_lead_films_rank_before_episode_one(tmp_path, monkeypatch):
+    import json as _json
+    d = tmp_path / 'mp4' / 'combined'
+    d.mkdir(parents=True)
+    (d / 'published.json').write_text(_json.dumps({
+        'myeztoll-get-started-owner-en': {'videoId': 'O'}, 'myeztoll-get-started-owner-es': {'videoId': 'o'},
+        'myeztoll-get-started-turo-en': {'videoId': 'T'}}), encoding='utf-8')
+    monkeypatch.setattr(publish, 'HERE', str(tmp_path))
+    rank = {'a': 34, 'b': 35}
+    rank.update(publish.lead_films('en'))
+    assert publish.playlist_moves(['a', 'b', 'T', 'O'], rank) == [('O', 0), ('T', 1)]
+
+
+def test_only_keeps_the_named_episodes():
+    import publish
+    q = {'myeztoll-tutorial-59-x-hy': 1, 'myeztoll-tutorial-63-add-driver-en': 2, 'myeztoll-tutorial-64-hq-own-keys-es': 3}
+    assert publish.only(q, ['-63-', '-64-']) == {'myeztoll-tutorial-63-add-driver-en': 2, 'myeztoll-tutorial-64-hq-own-keys-es': 3}

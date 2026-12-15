@@ -29,6 +29,11 @@ import series_r
 import series_s
 import series_t
 import series_u
+import series_v
+import series_w
+import series_x
+import series_y
+import series_z
 
 SERIES = [
     series_a.EP01, series_a.EP02,                   # find your way around, set the rules
@@ -53,6 +58,11 @@ SERIES = [
     series_s.EP55, series_s.EP56,                 # integrations: FleetBold, Fleetwire
     series_t.EP57,                                # new 07.11: a ticket that came by mail
     series_u.EP58,                                # new 19.11: transfer a notice to the renter
+    series_v.EP59,                                # new 01.12: Booking Info actions, booking insurance
+    series_w.EP60,                                # new 08.12: Turo bookings, charge by hand or send an invoice
+    series_x.EP61,                                # new 10.12: paper toll statements and bills
+    series_y.EP62,                                # new 10.12: Turo earnings CSV + toll invoice for Turo
+    series_z.EP63, series_z.EP64,                 # new 11.12: add a driver yourself; HQ with your own keys
 ]
 
 BY_NUM = dict((e.num, e) for e in SERIES)

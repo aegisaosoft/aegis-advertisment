@@ -70,6 +70,9 @@ WATCH = {
     'hq-p-60-tolls':           ('ep30 Tolls - plate / transponder',       (.18, .30, .95, .88)),
     'hq-p-62-charges':         ('ep30 Charges - plate rows',              (.18, .25, .95, .88)),
     'hq-p-90-drivers':         ('ep29 Drivers - name / phone / email',    (.18, .30, .95, .88)),
+    # Episode 60 (capture-turo-manual.js): demo renter / plates, the rest of the list must stay blurred.
+    'tm-01-row-menu':          ('Turo booking list - renter / phone / menu',  (.18, .20, .98, .95)),
+    'tm-05-violations':        ('Turo violations - plate / address',      (.18, .20, .98, .95)),
 }
 
 HERE = os.path.dirname(os.path.abspath(__file__))

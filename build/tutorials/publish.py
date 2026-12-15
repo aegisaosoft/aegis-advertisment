@@ -6,6 +6,7 @@
     python publish.py --adopt      # match videos already on the channel to the queue
     python publish.py              # publish everything still pending
     python publish.py --limit 5    # ... or just the next five
+    python publish.py --only -63- -64-   # ... or only these episodes
     python publish.py --replace <key> [<key> ...]   # re-upload a corrected episode in place
     python publish.py --refresh <tag>               # new episodes, then re-upload all the rest
     python publish.py --purge-replaced [--yes]      # delete superseded private versions (a person runs this)
@@ -147,16 +148,18 @@ GROUPS = {
     # lot, Tesla for Business, and Supercharger rebilling. 49 is for partners/admins (public), the rest
     # are owner episodes.
     'integrations': {
-        'episodes': [55, 56],
+        'episodes': [55, 56, 64],
         'privacy': 'public',
         'title': {'en': 'Integrations — MyEZToll Owner Portal',
                   'es': 'Integraciones — Portal del Propietario MyEZToll'},
         'description': {
             'en': 'MyEZToll with the tools you already use. Connect FleetBold to find tolls from the GPS you '
-                  'already have, and let Fleetwire bill tolls and violations on your renter\'s invoice.\n\n'
+                  'already have, let Fleetwire bill tolls and violations on your renter\'s invoice, and connect HQ Rental '
+                  'Software yourself with your own two keys.\n\n'
                   'Portal: owner.myeztoll.com',
             'es': 'MyEZToll con las herramientas que ya usa. Conecte FleetBold para encontrar peajes con el GPS '
-                  'que ya tiene, y deje que Fleetwire cobre peajes y multas en la factura de su arrendatario.\n\n'
+                  'que ya tiene, deje que Fleetwire cobre peajes y multas en la factura de su arrendatario, y conecte HQ '
+                  'Rental Software usted mismo con sus dos claves.\n\n'
                   'Portal: owner.myeztoll.com',
         },
     },
@@ -194,6 +197,14 @@ TAGS = {
            'gestión de peajes', 'flota de alquiler', 'peajes', 'carsharing',
            'anfitrión turo', 'dueño de flota', 'tutorial'],
 }
+
+
+# The other languages (youtube_langs.py): their YouTube code and tags. Each gets its own series
+# playlist, created by series_playlist() the first time one of its videos is published.
+from youtube_langs import META as _META
+for _l, _m in _META.items():
+    LANG[_l] = _m['yt']
+    TAGS[_l] = _m['tags']
 
 
 # ---------------------------------------------------------------- state
@@ -382,9 +393,35 @@ def upload_caption(yt, video_id, key, lang):
     return False
 
 
+def series_playlist(yt, lang):
+    """The series playlist of a language: English and Spanish are fixed, the others are created
+    on first use (playlists.insert, 50 units) and remembered in mp4/playlists.json under "series"."""
+    if lang in PLAYLIST:
+        return PLAYLIST[lang]
+    ids = group_ids()
+    pl = ids.get('series', {}).get(lang)
+    if pl:
+        return pl
+    m = _META[lang]
+    res = call(yt.playlists().insert(part='snippet,status', body={
+        'snippet': {'title': m['playlist_title'], 'description': m['playlist_description'],
+                    'defaultLanguage': LANG[lang]},
+        'status': {'privacyStatus': 'public'}}))
+    ids.setdefault('series', {})[lang] = res['id']
+    io.open(GROUPS_FILE, 'w', encoding='utf-8').write(
+        json.dumps(ids, ensure_ascii=False, indent=1, sort_keys=True))
+    print('  created the %s series playlist: %s' % (lang, res['id']))
+    return res['id']
+
+
+def series_playlists():
+    """(lang, playlistId) for every series playlist that exists."""
+    return list(PLAYLIST.items()) + list(group_ids().get('series', {}).items())
+
+
 def add_to_playlist(yt, video_id, lang, playlist_id=None):
     call(yt.playlistItems().insert(part='snippet', body={
-        'snippet': {'playlistId': playlist_id or PLAYLIST[lang],
+        'snippet': {'playlistId': playlist_id or series_playlist(yt, lang),
                     'resourceId': {'kind': 'youtube#video', 'videoId': video_id}}}))
 
 
@@ -516,6 +553,8 @@ def run(yt, queue, state, limit):
     for key in order():
         if limit is not None and done >= limit:
             break
+        if key not in queue:      # --only: a narrowed queue
+            continue
         entry = queue[key]
         st = state.setdefault(key, {})
         try:
@@ -720,10 +759,21 @@ def playlist_moves(current, rank):
     return moves
 
 
+def lead_films(lang):
+    """The stitched "Get Started" films (publish_combined.py) rank before episode 1, in the order uploaded,
+    so a sort keeps them on top of the topic playlist instead of pushing them after the series."""
+    path = os.path.join(HERE, 'mp4', 'combined', 'published.json')
+    films = load(path, {})
+    keys = [k for k in films if k.endswith('-' + lang) and films[k].get('videoId')]
+    return {films[k]['videoId']: -len(keys) + i for i, k in enumerate(keys)}
+
+
 def sort_playlists(yt, state):
     """Put every playlist — the two series ones and the topic ones — in episode order."""
-    lists = list(PLAYLIST.items())
+    lists = series_playlists()
     for g, per_lang in group_ids().items():
+        if g == 'series':
+            continue
         lists += [(lang, pl) for lang, pl in per_lang.items()]
     for lang, pl in lists:
         items = []
@@ -734,7 +784,9 @@ def sort_playlists(yt, state):
             req = yt.playlistItems().list_next(req, res)
         items.sort(key=lambda it: it['snippet']['position'])
         by_vid = {it['snippet']['resourceId']['videoId']: it for it in items}
-        moves = playlist_moves(list(by_vid), episode_of(state, lang))
+        rank = episode_of(state, lang)
+        rank.update(lead_films(lang))
+        moves = playlist_moves(list(by_vid), rank)
         print('  %s: %d videos, %d to move' % (lang, len(items), len(moves)))
         for vid, pos in moves:
             it = by_vid[vid]
@@ -784,7 +836,7 @@ def replace(yt, queue, state, keys):
         st = begin_replace(state, key)
         save_state(state)
         old = st['replaces']
-        pl = PLAYLIST[entry['lang']]
+        pl = series_playlist(yt, entry['lang'])
         try:
             if not st.get('videoId'):
                 print('  %s  (%.1f MB) replacing %s' % (
@@ -883,8 +935,18 @@ def main(argv):
     limit = None
     if '--limit' in argv:
         limit = int(argv[argv.index('--limit') + 1])
+    if '--only' in argv:
+        # Publish only the queue entries whose key contains one of these (e.g. --only -63- -64-), leaving the
+        # rest of the queue (other episodes, other languages) for another run.
+        want = [a for a in argv[argv.index('--only') + 1:] if not a.startswith('--')]
+        queue = only(queue, want)
     run(yt, queue, state, limit)
     keep_order(yt, state)
+
+
+def only(queue, want):
+    """The queue entries whose key contains any of `want`."""
+    return {k: v for k, v in queue.items() if any(w in k for w in want)}
 
 
 if __name__ == '__main__':
