@@ -24,6 +24,7 @@ EPISODES = {
                  label='Dil'),
             dict(text='Yanında Yardım. Hangi sayfada olduğunuzu bilir ve ürün hakkında genel değil, o sayfa '
                       'hakkında yanıt verir.', label='Yardım'),
+            {'text': 'Logonun yanında mikrofon. Basın ve ne istediğinizi söyleyin; sayfa açılır. Nasıl olduğunu altmış beşinci bölüm gösteriyor.', 'label': 'Sesli komut'},
             dict(text='Sol üstte de şirketinizin adı. Bu, göründüğünden daha önemlidir.',
                  label='Kimin adına çalışıyorsunuz'),
             'Yöneticiyseniz ya da ortaksanız, erişiminiz olan herhangi bir sahip adına çalışabilirsiniz. O zaman '
@@ -153,8 +154,7 @@ EPISODES = {
             'İki sütun zorunludur: plaka numarası ve plaka ili. Bu ikisi birlikte aracı geçiş kurumuna tanıtır. '
             'İl bilgisi olmayan bir dosya sonradan tek işlemle tamamlanabilir.',
             'Bir iki araç için elle eklemek daha hızlı. Araç Ekle.',
-            dict(text='Üç sekme: Temel Bilgiler, Fiyatlandırma, Konum. Herhangi birinden kaydedebilirsiniz; diğer '
-                      'ikisi sonra doldurulabilir.', label='Yeni Araç Ekle'),
+            dict(text='Dört sekme: Temel Bilgiler, Fiyatlandırma, Konum ve Fotoğraflar. Şimdi ilkini doldurun, diğerleri bekleyebilir. Fotoğraflar araç kaydedildikten sonra eklenir.', label='Yeni Araç Ekle'),
             'Başlık ve açıklama kiracının okuduğu kısımdır. Başlık zorunludur ve bu aracın diğer tüm ekranlarda '
             'taşıyacağı addır.',
             dict(text='İki onay kutusu aracın görünüp görünmeyeceğini belirler. İlanı yayınla onu vitrininize koyar; '
@@ -162,8 +162,7 @@ EPISODES = {
             dict(text='Geçiş Ücreti Sistemleri, bu aracın faturalanıp faturalanamayacağını belirleyen satırdır. '
                       'Ekle ona bir kurum bağlar. Buradaki boş liste, bir geçiş ücretinin tahsil edilecek kimse '
                       'olmadan gelmesinin en yaygın nedenidir.', label='Geçiş Ücreti Sistemleri'),
-            dict(text='Sonra Araç Bilgileri. Tür, ülke, marka, model, yıl, renkler: çoğu, ikinci bölümde '
-                      'belirlediğiniz varsayılanlardan zaten doldurulmuştur.', label='Araç Bilgileri'),
+            dict(text='Sonra Araç Bilgileri. Tür, marka, model, yıl, renkler. Bir de aks sayısı: binek araç için iki. Kamyonlar ve karavanlar geçiş ücretini aks sayısına göre öder.', label='Araç Bilgileri'),
             'Plaka Numarası ve Plaka İli. Formdaki her şeyden önemli bu ikisi: ili yanlış girerseniz kurum bu '
             'aracı asla eşleştiremez.',
             'VIN ve GPS Takip Cihazı IMEI isteğe bağlıdır. Ama IMEI takip cihazını bu araca bağlar; takip cihazı '

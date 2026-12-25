@@ -22,6 +22,7 @@ EPISODES = {
             dict(text="Uning yonida Yordam. U qaysi sahifadaligingizni biladi va umuman mahsulot haqida emas, "
                       "aynan shu sahifa haqida javob beradi.",
                  label="Yordam"),
+            {'text': 'Logotip yonida mikrofon. Uni bosing va nima kerakligini ayting, sahifa ochiladi. Qanday ishlashini oltmish beshinchi qism ko‘rsatadi.', 'label': 'Ovozli buyruq'},
             dict(text="Yuqori chapda esa kompaniyangiz nomi. Bu ko'rinishidan ko'ra muhimroq.",
                  label="Kim sifatida ishlayapsiz"),
             "Agar siz administrator yoki hamkor bo'lsangiz, ruxsatingiz bor istalgan ega sifatida ishlay olasiz. "
@@ -174,8 +175,7 @@ EPISODES = {
             "Ikki ustun majburiy: davlat raqami va raqam shtati. Ikkalasi birga avtomobilni agentlikka tanitadi. "
             "Shtati yo'q faylni keyin bitta amal bilan to'ldirish mumkin.",
             "Bir-ikkita mashina uchun qo'lda tezroq. Avtomobil qo'shish.",
-            dict(text="Uchta yorliq: Asosiy ma'lumot, Narxlash, Joylashuv. Istalganidan saqlashingiz mumkin, qolgan "
-                      "ikkitasini keyin to'ldirasiz.",
+            dict(text="To'rtta yorliq: Asosiy ma'lumot, Narxlash, Joylashuv va Rasmlar. Hozir birinchisini to'ldiring, qolganlari kutib turadi. Rasmlar mashina saqlangandan keyin qo'shiladi.",
                  label="Yangi transport vositasini qo'shish"),
             "Sarlavha va Tavsifni ijarachi o'qiydi. Sarlavha majburiy, bu mashina boshqa har bir ekranda shu nom "
             "bilan ko'rinadi.",
@@ -186,8 +186,7 @@ EPISODES = {
                       "Qo'shish unga agentlik biriktiradi. Bu yerdagi bo'sh ro'yxat — yo'l to'lovi undiradigan odamsiz "
                       "kelishining eng ko'p sababi.",
                  label="Yo'l to'lovi tizimlari"),
-            dict(text="Keyin Transport ma'lumotlari. Tur, mamlakat, marka, model, yil, ranglar — ularning ko'pi ikkinchi "
-                      "qismda o'rnatgan standartlaringizdan allaqachon to'ldirilgan.",
+            dict(text="Keyin Transport ma'lumotlari. Tur, marka, model, yil, ranglar. Va o'qlar soni: yengil mashina uchun ikkita. Yuk mashinalari va avtouylar yo'l haqini o'qlar soniga qarab to'laydi.",
                  label="Transport ma'lumotlari"),
             "Davlat raqami va Raqam shtati. Bu ikkisi formadagi hamma narsadan muhimroq: shtat noto'g'ri bo'lsa, "
             "agentlik bu mashinani hech qachon topa olmaydi.",

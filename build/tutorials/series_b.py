@@ -1,6 +1,30 @@
 # -*- coding: utf-8 -*-
 """Episodes 3 to 5 — the toll agencies, the vehicle list, and getting cars into it."""
 from model import B, E
+import series_aa
+
+
+def _down(rings, dy):
+    """A measured label, stretched down over the field under it."""
+    return {k: (x, y, w, round(min(h + dy, 1.0 - y), 4)) for k, (x, y, w, h) in rings.items()} if rings else None
+
+
+AV_IMPORT = series_aa.ring('10-all-vehicles', 'import')
+AV_ADD = series_aa.ring('10-all-vehicles', 'add')
+CF_TABS = series_aa.ring('cf-01-basic', 'basic', 'photos')
+CF_TITLE = series_aa.ring('cf-01-basic', 'title', 'desc')
+CF_LISTED = series_aa.ring('cf-01-basic', 'publish', 'mez')
+CF_TOLL = _down(series_aa.ring('cf-01-basic', 'toll', 'tollAdd'), 0.02)
+CF_ADD = series_aa.ring('cf-01-basic', 'tollAdd')
+CF_SAVE = series_aa.ring('cf-01-basic', 'save')
+CF_AXLES = _down(series_aa.ring('cf-02-vehicle', 'axles'), 0.06)
+CF_PLATE = _down(series_aa.ring('cf-02-vehicle', 'plate', 'state'), 0.045)
+CF_IDS = _down(series_aa.ring('cf-02-vehicle', 'vin', 'imei'), 0.045)
+
+
+def _uz(value):
+    """The Uzbek capture of the Add Toll Account dialog has no dialog in it, so shots/uz holds the English frame."""
+    return {'en': value, 'uz': value}
 
 
 # =============================================================================== 03
@@ -46,30 +70,30 @@ EP03 = E(
              'account with the same agency. The nickname is only for you.',
           es='Elija el proveedor, y póngale un apodo si mantiene más de una cuenta con la '
              'misma agencia. El apodo es solo para usted.',
-          shot='32-settings-add-toll-account', cam=(0.5, 0.40, 1.20),
-          point=(0.42, 0.381), click=1.5,
-          ring=(0.348, 0.363, 0.146, 0.036),
+          shot='32-settings-add-toll-account', cam=_uz((0.5, 0.40, 1.20)),
+          point=_uz((0.42, 0.381)), click=1.5,
+          ring=_uz((0.348, 0.363, 0.146, 0.036)),
           label_en='Add Toll Account', label_es='Añadir cuenta de peaje'),
 
         B(en='Account number, login, password — exactly the ones you use on the agency '
              'site. The account number is optional; some agencies do not use one.',
           es='Número de cuenta, usuario y contraseña: exactamente los que usa en el sitio '
              'de la agencia. El número de cuenta es opcional; algunas agencias no lo usan.',
-          cam=(0.5, 0.53, 1.24),
-          ring=(0.348, 0.499, 0.305, 0.045)),
+          cam=_uz((0.5, 0.53, 1.24)),
+          ring=_uz((0.348, 0.499, 0.305, 0.045))),
 
         B(en='The password is stored encrypted and is never shown back to you, or to '
              'support, in plain text.',
           es='La contraseña se guarda cifrada y nunca se le muestra de vuelta, ni a usted '
              'ni al soporte, en texto claro.',
-          cam=(0.45, 0.62, 1.26),
-          ring=(0.348, 0.610, 0.145, 0.042)),
+          cam=_uz((0.45, 0.62, 1.26)),
+          ring=_uz((0.348, 0.610, 0.145, 0.042))),
 
         B(en='Save, and the account appears as a card.',
           es='Guarde, y la cuenta aparece como una tarjeta.',
-          cam=(0.55, 0.68, 1.24),
-          point=(0.617, 0.694), click=1.0,
-          ring=(0.584, 0.674, 0.068, 0.038)),
+          cam=_uz((0.55, 0.68, 1.24)),
+          point=_uz((0.617, 0.694)), click=1.0,
+          ring=_uz((0.584, 0.674, 0.068, 0.038))),
 
         B(en='Each card carries a row of small icons on the right, and two of them are the '
              'ones you will actually use.',
@@ -240,9 +264,9 @@ EP05 = E(
         B(en='If what you have is a spreadsheet, press Import.',
           es='Si lo que tiene es una hoja de cálculo, pulse Importar.',
           cam=(0.62, 0.16, 1.22),
-          point={'en': (0.565, 0.141), 'es': (0.518, 0.127)}, click=1.1,
-          ring={'en': (0.526, 0.122, 0.074, 0.038),
-                'es': (0.475, 0.109, 0.081, 0.033)}),
+          point=series_aa.more({'en': (0.565, 0.141), 'es': (0.518, 0.127)}, series_aa.mid(AV_IMPORT)), click=1.1,
+          ring=series_aa.more({'en': (0.526, 0.122, 0.074, 0.038),
+                               'es': (0.475, 0.109, 0.081, 0.033)}, AV_IMPORT)),
 
         B(en='Drop the file in. CSV, xlsx and xls all work, and the columns are matched for '
              'you — you are not asked to map anything by hand.',
@@ -264,33 +288,30 @@ EP05 = E(
         B(en='For one or two cars it is quicker by hand. Add Vehicle.',
           es='Para uno o dos coches es más rápido a mano. Añadir vehículo.',
           shot='10-all-vehicles', cam=(0.66, 0.16, 1.22),
-          point={'en': (0.651, 0.141), 'es': (0.616, 0.127)}, click=1.2,
-          ring={'en': (0.604, 0.122, 0.094, 0.038),
-                'es': (0.559, 0.109, 0.111, 0.033)}),
+          point=series_aa.more({'en': (0.651, 0.141), 'es': (0.616, 0.127)}, series_aa.mid(AV_ADD)), click=1.2,
+          ring=series_aa.more({'en': (0.604, 0.122, 0.094, 0.038),
+                               'es': (0.559, 0.109, 0.111, 0.033)}, AV_ADD)),
 
-        B(en='Three tabs: Basic Info, Pricing, Location. You can save from any of them; the '
-             'other two can be filled in later.',
-          es='Tres pestañas: Información básica, Precios y Ubicación. Puede guardar desde '
-             'cualquiera de ellas; las otras dos se pueden rellenar después.',
-          shot='14-add-vehicle-basic', url='/vehicles/new', cam=(0.5, 0.17, 1.16),
-          ring=(0.204, 0.144, 0.226, 0.035),
-          label_en='Add New Vehicle', label_es='Añadir vehículo nuevo'),
+        # Reshot 24.12.2026 (cf-*, capture-dec-features.js): the Photos tab, the number of axles, no Country here.
+        B(en='Four tabs: Basic Info, Pricing, Location, and Photos. Fill in the first one now; the '
+             'others can wait. Photos are added after the car is saved.',
+          es='Cuatro pestañas: Información básica, Precios, Ubicación y Fotos. Rellene ahora la '
+             'primera; las demás pueden esperar. Las fotos se añaden cuando el coche ya está guardado.',
+          shot='cf-01-basic', url='/vehicles/new', cam=series_aa.look(CF_TABS, 1.4), ring=CF_TABS,
+          label_en='The vehicle form', label_es='El formulario del vehículo'),
 
         B(en='Title and description are what a renter reads. The title is required, and it '
              'is the name this car will carry on every other screen.',
           es='El título y la descripción son lo que lee un arrendatario. El título es '
              'obligatorio, y es el nombre que este coche llevará en todas las demás '
              'pantallas.',
-          cam=(0.5, 0.30, 1.18),
-          ring=(0.217, 0.283, 0.760, 0.030)),
+          cam=series_aa.look(CF_TITLE, 1.2), ring=CF_TITLE),
 
         B(en='Two checkboxes decide whether it is visible at all. Publish listing puts it on '
              'your storefront; Show on My E-Z Wheels adds it to the shared marketplace.',
           es='Dos casillas deciden si es visible siquiera. Publicar anuncio lo pone en su '
              'sitio; Mostrar en My E-Z Wheels lo añade al mercado compartido.',
-          cam=(0.36, 0.44, 1.28),
-          point=(0.226, 0.438), click=1.5,
-          ring=(0.214, 0.430, 0.395, 0.024),
+          cam=series_aa.look(CF_LISTED, 1.3), ring=CF_LISTED,
           label_en='Where it is listed', label_es='Dónde se publica'),
 
         B(en='Toll Systems is the row that decides whether this car can be billed at all. '
@@ -299,18 +320,15 @@ EP05 = E(
           es='Sistemas de peaje es la fila que decide si este coche se puede facturar. '
              'Añadir le engancha una agencia, y una lista vacía aquí es el motivo más común '
              'de que llegue un peaje sin nadie a quien cobrar.',
-          cam=(0.5, 0.47, 1.22),
-          point=(0.960, 0.469), click=1.8,
-          ring=(0.214, 0.458, 0.762, 0.044),
+          cam=series_aa.look(CF_TOLL, 1.2), ring=CF_TOLL, point=series_aa.mid(CF_ADD), click=1.8,
           label_en='Toll Systems', label_es='Sistemas de peaje'),
 
-        B(en='Then Vehicle Information. Type, country, brand, model, year, colours — most of '
-             'this is already filled in from the defaults you set in episode two.',
-          es='Después, Información del vehículo. Tipo, país, marca, modelo, año, colores: '
-             'casi todo esto ya viene relleno con los valores por defecto que fijó en el '
-             'episodio dos.',
-          cam=(0.5, 0.66, 1.14),
-          ring=(0.203, 0.561, 0.783, 0.312),
+        B(en='Then Vehicle Information. Type, brand, model, year, colours. And the number of '
+             'axles: two for a passenger car. Trucks and RVs pay tolls by their axles.',
+          es='Después, Información del vehículo. Tipo, marca, modelo, año, colores. Y el número '
+             'de ejes: dos para un turismo. Los camiones y las autocaravanas pagan peaje según '
+             'sus ejes.',
+          shot='cf-02-vehicle', cam=(0.6, 0.62, 1.15), ring=CF_AXLES,
           label_en='Vehicle Information', label_es='Información del vehículo'),
 
         B(en='Plate number and plate state. These two matter more than anything else on the '
@@ -318,8 +336,7 @@ EP05 = E(
           es='Número y estado de la matrícula. Estos dos importan más que cualquier otra '
              'cosa del formulario: si el estado está mal, la agencia nunca reconocerá este '
              'coche.',
-          cam=(0.62, 0.775, 1.26),
-          ring=(0.472, 0.769, 0.504, 0.030)),
+          cam=series_aa.look(CF_PLATE, 1.35), ring=CF_PLATE),
 
         B(en='VIN and GPS tracker IMEI are optional, but the IMEI is what ties a tracker to '
              'this car, and a tracker is what lets the system find a toll the agency never '
@@ -327,15 +344,13 @@ EP05 = E(
           es='El VIN y el IMEI del rastreador son opcionales, pero el IMEI es lo que ata un '
              'rastreador a este coche, y un rastreador es lo que permite al sistema '
              'encontrar un peaje que la agencia nunca le facturó.',
-          cam=(0.62, 0.836, 1.26),
-          ring=(0.216, 0.830, 0.760, 0.030)),
+          cam=series_aa.look(CF_IDS, 1.35), ring=CF_IDS),
 
         B(en='Save Vehicle. That is one car in. Next: the step people skip, and then spend '
              'a month wondering where their money went.',
           es='Guardar vehículo. Ya está un coche dentro. A continuación: el paso que la '
              'gente se salta, y luego pasa un mes preguntándose dónde se fue su dinero.',
-          cam=(0.80, 0.11, 1.24),
-          point=(0.940, 0.103), click=1.4,
-          ring=(0.888, 0.089, 0.102, 0.028),
+          shot='cf-01-basic', cam=series_aa.look(CF_SAVE, 1.5), ring=CF_SAVE, point=series_aa.mid(CF_SAVE), click=1.4,
           label_en='Save Vehicle', label_es='Guardar vehículo'),
+
     ])

@@ -23,8 +23,8 @@ EP12 = E(
              'asignado significa que sabemos quién conducía y la tarjeta simplemente rechazó: '
              'esos son recuperables.',
           cam=(0.34, 0.33, 1.26),
-          point=(0.406, 0.325), click=1.6,
-          ring=(0.204, 0.301, 0.264, 0.051),
+          point={'en': (0.406, 0.325), 'es': (0.470, 0.325)}, click=1.6,
+          ring={'en': (0.204, 0.301, 0.264, 0.051), 'es': (0.204, 0.301, 0.362, 0.051)},
           label_en='Two tabs', label_es='Dos pestañas'),
 
         B(en='No Driver Assigned is the harder half: a toll with no booking behind it, so '

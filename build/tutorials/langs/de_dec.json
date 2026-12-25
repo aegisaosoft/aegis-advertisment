@@ -1,0 +1,436 @@
+{
+ "65": {
+  "title": "Sprachbefehle: Sagen Sie es, und das Portal öffnet es",
+  "sub": "Fürs Handy gemacht: Buchungen, Daten und Fahrzeuge ohne Menüs. Den letzten Knopf drücken Sie.",
+  "lines": [
+   {
+    "text": "Auf dem Handy kosten Menüs und kleine Tabellen Zeit. Jetzt können Sie einfach sagen, was Sie brauchen. Tippen Sie oben auf dem Bildschirm auf das Mikrofon.",
+    "label": "Das Mikrofon"
+   },
+   {
+    "text": "Beim ersten Mal fragt der Browser, ob er das Mikrofon benutzen darf. Erlauben Sie es. Sobald das Portal anzeigt, dass es zuhört, sprechen Sie."
+   },
+   {
+    "text": "Zum Beispiel: „Zeige meine Buchungen für Januar“. Was das Portal verstanden hat, steht unter dem Knopf.",
+    "label": "Sagen Sie es"
+   },
+   {
+    "text": "Die Buchungen öffnen sich, und der Zeitraum ist schon eingestellt: vom ersten bis zum einunddreißigsten Januar. Ihre vorherige Suche ist gelöscht.",
+    "label": "Filter sind schon gesetzt"
+   },
+   {
+    "text": "Jetzt haben Sie eine Buchung vor sich, und der Mieter möchte das Auto länger behalten. Tippen Sie auf das Mikrofon und sagen Sie: „Um drei Tage verlängern“. Kein Name, keine Nummer. Der Befehl gilt für die Buchung, die Sie gerade sehen.",
+    "label": "Die Buchung auf dem Bildschirm"
+   },
+   {
+    "text": "Das Fenster öffnet sich, und das neue Enddatum ist schon eingetragen: der fünfzehnte statt der zwölfte. Prüfen Sie es und klicken Sie selbst auf „Änderungen speichern“."
+   },
+   {
+    "text": "Genauso können Sie „Bearbeiten“ oder „Diese Buchung stornieren“ sagen. Nichts wird gespeichert, gebucht oder storniert, bevor Sie den letzten Knopf drücken.",
+    "label": "Den letzten Knopf drücken Sie"
+   },
+   {
+    "text": "Um ein Auto zu buchen, sagen Sie das Kennzeichen und die Daten.",
+    "label": "Per Stimme buchen"
+   },
+   {
+    "text": "Das Buchungsfenster öffnet sich für dieses Auto, und die Tage sind schon gewählt. Fügen Sie den Fahrer hinzu, und fertig."
+   },
+   {
+    "text": "Am Computer finden Sie das Mikrofon neben dem Logo.",
+    "label": "Am Computer"
+   },
+   {
+    "text": "Dort können Sie auch eine Zeile nennen: „Verlängere die dritte Buchung um fünf Tage“."
+   },
+   {
+    "text": "Es öffnet sich die dritte Buchung in der Tabelle, fünf Tage sind schon dazugerechnet."
+   },
+   {
+    "text": "Wenn mehrere Buchungen passen, zum Beispiel zwei für denselben Mieter, wählen Sie die richtige aus der Liste.",
+    "label": "Mehrere Treffer"
+   },
+   {
+    "text": "Auch andere Seiten öffnen sich so: „Mautkonten öffnen“. „Fahrer hinzufügen“. „Fahrzeug anzeigen“ und dazu das Kennzeichen. Es öffnen sich nur Seiten, die in Ihrem eigenen Menü stehen.",
+    "label": "Was Sie noch sagen können"
+   },
+   {
+    "text": "Sprechen Sie die Sprache, die im Portal eingestellt ist. Alle achtzehn funktionieren. Nehmen Sie Chrome oder Safari: Wenn der Mikrofon-Knopf fehlt, kann dieser Browser nicht zuhören.",
+    "label": "Achtzehn Sprachen"
+   }
+  ]
+ },
+ "66": {
+  "title": "Die Versicherung Ihres Autos: per Foto der Karte hinzufügen",
+  "sub": "Haftpflicht und Vollkasko, jede mit eigener Police, eigenen Daten und eigenem Dokument",
+  "lines": [
+   {
+    "text": "Ihre eigene Versicherung für ein Auto steht direkt beim Fahrzeug. Öffnen Sie das Fahrzeug und wählen Sie den Reiter „Preise“.",
+    "label": "Fahrzeug bearbeiten · Preise"
+   },
+   {
+    "text": "Ganz unten steht „Versicherung“: links die Haftpflicht, rechts die Vollkasko. Jede hat ihre eigene Police.",
+    "label": "Versicherung"
+   },
+   {
+    "text": "Klicken Sie auf „Versicherung hinzufügen“."
+   },
+   {
+    "text": "Beginnen Sie mit der Versicherungskarte. Machen Sie ein Foto, laden Sie ein Foto oder ein PDF hoch, oder fotografieren Sie die Karte mit dem Handy.",
+    "label": "Die Versicherungskarte"
+   },
+   {
+    "text": "Das Portal liest die Karte für Sie. Gesellschaft, Policennummer und Daten werden automatisch eingetragen. Prüfen Sie sie.",
+    "label": "Für Sie gelesen"
+   },
+   {
+    "text": "Das Dokument wird auch mit dem Auto verglichen. Gilt die Police für ein anderes Fahrzeug oder läuft sie auf eine andere Person, sehen Sie eine Warnung. Speichern können Sie trotzdem.",
+    "label": "Mit dem Auto verglichen"
+   },
+   {
+    "text": "Klicken Sie auf „Versicherung speichern“. Bei einem Auto, das schon im Portal ist, wird sie sofort gespeichert. Bei einem neuen Auto wird sie zusammen mit dem Fahrzeug gespeichert.",
+    "label": "Versicherung speichern"
+   },
+   {
+    "text": "Jetzt zeigt die Seite die Gesellschaft, die Policennummer, die Daten und das Dokument. Nach dem Enddatum steht dort, dass die Police abgelaufen ist.",
+    "label": "Immer zur Hand"
+   },
+   {
+    "text": "Das ist Ihre eigene Versicherung für das Auto. Die Versicherung für eine einzelne Miete steht bei der Buchung: Wie das geht, zeigt Folge neunundfünfzig.",
+    "label": "Fürs Auto, nicht für eine Miete"
+   }
+  ]
+ },
+ "9": {
+  "title": "Wo Ihre Mautgebühren landen",
+  "sub": "Die Liste, die die Mautbehörden füllen, und die, die Sie selbst abrufen",
+  "lines": [
+   {
+    "text": "„Maut und Verstöße“, dann „Mautgebühren“. Hier steht jede Maut, die das System für Sie abgeholt hat, die neueste zuerst.",
+    "label": "Mautgebühren"
+   },
+   {
+    "text": "In diesem Konto sind es Hunderte, zehn pro Seite. Niemand hat sie eingetippt: Sie sind da, weil die Mautkonten aus Folge drei verbunden sind."
+   },
+   {
+    "text": "Lesen Sie die Zeile von links. Datum, Uhrzeit, Kennzeichen und die Mautbehörde, die abgerechnet hat: GSP, NYSTA, NJTP, PANYNJ. Das ist die Straße, in der Abkürzung der Behörde.",
+    "say": "Lesen Sie die Zeile von links. Datum, Uhrzeit, Kennzeichen und die Mautbehörde, die abgerechnet hat: G S P, NYSTA, N J T P, P A N Y N J. Das ist die Straße, in der Abkürzung der Behörde."
+   },
+   {
+    "text": "Dann kommen zwei Beträge, und auf den Unterschied kommt es an. „Betrag“ ist das, was die Straße gekostet hat. „Angepasster Betrag“ ist das, was der Fahrer bezahlt.",
+    "label": "Betrag und angepasster Betrag"
+   },
+   {
+    "text": "Der „Status“ zeigt das Ergebnis. „Erfolgreich“ heißt: Das Geld ist geflossen. „Neu“ heißt: noch nicht abgerechnet. „Fehlgeschlagen“ heißt: Die Karte wurde abgelehnt. Diese Maut steht dann unter „Fehlgeschlagene Zahlungen“.",
+    "label": "Status"
+   },
+   {
+    "text": "„Fahrt des Eigentümers“ sollten Sie sich merken. Das Auto war bei der Durchfahrt nicht gebucht. Es gibt also keinen Fahrer, der zahlt, und die Maut bleibt bei Ihnen. Sehen Sie das oft, heißt das meist, dass eine Buchung fehlt, und nicht, dass Sie am Steuer saßen.",
+    "label": "Fahrt des Eigentümers"
+   },
+   {
+    "text": "Zeilen mit „Registrierungsgebühr“ sind gar keine Maut. Das ist die Gebühr, die einmal pro Buchung anfällt. Sie steht in derselben Liste, weil sie genauso abgebucht wird."
+   },
+   {
+    "text": "Diese Liste schicken Ihnen die Behörden. Wenn Sie die Daten selbst holen möchten, gibt es eine zweite Seite: „Maut-Transaktionen“.",
+    "label": "Maut-Transaktionen"
+   },
+   {
+    "text": "Wählen Sie ein Konto, wählen Sie einen Zeitraum und klicken Sie auf „Transaktionen laden“. Das Portal liest die Seite der Behörde sofort und wartet nicht auf den nächsten geplanten Abruf.",
+    "label": "Transaktionen laden"
+   },
+   {
+    "text": "Hier sehen Sie mehr Einzelheiten als in der Mautliste: Anbieter, Transponder, den Namen der Einrichtung sowie die Einfahrt und die Ausfahrt.",
+    "label": "Einrichtung, Einfahrt, Ausfahrt"
+   },
+   {
+    "text": "Neue Mautgebühren werden automatisch gespeichert. Sie müssen nichts mehr drücken. Eine Meldung zeigt, wie viele gespeichert wurden, wie viele Sie schon hatten und wie viele zu keinem Auto passten.",
+    "label": "Für Sie gespeichert"
+   },
+   {
+    "text": "Excel und PDF geben genau das aus, was auf dem Bildschirm steht, samt Filtern. So antworten Sie am schnellsten einem Fahrer, der sagt, eine Maut sei nicht von ihm.",
+    "label": "Excel und PDF"
+   }
+  ]
+ },
+ "24": {
+  "title": "Turo, Teil 3: der Agent auf dem Handy",
+  "sub": "My E-Z Toll installieren, vier Einstellungen, damit es wach bleibt, und die Kontrolle",
+  "lines": [
+   {
+    "text": "Dieser Schritt ist freiwillig. Ihre Fahrten kommen schon aus den E-Mails von Turo, und die Einnahmen-Datei ordnet sie Ihren Autos zu: Das zeigt Folge zweiundsechzig. Die App ist ein Extra für alle, die ihre Turo-Seite auch von einem Handy lesen lassen möchten.",
+    "label": "Herunterladen"
+   },
+   {
+    "text": "Um die App zu bekommen, klicken Sie unten auf einer beliebigen Seite des Portals auf das Android-Symbol."
+   },
+   {
+    "text": "Tippen Sie auf einem Android-Handy unter My E-Z Toll Owner auf „Jetzt bei Google Play“ und installieren Sie sie wie jede andere App.",
+    "label": "My E-Z Toll — Owner"
+   },
+   {
+    "text": "Öffnen Sie die App und melden Sie sich mit E-Mail und Passwort des Portals an. Mehr braucht es nicht, damit sie läuft. Einen weiteren Knopf gibt es nicht.",
+    "label": "Die App My E-Z Toll"
+   },
+   {
+    "text": "Die App zeigt Ihr Geschäft auf einen Blick. Der Teil, der mit Turo spricht, läuft still im Hintergrund."
+   },
+   {
+    "text": "Nun vier Einstellungen am Handy, damit Android die App nicht anhält. Öffnen Sie die Einstellungen des Handys, dann „Apps“, dann My E-Z Toll. Erstens: Benachrichtigungen müssen erlaubt sein.",
+    "label": "App-Info"
+   },
+   {
+    "text": "Zweitens: Schalten Sie die Verwaltung der App bei Nichtnutzung aus. Sonst nimmt Android der App nach ein paar ruhigen Wochen die Berechtigungen weg."
+   },
+   {
+    "text": "Drittens: der Akku. Wählen Sie „Nicht eingeschränkt“. Sonst legt das Handy die App schlafen, und die Turo-Buchungen warten auf sie.",
+    "label": "Akku"
+   },
+   {
+    "text": "Viertens: die Anzeige im Vordergrund. Manche Handys nennen sie „Über anderen Apps einblenden“. Schalten Sie sie ein. Die App braucht sie, um Turo-Seiten zu öffnen.",
+    "label": "Über anderen Apps einblenden"
+   },
+   {
+    "text": "Prüfen Sie es jetzt im Portal: „Unternehmen“, „Einstellungen“, „Turo-Agenten“. Dort sollte Ihr Handy mit einem grünen Schild „Aktiv“ stehen.",
+    "label": "Turo-Agenten"
+   },
+   {
+    "text": "Sie können sich auf mehreren Handys anmelden. Es arbeitet immer nur eines. Die anderen warten und springen ein, wenn es ausfällt."
+   },
+   {
+    "text": "Steht bei Ihrem Handy „Offline“, öffnen Sie die App einfach einmal. Halten Sie das Handy geladen und mit dem Internet verbunden, das ist alles.",
+    "label": " "
+   }
+  ]
+ },
+ "27": {
+  "title": "HQ Rental Software, Teil 1: die Verbindung",
+  "sub": "Die zwei Schlüssel von HQ und was passiert, wenn sie eingetragen sind",
+  "lines": [
+   {
+    "text": "Wenn Sie Ihre Vermietung mit HQ Rental Software führen, kann das Portal die Buchungen direkt von dort lesen. Sie arbeiten weiter in HQ. Nichts wird doppelt eingetippt.",
+    "label": "Ihre Buchungen im Portal"
+   },
+   {
+    "text": "Ihre Buchungen kommen mit einem Hinweis, woher sie stammen, und die Maut jeder Buchung wird so eingezogen, wie HQ alles andere einzieht.",
+    "label": "Woher die Buchung kommt"
+   },
+   {
+    "text": "Für die Einrichtung brauchen wir zwei Schlüssel aus HQ. Beide sind schon da. Sie müssen sie nur finden und kopieren.",
+    "label": "HQ · Integrations"
+   },
+   {
+    "text": "Öffnen Sie in HQ Settings, das Zahnrad links, und dann Integrations."
+   },
+   {
+    "text": "Die erste Karte heißt Custom Integration Kit. Dort sollte Enabled stehen. Steht dort Enable, klicken Sie einmal darauf: Das legt den Benutzer an, mit dem sich das Portal anmeldet.",
+    "label": "Custom Integration Kit"
+   },
+   {
+    "text": "Nun der erste Schlüssel. Gehen Sie zurück zu Settings und öffnen Sie den Abschnitt Integrations.",
+    "label": "Tenant API Token"
+   },
+   {
+    "text": "Rechts steht Tenant API Token. Dieser Schlüssel sagt, welche Firma Sie sind. Markieren und kopieren Sie ihn."
+   },
+   {
+    "text": "Behandeln Sie ihn wie ein Passwort. Wer ihn hat, kann Ihre Buchungen lesen."
+   },
+   {
+    "text": "Der zweite Schlüssel gehört zu einem Benutzer. Öffnen Sie User Management, dann Users.",
+    "label": "Users"
+   },
+   {
+    "text": "In der Liste brauchen Sie den Benutzer Custom Integration. Klicken Sie auf den Namen."
+   },
+   {
+    "text": "Ein Formular öffnet sich. Weit unten steht User API Token. Das ist der zweite Schlüssel. Kopieren Sie auch ihn.",
+    "label": "User API Token"
+   },
+   {
+    "text": "Daneben steht Generate new token. Klicken Sie nur darauf, wenn der Schlüssel in falsche Hände geraten ist. Mit einem neuen gilt der alte nicht mehr, und die Verbindung bricht ab."
+   },
+   {
+    "text": "Jetzt das Portal. Öffnen Sie „Verwaltung“, dann „Einstellungen“, und fügen Sie das Plugin HQ Rental Software hinzu. Wählen Sie Ihre Region und fügen Sie beide Schlüssel ein. Sonst braucht sie niemand: Schicken Sie sie nie per E-Mail.",
+    "label": "Das Portal · Verwaltung → Einstellungen"
+   },
+   {
+    "text": "Klicken Sie auf „Integration hinzufügen“ und dann auf „Jetzt synchronisieren“. Folge vierundsechzig zeigt das Schritt für Schritt."
+   },
+   {
+    "text": "Ist alles eingeschaltet, erscheint diese Seite mit dem Namen HQ. Ein Reiter für Buchungen, die auf Sie warten, einer für Fahrer, einer für die Autos aus HQ und ein Verlauf.",
+    "label": "Das Portal · HQ Rental Software"
+   },
+   {
+    "text": "Und auf der Seite „Buchungen“ erscheint ein neuer Knopf: „Von HQ Rental Software laden“. Klicken Sie einmal darauf, und der erste Abruf läuft.",
+    "label": "Von HQ Rental Software laden"
+   },
+   {
+    "text": "Danach müssen Sie nichts mehr drücken. Das Portal fragt HQ von selbst ab, etwa einmal pro Stunde. Was dabei ankommt, zeigen die nächsten drei Videos."
+   }
+  ]
+ },
+ "32": {
+  "title": "Inkasso, Teil 2: die Warteschlange",
+  "sub": "Einen Fall lesen, abgeben oder ablehnen",
+  "lines": [
+   {
+    "text": "Für jede Stufe gibt es einen Reiter: wartet auf Freigabe, bereit zum Senden, beim Inkassobüro, teilweise eingezogen, abgelehnt.",
+    "label": "Wartet auf Freigabe"
+   },
+   {
+    "text": "Eine Zeile erzählt die ganze Geschichte: wer, welche Miete, was offen ist und was gefordert würde. Das sind die Schulden plus die Provision des Büros, die darunter steht.",
+    "label": "Offen · Forderung"
+   },
+   {
+    "text": "Dann sehen Sie, wie lange der Betrag überfällig ist, wie viele Mahnungen verschickt wurden, an welches Büro der Fall geht und wie weit er ist."
+   },
+   {
+    "text": "Klicken Sie auf den Fahrer, und der Fall öffnet sich. Hier steht alles, worauf die Entscheidung beruht, auf dem Stand des Tages, an dem der Fall angelegt wurde.",
+    "label": "Der Fall"
+   },
+   {
+    "text": "Was offen ist, Posten für Posten: die nie bezahlten Mautgebühren und Verstöße und das Datum des ältesten Postens.",
+    "label": "Was offen ist"
+   },
+   {
+    "text": "Was dem Fahrer geschickt wurde, Brief für Brief, jeweils mit Datum.",
+    "label": "Was geschickt wurde"
+   },
+   {
+    "text": "Und warum die Karte nicht zahlte, dazu das Land, das wir für den Fahrer haben. Danach fragt ein Inkassobüro zuerst.",
+    "label": "Warum die Karte nicht zahlte"
+   },
+   {
+    "text": "Lohnt sich der Fall, haken Sie ihn an und klicken Sie auf „Abgeben“. Sie müssen das bestätigen, denn ab diesem Moment wendet sich ein Dritter an Ihren Kunden.",
+    "label": "Abgeben"
+   },
+   {
+    "text": "Wenn nicht, klicken Sie auf „Ablehnen“ und nennen Sie den Grund. Er bleibt beim Fall gespeichert. So steht dort auch nächstes Jahr noch, was Sie heute wussten.",
+    "label": "Abgelehnt"
+   },
+   {
+    "text": "Manche Büros nehmen keine Fälle elektronisch an. Dann wartet der Fall unter „Bereit zum Senden“. Laden Sie die Falldatei herunter, schicken Sie sie ab und klicken Sie auf „Selbst übergeben“.",
+    "label": "Bereit zum Senden"
+   },
+   {
+    "text": "Manchmal lehnt das Büro einen Fall ab. „Vom Inkassobüro abgelehnt“ zeigt den Grund in den Worten des Büros, mit einem Link zu der Seite, auf der etwas zu korrigieren ist.",
+    "label": "Vom Inkassobüro abgelehnt"
+   },
+   {
+    "text": "Korrigieren Sie es: „Fahrerdaten bearbeiten“ steht im Menü der Zeile. Klicken Sie dann auf „An Inkassobüro senden“, und der Fall geht noch einmal hinaus."
+   },
+   {
+    "text": "Hat das Büro den Fall, steht unter „Beim Inkassobüro“ seine Fallnummer. Nennen Sie sie, wenn Sie dort anrufen. Sie sehen auch, dass die Rechnung des Fahrers geschlossen ist: Ab jetzt wird über das Büro gezahlt, nicht an Sie.",
+    "label": "Beim Inkassobüro"
+   }
+  ]
+ },
+ "1": {
+  "title": "Ein Rundgang durch das Portal",
+  "sub": "Wo Sie alles finden und welche eine Einstellung Ihre Daten verbirgt",
+  "lines": [
+   {
+    "text": "Melden Sie sich auf owner.myeztoll.com an. Das Erste, was Sie sehen, ist das „Kontrollzentrum“.",
+    "label": "Das Kontrollzentrum",
+    "say": "Melden Sie sich auf owner Punkt my e z toll Punkt com an. Das Erste, was Sie sehen, ist das „Kontrollzentrum“."
+   },
+   {
+    "text": "Zwölf Karten, eine für jede Aufgabe, die Sie hier erledigen. Jede zeigt eine aktuelle Zahl: wie viele Fahrzeuge Sie haben, wie viele Zahlungen Ihre Aufmerksamkeit brauchen."
+   },
+   {
+    "text": "Das eigentliche Menü ist die Seitenleiste links. Sie ist nach Aufgaben geordnet, nicht nach Seiten.",
+    "label": "Die Seitenleiste"
+   },
+   {
+    "text": "„Unternehmen“, „Abrechnung“, „Buchungen“, „Fahrzeuge“, „Fahrer“, „Partnerschaft“, „Zahlungen“, „Maut und Verstöße“, „Berichte“, „SMS und E-Mail“, „Verwaltung“. Klicken Sie auf eine Gruppe, um sie zu öffnen."
+   },
+   {
+    "text": "Die Gruppe klappt an Ort und Stelle auf. Was Sie gerade angesehen haben, bleibt stehen."
+   },
+   {
+    "text": "Oben rechts wählen Sie die Sprache. Alles in dieser Reihe funktioniert in jeder Sprache aus der Liste genau gleich.",
+    "label": "Sprache"
+   },
+   {
+    "text": "Daneben steht „Hilfe“. Sie weiß, auf welcher Seite Sie sind, und antwortet zu genau dieser Seite, nicht zum Produkt im Allgemeinen.",
+    "label": "Hilfe"
+   },
+   {
+    "text": "Neben dem Logo ist das Mikrofon. Drücken Sie darauf, sagen Sie, was Sie brauchen, und die Seite öffnet sich. Wie das geht, zeigt Folge fünfundsechzig.",
+    "label": "Sprachbefehle"
+   },
+   {
+    "text": "Und oben links steht der Name Ihrer Firma. Er ist wichtiger, als er aussieht.",
+    "label": "Für wen Sie gerade arbeiten"
+   },
+   {
+    "text": "Als Administrator oder Partner können Sie für jeden Eigentümer arbeiten, auf den Sie Zugriff haben. Jede Seite zeigt dann nur diesen Eigentümer und sonst niemanden."
+   },
+   {
+    "text": "Wenn also eine Seite leer aussieht und Sie sicher sind, dass sie es nicht sein sollte, schauen Sie zuerst hierher. Der falsche Eigentümer ist der häufigste Grund für eine leere Seite."
+   },
+   {
+    "text": "Das ist der ganze Überblick. In der nächsten Folge legen wir die Regeln für Ihr Geschäft fest, noch vor der ersten Buchung.",
+    "label": " "
+   }
+  ]
+ },
+ "5": {
+  "title": "So kommen Ihre Fahrzeuge ins System",
+  "sub": "Aus einer Tabelle, einzeln von Hand oder direkt von einer Mautbehörde",
+  "lines": [
+   {
+    "text": "Es gibt mehrere Wege, Fahrzeuge ins System zu bringen. Welcher am schnellsten ist, hängt davon ab, wo Ihre Liste schon liegt.",
+    "label": "Fünf Wege"
+   },
+   {
+    "text": "Wenn Sie schon eine Buchungsplattform nutzen, etwa HQ Rental, Renteon, RENTALL oder TSD, holen Sie die Fahrzeuge von dort. Sie kommen dann samt Buchungen. Kennt eine Mautbehörde Ihre Autos schon, legen Sie sie von dort an, und der Transponder ist gleich zugeordnet."
+   },
+   {
+    "text": "Wenn Sie eine Tabelle haben, klicken Sie auf „Importieren“."
+   },
+   {
+    "text": "Ziehen Sie die Datei hinein. CSV, xlsx und xls funktionieren alle, und die Spalten werden für Sie erkannt. Sie müssen nichts von Hand zuordnen.",
+    "label": "Fahrzeuge importieren",
+    "say": "Ziehen Sie die Datei hinein. C S V und beide Excel-Formate, das alte und das neue, funktionieren alle, und die Spalten werden für Sie erkannt. Sie müssen nichts von Hand zuordnen."
+   },
+   {
+    "text": "Zwei Spalten sind Pflicht: das Kennzeichen und der Bundesstaat des Kennzeichens. Daran erkennt eine Mautbehörde ein Fahrzeug. Fehlt der Bundesstaat in der Datei, können Sie ihn später in einem Schritt ergänzen."
+   },
+   {
+    "text": "Ein oder zwei Autos tragen Sie schneller von Hand ein. Klicken Sie auf „Fahrzeug hinzufügen“."
+   },
+   {
+    "text": "Vier Reiter: „Grundinformationen“, „Preise“, „Standort“ und „Fotos“. Füllen Sie jetzt den ersten aus, die anderen können warten. Fotos kommen dazu, wenn das Auto gespeichert ist.",
+    "label": "Das Fahrzeugformular"
+   },
+   {
+    "text": "Titel und Beschreibung liest der Mieter. Der Titel ist Pflicht, und unter diesem Namen steht das Auto auf allen anderen Seiten."
+   },
+   {
+    "text": "Zwei Häkchen entscheiden, ob es überhaupt sichtbar ist. „Anzeige veröffentlichen“ stellt es in Ihr Schaufenster. „Auf My E-Z Wheels anzeigen“ stellt es auf den gemeinsamen Marktplatz.",
+    "label": "Wo es zu sehen ist"
+   },
+   {
+    "text": "Die Zeile „Mautsysteme“ entscheidet, ob für dieses Auto überhaupt abgerechnet werden kann. Mit „Hinzufügen“ ordnen Sie ihm eine Mautbehörde zu. Eine leere Liste ist der häufigste Grund, warum eine Maut ankommt und niemand sie bezahlt.",
+    "label": "Mautsysteme"
+   },
+   {
+    "text": "Dann die „Fahrzeuginformationen“. Typ, Marke, Modell, Jahr, Farben. Und die Anzahl der Achsen: zwei bei einem Pkw. Lkw und Wohnmobile zahlen die Maut nach Achsen.",
+    "label": "Fahrzeuginformationen"
+   },
+   {
+    "text": "Das Kennzeichen und sein Bundesstaat. Diese beiden sind das Wichtigste im ganzen Formular: Stimmt der Bundesstaat nicht, findet die Behörde dieses Auto nie."
+   },
+   {
+    "text": "VIN und IMEI des GPS-Trackers sind freiwillig. Aber die IMEI verbindet einen Tracker mit diesem Auto, und mit dem Tracker findet das System auch eine Maut, die Ihnen die Behörde nie berechnet hat.",
+    "say": "Die Fahrgestellnummer und die I M E I des GPS-Trackers sind freiwillig. Aber die I M E I verbindet einen Tracker mit diesem Auto, und mit dem Tracker findet das System auch eine Maut, die Ihnen die Behörde nie berechnet hat."
+   },
+   {
+    "text": "„Fahrzeug speichern“. Das erste Auto ist drin. Als Nächstes kommt der Schritt, den viele auslassen, um sich dann einen Monat lang zu fragen, wo ihr Geld geblieben ist.",
+    "label": "Fahrzeug speichern"
+   }
+  ]
+ }
+}

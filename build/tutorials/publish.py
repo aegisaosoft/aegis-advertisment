@@ -21,9 +21,9 @@ interactions per video and could not attach captions at all, and a resized windo
 made it tick the wrong playlist. The API does the whole thing in three calls and cannot
 misclick.
 
-**The quota is the real limit, not the network.** A video insert costs 1600 units against
-a default allowance of 10,000 a day, so about six videos a day until a higher quota is
-granted. Captions and playlist entries cost 50 each. When the allowance runs out the API
+**The quota is the real limit, not the network.** Uploads have their own allowance of 100 a
+day. Everything else shares 10,000 units a day: a caption track costs 400 and a playlist
+entry 50, so about twenty videos a day until a higher quota is granted. When it runs out the API
 answers `quotaExceeded`; this script stops cleanly, says how many are left, and the next
 run picks them up. Nothing is lost by running it again tomorrow.
 """
@@ -420,9 +420,21 @@ def series_playlists():
 
 
 def add_to_playlist(yt, video_id, lang, playlist_id=None):
-    call(yt.playlistItems().insert(part='snippet', body={
-        'snippet': {'playlistId': playlist_id or series_playlist(yt, lang),
-                    'resourceId': {'kind': 'youtube#video', 'videoId': video_id}}}))
+    from googleapiclient.errors import HttpError
+    target = playlist_id or series_playlist(yt, lang)
+    for attempt in range(4):
+        try:
+            return call(yt.playlistItems().insert(part='snippet', body={
+                'snippet': {'playlistId': target,
+                            'resourceId': {'kind': 'youtube#video', 'videoId': video_id}}}))
+        except HttpError as e:
+            # A playlist made a moment ago can answer 409 alreadyExists. It is done only if the video is really there.
+            if e.resp.status != 409:
+                raise
+            time.sleep(5 * (attempt + 1))
+            if playlist_item_of(yt, target, video_id):
+                return None
+    raise RuntimeError('%s would not go into playlist %s' % (video_id, target))
 
 
 def group_ids():
@@ -970,5 +982,5 @@ if __name__ == '__main__':
 # Neither file belongs in git. `client_secret.json` identifies the app and
 # `.youtube-token.json` is a live credential for the channel.
 #
-# If six videos a day is too slow: in the Cloud console, IAM & Admin → Quotas, filter to
-# YouTube Data API, and request more. It is free and takes a few days to be reviewed.
+# If twenty videos a day is too slow: request more with the YouTube API Services audit and quota
+# extension form. The prepared answers are in quota-application/.

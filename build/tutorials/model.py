@@ -120,7 +120,8 @@ class E(object):
 
 # The languages the pipeline knows, in the order they are built. Every episode has 'en' and
 # 'es'; the others are added per episode (E.translate). RTL are written right to left.
-LANGS = ('en', 'es', 'tr', 'uk', 'uz', 'ka', 'hy', 'fa', 'ur')
+LANGS = ('en', 'es', 'tr', 'uk', 'uz', 'ka', 'hy', 'fa', 'ur',
+         'ru', 'fr', 'de', 'pt', 'it', 'ja', 'nb', 'zh-Hans', 'zh-Hant')   # 24.12.2026: every portal language
 RTL = ('fa', 'ur')
 
 # The eyebrow over the title card of a partner episode (see E.audience).
@@ -155,4 +156,31 @@ CARD = {
     'ur': {'eyebrow': 'مالک پورٹل · MyEZToll',
            'end_title': 'بس اتنا ہی۔',
            'end_sub': 'تحریری گائیڈ ہر اسکرین کے ہر خانے کی وضاحت کرتی ہے۔'},
+    'ru': {'eyebrow': 'MyEZToll · Портал владельца',
+           'end_title': 'Вот и всё.',
+           'end_sub': 'Письменное руководство описывает каждое поле на каждом экране.'},
+    'fr': {'eyebrow': 'MyEZToll · Portail propriétaire',
+           'end_title': 'Et voilà, c’est tout.',
+           'end_sub': 'Le guide écrit décrit chaque champ de chaque écran.'},
+    'de': {'eyebrow': 'MyEZToll · Eigentümerportal',
+           'end_title': 'Das war schon alles.',
+           'end_sub': 'Die schriftliche Anleitung erklärt jedes Feld auf jedem Bildschirm.'},
+    'pt': {'eyebrow': 'MyEZToll · Portal do proprietário',
+           'end_title': 'E é tudo.',
+           'end_sub': 'O guia escrito explica cada campo de cada ecrã.'},
+    'it': {'eyebrow': 'MyEZToll · Portale proprietario',
+           'end_title': 'Ed è tutto qui.',
+           'end_sub': 'La guida scritta spiega ogni campo di ogni schermata.'},
+    'ja': {'eyebrow': 'MyEZToll · オーナーポータル',
+           'end_title': '以上です。',
+           'end_sub': 'すべての画面のすべての項目は、ガイドで説明しています。'},
+    'nb': {'eyebrow': 'MyEZToll · Eierportalen',
+           'end_title': 'Det var alt.',
+           'end_sub': 'Den skriftlige veiledningen forklarer hvert felt på hver side.'},
+    'zh-Hans': {'eyebrow': 'MyEZToll · 车主门户',
+           'end_title': '就是这些。',
+           'end_sub': '书面指南介绍了每个页面的每个字段。'},
+    'zh-Hant': {'eyebrow': 'MyEZToll · 車主入口網站',
+           'end_title': '就是這些。',
+           'end_sub': '書面指南介紹了每個頁面的每個欄位。'},
 }

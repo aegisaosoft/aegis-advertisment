@@ -2,6 +2,11 @@
 """Episodes 6 to 8 — transponders, prices, and the booking screen."""
 from model import B, E
 
+# The booking row menu (episode 8). These four captures show the menu of a booking that waits for a card; ka, fa and ur
+# have no menu on the capture, so the row's three dots are marked instead.
+ROW_MENU = ('tr', 'uk', 'uz', 'hy')
+KA_DOTS, FA_DOTS, UR_DOTS = (0.230, 0.379, 0.022, 0.038), (0.744, 0.379, 0.022, 0.038), (0.743, 0.395, 0.022, 0.038)
+
 
 # =============================================================================== 06
 EP06 = E(
@@ -290,7 +295,7 @@ EP08 = E(
           es='Se abre con la reserva escrita arriba — quién, qué coche, las fechas, el estado '
              '— para que nunca actúe sobre la fila equivocada.',
           shot='52-booking-row-menu', cam=(0.47, 0.45, 1.26),
-          ring=(0.368, 0.398, 0.204, 0.100),
+          ring={'en': (0.370, 0.352, 0.277, 0.098), **dict.fromkeys(ROW_MENU, (0.369, 0.315, 0.249, 0.096)), 'ka': KA_DOTS, 'fa': FA_DOTS, 'ur': UR_DOTS},
           label_en='The row menu', label_es='El menú de la fila'),
 
         B(en='Change Car moves this booking onto a different vehicle. Reopen Booking brings a '
@@ -298,16 +303,16 @@ EP08 = E(
           es='Cambiar coche mueve esta reserva a otro vehículo. Reabrir reserva devuelve una '
              'terminada. Ambas arrastran los peajes consigo, así que úselas a conciencia.',
           cam=(0.47, 0.545, 1.28),
-          point=(0.42, 0.520),
-          ring=(0.368, 0.500, 0.204, 0.090)),
+          point={'en': (0.42, 0.637), **dict.fromkeys(ROW_MENU, (0.42, 0.567)), 'ka': (0.241, 0.398), 'fa': (0.755, 0.398), 'ur': (0.754, 0.414)},
+          ring={'en': (0.370, 0.619, 0.277, 0.038), **dict.fromkeys(ROW_MENU, (0.369, 0.543, 0.249, 0.045)), 'ka': KA_DOTS, 'fa': FA_DOTS, 'ur': UR_DOTS}),
 
         B(en='Charges, Booking Info, View Tolls and View Violations are the read-only ones — '
              'what this booking has been billed, and why.',
           es='Cargos, Información de la reserva, Ver peajes y Ver multas son las de solo '
              'lectura: qué se le ha facturado a esta reserva, y por qué.',
           cam=(0.47, 0.660, 1.28),
-          point=(0.42, 0.646),
-          ring=(0.368, 0.592, 0.204, 0.176)),
+          point={'en': (0.42, 0.720), **dict.fromkeys(ROW_MENU, (0.42, 0.646)), 'ka': (0.241, 0.398), 'fa': (0.755, 0.398), 'ur': (0.754, 0.414)},
+          ring={'en': (0.370, 0.666, 0.277, 0.135), **dict.fromkeys(ROW_MENU, (0.369, 0.592, 0.249, 0.183)), 'ka': KA_DOTS, 'fa': FA_DOTS, 'ur': UR_DOTS}),
 
         B(en='Create Invoice takes the unpaid tolls on this booking and turns them into one '
              'invoice for the driver — the tool for when the card is gone and the tolls are '
@@ -316,8 +321,9 @@ EP08 = E(
              'sola factura para el conductor: la herramienta para cuando la tarjeta ya no '
              'está y los peajes sí.',
           cam=(0.47, 0.718, 1.30),
-          point=(0.42, 0.718),
-          ring=(0.368, 0.700, 0.204, 0.038),
+          # The English and Spanish captures have no Create Invoice item: nothing is marked.
+          point={'en': None, **dict.fromkeys(ROW_MENU, (0.42, 0.720)), 'ka': (0.241, 0.398), 'fa': (0.755, 0.398), 'ur': (0.754, 0.414)},
+          ring={'en': None, **dict.fromkeys(ROW_MENU, (0.369, 0.700, 0.249, 0.036)), 'ka': KA_DOTS, 'fa': FA_DOTS, 'ur': UR_DOTS},
           label_en='Create Invoice', label_es='Crear factura'),
 
         B(en='Charge booking bills it now. Rental Agreement sends or re-sends the contract. '
@@ -325,8 +331,8 @@ EP08 = E(
           es='Cobrar reserva la factura ahora. Contrato de alquiler envía o reenvía el '
              'contrato. Diez acciones, y ninguna necesita otra pantalla.',
           cam=(0.47, 0.852, 1.28),
-          point=(0.42, 0.835),
-          ring=(0.368, 0.816, 0.204, 0.076)),
+          point={'en': (0.42, 0.836), **dict.fromkeys(ROW_MENU, (0.42, 0.837)), 'ka': (0.241, 0.398), 'fa': (0.755, 0.398), 'ur': (0.754, 0.414)},
+          ring={'en': (0.370, 0.819, 0.277, 0.066), **dict.fromkeys(ROW_MENU, (0.369, 0.813, 0.249, 0.045)), 'ka': KA_DOTS, 'fa': FA_DOTS, 'ur': UR_DOTS}),
 
         B(en='The Scheduler is the same bookings drawn against time — one row per vehicle, '
              'one bar per booking.',

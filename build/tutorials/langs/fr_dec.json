@@ -1,0 +1,436 @@
+{
+ "65": {
+  "title": "Commandes vocales : dites-le, et le portail l’ouvre",
+  "sub": "Conçu pour le téléphone : réservations, dates et véhicules sans menus. Le dernier clic est à vous.",
+  "lines": [
+   {
+    "text": "Sur un téléphone, les menus et les petits tableaux font perdre du temps. Désormais, il suffit de dire ce qu’il vous faut. Touchez le micro en haut de l’écran.",
+    "label": "Le micro"
+   },
+   {
+    "text": "La première fois, le navigateur demande l’accès au micro. Autorisez-le. Quand le portail indique qu’il écoute, parlez."
+   },
+   {
+    "text": "Par exemple : « Affiche mes réservations de janvier ». Ce que le portail a entendu s’affiche sous le bouton.",
+    "label": "Dites-le"
+   },
+   {
+    "text": "Les réservations s’ouvrent, et les dates sont déjà réglées : du premier au trente et un janvier. Votre recherche précédente est effacée.",
+    "label": "Les filtres sont déjà réglés"
+   },
+   {
+    "text": "Maintenant, une réservation est ouverte devant vous, et le locataire veut garder la voiture. Touchez le micro et dites : « Prolonge de trois jours ». Pas de nom, pas de numéro. La commande s’applique à la réservation que vous regardez.",
+    "label": "La réservation à l’écran"
+   },
+   {
+    "text": "La fenêtre s’ouvre avec la nouvelle date de fin déjà remplie : le quinze au lieu du douze. Vérifiez-la, puis cliquez vous-même sur « Enregistrer les modifications »."
+   },
+   {
+    "text": "De la même façon, vous pouvez dire « Modifie » ou « Annule cette réservation ». Rien n’est enregistré, réservé ou annulé tant que vous n’avez pas appuyé sur le dernier bouton.",
+    "label": "Le dernier clic est à vous"
+   },
+   {
+    "text": "Pour réserver une voiture, dites sa plaque et les dates.",
+    "label": "Réserver à la voix"
+   },
+   {
+    "text": "La fenêtre de réservation s’ouvre pour cette voiture, avec les jours déjà choisis. Ajoutez le conducteur et terminez."
+   },
+   {
+    "text": "Sur un ordinateur, le micro se trouve à côté du logo.",
+    "label": "Sur ordinateur"
+   },
+   {
+    "text": "Là, vous pouvez désigner une ligne : « Prolonge la troisième réservation de cinq jours »."
+   },
+   {
+    "text": "La troisième réservation du tableau s’ouvre, avec cinq jours de plus."
+   },
+   {
+    "text": "Si plusieurs réservations correspondent, par exemple deux pour le même locataire, choisissez la bonne dans la liste.",
+    "label": "Plusieurs résultats"
+   },
+   {
+    "text": "La voix ouvre aussi d’autres pages : « Ouvrir les comptes de péage ». « Ajouter un conducteur ». « Afficher le véhicule », suivi de la plaque. Seules les pages de votre propre menu peuvent s’ouvrir.",
+    "label": "Autres commandes"
+   },
+   {
+    "text": "Parlez dans la langue choisie sur le portail. Les dix-huit fonctionnent. Utilisez Chrome ou Safari : s’il n’y a pas de bouton micro, c’est que ce navigateur ne sait pas écouter.",
+    "label": "Dix-huit langues"
+   }
+  ]
+ },
+ "66": {
+  "title": "L’assurance de votre voiture, depuis une photo de la carte",
+  "sub": "Responsabilité civile et tous risques, chacune avec sa police, ses dates et son document",
+  "lines": [
+   {
+    "text": "Votre propre assurance se trouve directement dans la fiche du véhicule. Ouvrez le véhicule et choisissez l’onglet « Tarification ».",
+    "label": "Modifier le Véhicule · Tarification"
+   },
+   {
+    "text": "En bas se trouve « Assurance » : la responsabilité civile à gauche, l’assurance tous risques à droite. Chacune a sa propre police.",
+    "label": "Assurance"
+   },
+   {
+    "text": "Cliquez sur « Ajouter une assurance »."
+   },
+   {
+    "text": "Commencez par la carte d’assurance. Prenez-la en photo, importez une photo ou un PDF, ou faites la photo avec votre téléphone.",
+    "label": "La carte d’assurance"
+   },
+   {
+    "text": "Le portail lit la carte pour vous. La compagnie, le numéro de police et les dates se remplissent tout seuls. Vérifiez-les.",
+    "label": "Lue pour vous"
+   },
+   {
+    "text": "Le document est aussi comparé à la voiture. Si la police concerne un autre véhicule, ou si elle est au nom d’une autre personne, un avertissement s’affiche. Il ne vous empêche pas d’enregistrer.",
+    "label": "Comparé à la voiture"
+   },
+   {
+    "text": "Cliquez sur « Enregistrer l’assurance ». Si la voiture existe déjà, l’assurance est enregistrée tout de suite. Si elle est nouvelle, l’assurance est enregistrée en même temps que le véhicule.",
+    "label": "Enregistrer l’assurance"
+   },
+   {
+    "text": "La page montre maintenant la compagnie, le numéro de police, les dates et le document. Une fois la date de fin passée, elle indique que la police a expiré.",
+    "label": "Toujours sous la main"
+   },
+   {
+    "text": "C’est votre propre assurance sur la voiture. L’assurance d’une seule location se note dans la réservation : l’épisode cinquante-neuf vous montre comment.",
+    "label": "Pour la voiture, pas pour une location"
+   }
+  ]
+ },
+ "9": {
+  "title": "Où arrivent vos péages",
+  "sub": "La liste que remplissent les sociétés de péage, et celle que vous chargez vous-même",
+  "lines": [
+   {
+    "text": "« Péages et infractions », puis « Péages ». Tous les péages que le système a récupérés pour vous sont ici, les plus récents en premier.",
+    "label": "Péages"
+   },
+   {
+    "text": "Il y en a des centaines sur ce compte, dix par page. Personne ne les a saisis : ils sont arrivés parce que les comptes de péage de l’épisode trois sont connectés."
+   },
+   {
+    "text": "Lisez la ligne à partir de la gauche. La date, l’heure, la plaque et l’autorité de péage qui a facturé : GSP, NYSTA, NJTP, PANYNJ. C’est le nom de la route, dans les abréviations de l’autorité.",
+    "say": "Lisez la ligne à partir de la gauche. La date, l’heure, la plaque et l’autorité de péage qui a facturé : G S P, NYSTA, N J T P, P A N Y N J. C’est le nom de la route, dans les abréviations de l’autorité."
+   },
+   {
+    "text": "Viennent ensuite deux montants, et c’est leur différence qui compte. « Montant », c’est ce que la route a facturé. « Montant ajusté », c’est ce que paie le conducteur.",
+    "label": "Montant et montant ajusté"
+   },
+   {
+    "text": "Le « Statut » donne le résultat. « Réussi » : l’argent est passé. « Nouveau » : le péage n’est pas encore facturé. « Échec » : la carte a été refusée, et le péage part dans l’écran « Paiements échoués ».",
+    "label": "Statut"
+   },
+   {
+    "text": "« Trajet du propriétaire » est à retenir. La voiture n’était pas en réservation à ce moment-là : il n’y a donc aucun conducteur à facturer, et le péage est pour vous. Si vous en voyez beaucoup, c’est en général qu’il manque une réservation, pas que vous étiez au volant.",
+    "label": "Trajet du propriétaire"
+   },
+   {
+    "text": "Les lignes « Frais d’inscription » ne sont pas des péages. Ce sont les frais facturés une fois par réservation. Ils sont dans la même liste parce qu’ils sont débités de la même façon."
+   },
+   {
+    "text": "Cette liste, ce sont les autorités qui vous l’envoient. Pour aller chercher les péages vous-même, il y a un second écran : « Transactions de péage ».",
+    "label": "Transactions de péage"
+   },
+   {
+    "text": "Choisissez un compte, choisissez les dates et cliquez sur « Charger les transactions ». Le portail lit le site de l’autorité en direct, sans attendre la prochaine collecte prévue.",
+    "label": "Charger les transactions"
+   },
+   {
+    "text": "Le résultat est plus détaillé que la liste des péages : le fournisseur, le transpondeur, le nom de l’installation, et les gares d’entrée et de sortie.",
+    "label": "Installation, entrée, sortie"
+   },
+   {
+    "text": "Les nouveaux péages s’enregistrent tout seuls. Vous n’avez plus rien à faire. Un message indique combien ont été enregistrés, combien vous aviez déjà et combien ne correspondent à aucune voiture.",
+    "label": "Enregistrés pour vous"
+   },
+   {
+    "text": "Excel et PDF exportent exactement ce qui est à l’écran, filtres compris. C’est le moyen le plus rapide de répondre à un conducteur qui affirme qu’un péage n’est pas le sien.",
+    "label": "Excel et PDF"
+   }
+  ]
+ },
+ "24": {
+  "title": "Turo, partie 3 : l’agent sur téléphone",
+  "sub": "Installer My E-Z Toll, les quatre réglages qui le gardent actif, et la vérification",
+  "lines": [
+   {
+    "text": "Cette étape est facultative. Vos trajets arrivent déjà par les e-mails de Turo, et le fichier des revenus fait le lien avec vos voitures : c’est l’épisode soixante-deux. L’application est un plus, pour ceux qui veulent aussi qu’un téléphone lise leur page Turo.",
+    "label": "Télécharger"
+   },
+   {
+    "text": "Pour obtenir l’application, cliquez sur l’icône Android en bas de n’importe quelle page du portail."
+   },
+   {
+    "text": "Sur un téléphone Android, sous My E-Z Toll Owner, touchez « Disponible sur Google Play » et installez-la comme n’importe quelle application.",
+    "label": "My E-Z Toll — Owner"
+   },
+   {
+    "text": "Ouvrez l’application et connectez-vous avec l’e-mail et le mot de passe du portail. Cela suffit pour la lancer. Il n’y a pas d’autre bouton.",
+    "label": "L’application My E-Z Toll"
+   },
+   {
+    "text": "L’application montre votre activité en un coup d’œil. La partie qui communique avec Turo travaille discrètement en arrière-plan."
+   },
+   {
+    "text": "Maintenant, quatre réglages du téléphone, pour qu’Android n’arrête pas l’application. Ouvrez les paramètres du téléphone, puis « Applications », puis My E-Z Toll. Premièrement : les notifications doivent être autorisées.",
+    "label": "Infos sur l’application"
+   },
+   {
+    "text": "Deuxièmement : désactivez la gestion de l’application en cas d’inutilisation. Sinon, après quelques semaines calmes, Android lui retire ses autorisations."
+   },
+   {
+    "text": "Troisièmement : la batterie. Choisissez « Sans restriction ». Sinon, le téléphone met l’application en veille, et les réservations Turo l’attendent.",
+    "label": "Batterie"
+   },
+   {
+    "text": "Quatrièmement : l’affichage par-dessus les autres applications. Certains téléphones l’appellent « Superposition aux autres applis ». Activez ce réglage. L’application en a besoin pour ouvrir les pages Turo.",
+    "label": "Superposition"
+   },
+   {
+    "text": "Vérifiez maintenant dans le portail : « Entreprise », « Paramètres », « Agents Turo ». Votre téléphone doit y figurer avec une étiquette verte « Actif ».",
+    "label": "Agents Turo"
+   },
+   {
+    "text": "Vous pouvez vous connecter sur plusieurs téléphones. Un seul travaille à la fois. Les autres attendent et prennent le relais s’il s’arrête."
+   },
+   {
+    "text": "Si votre téléphone est indiqué « Hors ligne », ouvrez simplement l’application une fois. Gardez le téléphone chargé et connecté à Internet, et c’est tout.",
+    "label": " "
+   }
+  ]
+ },
+ "27": {
+  "title": "HQ Rental Software, partie 1 : la connexion",
+  "sub": "Les deux clés que HQ vous donne, et ce qui se passe une fois qu’elles sont saisies",
+  "lines": [
+   {
+    "text": "Si vous gérez vos locations dans HQ Rental Software, le portail peut les lire directement là-bas. Vous continuez à travailler dans HQ. Rien n’est saisi deux fois.",
+    "label": "Vos réservations, dans le portail"
+   },
+   {
+    "text": "Vos réservations arrivent avec une étiquette qui indique d’où elles viennent, et les péages de chacune sont encaissés comme HQ encaisse tout le reste.",
+    "label": "D’où vient la réservation"
+   },
+   {
+    "text": "Pour cela, il nous faut deux clés de HQ. Les deux y sont déjà. Il suffit de les trouver et de les copier.",
+    "label": "HQ · Integrations"
+   },
+   {
+    "text": "Dans HQ, ouvrez Settings, la roue dentée à gauche, puis Integrations."
+   },
+   {
+    "text": "La première carte est Custom Integration Kit. Elle doit indiquer Enabled. Si elle indique Enable, cliquez une fois : cela crée l’utilisateur avec lequel le portail se connecte.",
+    "label": "Custom Integration Kit"
+   },
+   {
+    "text": "Passons à la première clé. Revenez dans Settings et ouvrez la section Integrations.",
+    "label": "Tenant API Token"
+   },
+   {
+    "text": "À droite se trouve Tenant API Token. Cette clé indique quelle entreprise vous êtes. Sélectionnez-la et copiez-la."
+   },
+   {
+    "text": "Traitez-la comme un mot de passe. Toute personne qui la possède peut lire vos réservations."
+   },
+   {
+    "text": "La seconde clé appartient à un utilisateur. Ouvrez User Management, puis Users.",
+    "label": "Users"
+   },
+   {
+    "text": "Dans la liste, celui qu’il vous faut s’appelle Custom Integration. Cliquez sur son nom."
+   },
+   {
+    "text": "Un formulaire s’ouvre. Vers le bas se trouve User API Token. C’est la seconde clé : copiez-la aussi.",
+    "label": "User API Token"
+   },
+   {
+    "text": "À côté, il y a Generate new token. Ne cliquez dessus que si la clé est tombée entre de mauvaises mains. La nouvelle désactive l’ancienne, et la connexion s’arrête avec elle."
+   },
+   {
+    "text": "Passons au portail. Ouvrez « Administration », puis « Paramètres », et ajoutez le plugin HQ Rental Software. Choisissez votre région et collez les deux clés. Personne d’autre n’en a besoin : ne les envoyez jamais par e-mail.",
+    "label": "Le portail · Administration → Paramètres"
+   },
+   {
+    "text": "Cliquez sur « Ajouter une intégration », puis sur « Synchroniser maintenant ». L’épisode soixante-quatre vous guide pas à pas."
+   },
+   {
+    "text": "Une fois l’intégration activée, cette page apparaît, au nom de HQ. Un onglet pour les réservations qui vous attendent, un pour les conducteurs, un pour les voitures trouvées dans HQ, et un historique.",
+    "label": "Le portail · HQ Rental Software"
+   },
+   {
+    "text": "Et la page des réservations gagne un bouton : « Récupérer depuis HQ Rental Software ». Cliquez une fois, et le premier chargement démarre.",
+    "label": "Récupérer depuis HQ Rental Software"
+   },
+   {
+    "text": "Ensuite, vous n’avez plus rien à faire. Le portail interroge HQ tout seul, environ une fois par heure, et les trois vidéos suivantes montrent ce qu’il en rapporte."
+   }
+  ]
+ },
+ "32": {
+  "title": "Recouvrement, partie 2 : la file d’attente",
+  "sub": "Lire un dossier, le transmettre ou le refuser",
+  "lines": [
+   {
+    "text": "La file a un onglet par étape : en attente d’approbation, en attente d’envoi, chez la société, recouvrement partiel, refusés.",
+    "label": "En attente d’approbation"
+   },
+   {
+    "text": "Une ligne raconte toute l’histoire : qui, quelle location, ce qui est dû et ce qui serait réclamé, c’est-à-dire la dette plus la commission de la société, indiquée en dessous.",
+    "label": "Dû · Réclamation"
+   },
+   {
+    "text": "Ensuite, on voit depuis combien de jours c’est en retard, combien de relances sont parties, à quelle société le dossier est destiné et où il en est."
+   },
+   {
+    "text": "Cliquez sur le conducteur, et le dossier s’ouvre. Il contient tout ce qui fonde la décision, figé au jour de sa création.",
+    "label": "Le dossier"
+   },
+   {
+    "text": "Ce qui est dû, ligne par ligne : les péages et les infractions jamais payés, et la date du plus ancien.",
+    "label": "Ce qui est dû"
+   },
+   {
+    "text": "Ce qui a été envoyé au conducteur, lettre par lettre, avec la date de chaque envoi.",
+    "label": "Ce qui a été envoyé"
+   },
+   {
+    "text": "Et pourquoi la carte n’a pas payé, avec le pays que nous avons pour le conducteur. Ce sont les deux premières questions d’une société de recouvrement.",
+    "label": "Pourquoi la carte n’a pas payé"
+   },
+   {
+    "text": "Si le dossier vaut la peine, cochez-le et cliquez sur « Transmettre ». Une confirmation vous est demandée, car à partir de là, un tiers contacte votre client.",
+    "label": "Transmettre"
+   },
+   {
+    "text": "Sinon, cliquez sur « Refuser » et dites pourquoi. La raison reste dans le dossier : dans un an, il dira encore ce que vous saviez aujourd’hui.",
+    "label": "Refusé"
+   },
+   {
+    "text": "Certaines sociétés n’acceptent pas les dossiers par voie électronique. Le dossier attend alors dans « En attente d’envoi ». Téléchargez-le, envoyez-le et cliquez sur « Je l’ai transmis moi-même ».",
+    "label": "En attente d’envoi"
+   },
+   {
+    "text": "Parfois, la société refuse un dossier. L’onglet « Refusés par la société » montre pourquoi, avec ses propres mots, et un lien vers la page où il faut corriger quelque chose.",
+    "label": "Refusés par la société"
+   },
+   {
+    "text": "Corrigez : « Modifier les coordonnées du conducteur » se trouve dans le menu de la ligne. Cliquez ensuite sur « Envoyer à l’agence », et le dossier repart."
+   },
+   {
+    "text": "Une fois le dossier accepté, l’onglet « Chez la société » affiche son numéro, à donner quand vous l’appelez. Il montre aussi que la facture du conducteur est close : désormais, la dette se paie à la société, et non à vous.",
+    "label": "Chez la société"
+   }
+  ]
+ },
+ "1": {
+  "title": "Visite guidée du portail",
+  "sub": "Où tout se trouve, et le seul réglage qui cache vos données",
+  "lines": [
+   {
+    "text": "Connectez-vous sur owner.myeztoll.com, et voici la première chose que vous voyez : le « Panneau de Contrôle ».",
+    "label": "Le Panneau de Contrôle",
+    "say": "Connectez-vous sur owner point my e z toll point com, et voici la première chose que vous voyez : le « Panneau de Contrôle »."
+   },
+   {
+    "text": "Douze cartes, une pour chaque chose que vous ferez ici. Chacune affiche un chiffre en direct : combien de véhicules vous avez, combien de paiements demandent votre attention."
+   },
+   {
+    "text": "La vraie navigation, c’est la barre latérale à gauche. Elle est organisée par tâche, et non par écran.",
+    "label": "La barre latérale"
+   },
+   {
+    "text": "« Entreprise », « Facturation », « Réservations », « Véhicules », « Conducteurs », « Partenariat », « Paiements », « Péages et infractions », « Rapports », « SMS et e-mail », « Administration ». Cliquez sur un groupe pour l’ouvrir."
+   },
+   {
+    "text": "Le groupe se déplie sur place. Ce que vous regardiez reste à l’écran."
+   },
+   {
+    "text": "En haut à droite, le choix de la langue. Tout ce que montre cette série fonctionne de la même façon dans toutes les langues de la liste.",
+    "label": "Langue"
+   },
+   {
+    "text": "Juste à côté, « Aide ». Elle sait sur quelle page vous êtes et répond sur cette page, pas sur le produit en général.",
+    "label": "Aide"
+   },
+   {
+    "text": "À côté du logo, le micro. Appuyez dessus, dites ce qu’il vous faut, et la page s’ouvre. L’épisode soixante-cinq vous montre comment.",
+    "label": "Commandes vocales"
+   },
+   {
+    "text": "Et en haut à gauche, le nom de votre entreprise. Il compte plus qu’il n’y paraît.",
+    "label": "Au nom de qui vous travaillez"
+   },
+   {
+    "text": "Si vous êtes administrateur ou partenaire, vous pouvez travailler au nom de tout propriétaire auquel vous avez accès. Chaque page montre alors ce propriétaire, et personne d’autre."
+   },
+   {
+    "text": "Donc, quand une page semble vide et que vous êtes sûr qu’elle ne devrait pas l’être, regardez d’abord ici. Un mauvais propriétaire sélectionné est la cause la plus fréquente d’un écran vide."
+   },
+   {
+    "text": "Voilà tout le plan. Dans le prochain épisode, nous fixons les règles de votre activité, avant même la première réservation.",
+    "label": " "
+   }
+  ]
+ },
+ "5": {
+  "title": "Ajouter vos véhicules",
+  "sub": "Un tableur, une voiture à la main, ou directement depuis une société de péage",
+  "lines": [
+   {
+    "text": "Il y a plusieurs façons d’ajouter vos véhicules au système. La plus rapide dépend de l’endroit où se trouve déjà votre liste.",
+    "label": "Cinq façons de faire"
+   },
+   {
+    "text": "Si vous utilisez déjà une plateforme de réservation, comme HQ Rental, Renteon, RENTALL ou TSD, récupérez-y vos véhicules : ils arrivent avec leurs réservations. Si une société de péage connaît déjà vos voitures, créez-les à partir d’elle, et le transpondeur est associé d’office."
+   },
+   {
+    "text": "Si vous avez un tableur, cliquez sur « Importer »."
+   },
+   {
+    "text": "Déposez le fichier. CSV, xlsx et xls fonctionnent tous, et les colonnes sont reconnues pour vous : vous n’avez rien à associer à la main.",
+    "label": "Importer des véhicules",
+    "say": "Déposez le fichier. C S V et les deux formats Excel, l’ancien et le nouveau, fonctionnent tous, et les colonnes sont reconnues pour vous : vous n’avez rien à associer à la main."
+   },
+   {
+    "text": "Deux colonnes sont obligatoires : le numéro de plaque et l’État de la plaque. Ensemble, ils identifient le véhicule auprès d’une société de péage. Si l’État manque dans le fichier, vous pourrez le compléter ensuite en une seule action."
+   },
+   {
+    "text": "Pour une ou deux voitures, c’est plus rapide à la main. Cliquez sur « Ajouter un véhicule »."
+   },
+   {
+    "text": "Quatre onglets : « Informations de Base », « Tarification », « Emplacement » et « Photos ». Remplissez le premier maintenant, les autres peuvent attendre. Les photos s’ajoutent une fois la voiture enregistrée.",
+    "label": "La fiche du véhicule"
+   },
+   {
+    "text": "Le titre et la description, c’est ce que lit le locataire. Le titre est obligatoire, et c’est le nom que portera cette voiture sur tous les autres écrans."
+   },
+   {
+    "text": "Deux cases décident si elle est visible. « Publier l’annonce » la met sur votre vitrine. « Afficher sur My E-Z Wheels » l’ajoute à la place de marché commune.",
+    "label": "Où elle est publiée"
+   },
+   {
+    "text": "C’est la ligne « Systèmes de péage » qui décide si cette voiture peut être facturée. « Ajouter » y rattache une société de péage. Une liste vide ici est la raison la plus fréquente pour laquelle un péage arrive sans personne à facturer.",
+    "label": "Systèmes de péage"
+   },
+   {
+    "text": "Viennent ensuite les « Informations du Véhicule ». Type, marque, modèle, année, couleurs. Et le nombre d’essieux : deux pour une voiture de tourisme. Les camions et les camping-cars paient les péages selon leurs essieux.",
+    "label": "Informations du Véhicule"
+   },
+   {
+    "text": "Le numéro de plaque et l’État de la plaque. Ce sont les deux champs les plus importants de la fiche : si l’État est faux, la société de péage ne reconnaîtra jamais cette voiture."
+   },
+   {
+    "text": "Le VIN et l’IMEI du traceur GPS sont facultatifs. Mais c’est l’IMEI qui relie un traceur à cette voiture, et c’est le traceur qui permet au système de trouver un péage que la société ne vous a jamais facturé.",
+    "say": "Le V I N et le numéro I M E I du traceur GPS sont facultatifs. Mais c’est l’I M E I qui relie un traceur à cette voiture, et c’est le traceur qui permet au système de trouver un péage que la société ne vous a jamais facturé."
+   },
+   {
+    "text": "« Enregistrer le Véhicule ». Et voilà une voiture ajoutée. La suite : l’étape que beaucoup sautent, avant de se demander pendant un mois où est passé leur argent.",
+    "label": "Enregistrer le Véhicule"
+   }
+  ]
+ }
+}

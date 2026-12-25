@@ -1,0 +1,435 @@
+{
+ "65": {
+  "title": "Talekommandoer: si det, så åpner portalen det",
+  "sub": "Laget for telefonen: bookinger, datoer og kjøretøy uten menyer. Du trykker på den siste knappen.",
+  "lines": [
+   {
+    "text": "På telefonen går det tregt med menyer og små tabeller. Nå kan du bare si hva du trenger. Trykk på mikrofonen øverst på skjermen.",
+    "label": "Mikrofonen"
+   },
+   {
+    "text": "Første gang spør nettleseren om å få bruke mikrofonen. Tillat det. Når du ser Lytter, kan du snakke."
+   },
+   {
+    "text": "For eksempel: Vis bestillingene mine for januar. Det som ble oppfattet, står under knappen.",
+    "label": "Si det"
+   },
+   {
+    "text": "Bookingene åpnes, og datoene er allerede satt: fra første til trettiførste januar. Et søk du gjorde tidligere, blir fjernet.",
+    "label": "Filtrene settes for deg"
+   },
+   {
+    "text": "Nå har du en booking foran deg, og leietakeren vil beholde bilen lenger. Trykk på mikrofonen og si: Forleng med tre dager. Ikke noe navn, ikke noe nummer. Det gjelder bookingen du ser på.",
+    "label": "Bookingen på skjermen"
+   },
+   {
+    "text": "Vinduet åpnes med den nye sluttdatoen fylt inn: den femtende i stedet for den tolvte. Sjekk den, og trykk selv på Lagre endringer."
+   },
+   {
+    "text": "På samme måte kan du si Rediger, eller Avbestill denne bookingen. Ingenting blir lagret, booket eller avbestilt før du trykker på den siste knappen.",
+    "label": "Du trykker på den siste knappen"
+   },
+   {
+    "text": "For å booke en bil sier du skiltnummeret og datoene.",
+    "label": "Book med stemmen"
+   },
+   {
+    "text": "Bookingvinduet åpnes for den bilen, med dagene valgt. Legg til sjåføren og fullfør."
+   },
+   {
+    "text": "På en datamaskin er mikrofonen ved siden av logoen.",
+    "label": "På datamaskin"
+   },
+   {
+    "text": "Der kan du si hvilken rad det gjelder: Forleng den tredje bestillingen med fem dager."
+   },
+   {
+    "text": "Da åpnes den tredje bookingen i tabellen, med fem dager lagt til."
+   },
+   {
+    "text": "Hvis flere bookinger passer, for eksempel to for samme leietaker, velger du den riktige i listen.",
+    "label": "Flere treff"
+   },
+   {
+    "text": "Den åpner andre sider også: Åpne bompengekontoer. Legg til en sjåfør. Vis kjøretøy, og skiltnummeret. Bare sidene i din egen meny kan åpnes.",
+    "label": "Annet du kan si"
+   },
+   {
+    "text": "Snakk språket portalen er satt til. Alle atten fungerer. Bruk Chrome eller Safari: Hvis det ikke er noen mikrofonknapp, kan ikke den nettleseren lytte.",
+    "label": "Atten språk"
+   }
+  ]
+ },
+ "66": {
+  "title": "Forsikringen på bilen din: legg den til med et bilde",
+  "sub": "Ansvar og fullkasko, hver med sin polise, sine datoer og sitt dokument",
+  "lines": [
+   {
+    "text": "Din egen forsikring på en bil ligger på selve kjøretøyet. Åpne kjøretøyet, og velg fanen Priser.",
+    "label": "Rediger kjøretøy · Priser"
+   },
+   {
+    "text": "Nederst finner du Forsikring: ansvar til venstre, fullkasko til høyre. Hver av dem har sin egen polise.",
+    "label": "Forsikring"
+   },
+   {
+    "text": "Trykk på Legg til forsikring."
+   },
+   {
+    "text": "Begynn med forsikringskortet. Ta et bilde, last opp et bilde eller en PDF, eller ta bildet med telefonen.",
+    "label": "Forsikringskortet"
+   },
+   {
+    "text": "Kortet leses for deg. Selskapet, polisenummeret og datoene fylles inn av seg selv. Sjekk at de stemmer.",
+    "label": "Lest for deg"
+   },
+   {
+    "text": "Dokumentet blir også sammenlignet med bilen. Hvis polisen gjelder et annet kjøretøy, eller står i en annen persons navn, får du en advarsel. Du kan likevel lagre.",
+    "label": "Sjekket mot bilen"
+   },
+   {
+    "text": "Trykk på Lagre forsikring. På en bil du allerede har, lagres den med en gang. På en ny bil lagres den sammen med kjøretøyet.",
+    "label": "Lagre forsikring"
+   },
+   {
+    "text": "Nå viser siden selskapet, polisenummeret, datoene og dokumentet. Når sluttdatoen er passert, står det at polisen er utløpt.",
+    "label": "Alltid for hånden"
+   },
+   {
+    "text": "Dette er din egen forsikring på bilen. Forsikringen for én enkelt utleie føres på bookingen: Episode femtini viser hvordan.",
+    "label": "Én bil, ikke én utleie"
+   }
+  ]
+ },
+ "9": {
+  "title": "Her havner bompengene dine",
+  "sub": "Listen bompengeselskapene fyller ut, og den du henter selv",
+  "lines": [
+   {
+    "text": "Bompenger og bøter, og så Bompenger. Her er hver passering systemet har hentet inn for deg, med de nyeste først.",
+    "label": "Bompenger"
+   },
+   {
+    "text": "Det er hundrevis av dem på denne kontoen, ti per side. Ingen har skrevet dem inn. De kom fordi bompengekontoene fra episode tre er koblet til."
+   },
+   {
+    "text": "Les raden fra venstre. Dato, tid, skilt og selskapet som krevde inn bompengene: GSP, NYSTA, NJTP, PANYNJ. Det er veien, med selskapets egen forkortelse.",
+    "say": "Les raden fra venstre. Dato, tid, skilt og selskapet som krevde inn bompengene: G S P, N Y S T A, N J T P, P A N Y N J. Det er veien, med selskapets egen forkortelse."
+   },
+   {
+    "text": "Så kommer to beløp, og det er forskjellen mellom dem som er poenget. Beløp er det veien kostet. Justert beløp er det sjåføren blir belastet.",
+    "label": "Beløp og Justert beløp"
+   },
+   {
+    "text": "Og Status er resultatet. Vellykket betyr at pengene er trukket. Ny betyr at det ikke er belastet ennå. Mislyktes betyr at kortet ble avvist, og den havner på skjermen Mislykkede betalinger.",
+    "label": "Status"
+   },
+   {
+    "text": "Eiertur er den du bør kjenne til. Det betyr at bilen ikke var på en booking da den passerte. Da er det ingen sjåfør å belaste, og bompengene er dine. Ser du mange av disse, mangler det som regel en booking. Det betyr ikke at du kjørte selv.",
+    "label": "Eiertur"
+   },
+   {
+    "text": "Rader med Registreringsgebyr er ikke bompenger i det hele tatt. Det er gebyret som tas én gang per booking, og det står i samme liste fordi det belastes på samme måte."
+   },
+   {
+    "text": "Den listen er det selskapene har sendt til deg. Det finnes en skjerm til, for når du vil hente dem selv: Bompengetransaksjoner.",
+    "label": "Bompengetransaksjoner"
+   },
+   {
+    "text": "Velg en konto, velg et tidsrom, og trykk på Last inn transaksjoner. Da leses selskapets portal direkte, akkurat nå, i stedet for å vente på neste planlagte innhenting.",
+    "label": "Last inn transaksjoner"
+   },
+   {
+    "text": "Det du får, er mer detaljert enn bompengelisten: leverandør, bombrikke, navnet på anlegget, og hvor bilen kjørte inn og ut.",
+    "label": "Anlegg, innkjøring, utkjøring"
+   },
+   {
+    "text": "Nye passeringer lagres av seg selv. Du trenger ikke å trykke på noe mer. En melding sier hvor mange som ble lagret, hvor mange du hadde fra før, og hvor mange som ikke passet til noen bil.",
+    "label": "Lagret for deg"
+   },
+   {
+    "text": "Excel og PDF eksporterer nøyaktig det som er på skjermen, med filtre og alt. Det er den raskeste måten å svare en sjåfør på som sier at en passering ikke er hans.",
+    "label": "Excel og PDF"
+   }
+  ]
+ },
+ "24": {
+  "title": "Turo, del 3: agenten på telefonen",
+  "sub": "Installere My E-Z Toll, de fire innstillingene som holder den i gang, og sjekke at den virker",
+  "lines": [
+   {
+    "text": "Dette trinnet er valgfritt. Turene dine kommer allerede fra e-postene fra Turo, og Inntjening-filen kobler bilene dine: episode sekstito. Appen er et tillegg, for eiere som også vil at en telefon skal lese Turo-siden deres.",
+    "label": "Last ned"
+   },
+   {
+    "text": "For å få appen klikker du på Android-ikonet nederst på en hvilken som helst side i portalen."
+   },
+   {
+    "text": "På en Android-telefon, under My E-Z Toll Eier, trykker du på Få den på Google Play og installerer den som en vanlig app.",
+    "label": "My E-Z Toll — Eier"
+   },
+   {
+    "text": "Åpne appen og logg inn med e-posten og passordet du bruker i portalen. Mer skal det ikke til for å starte den. Det er ingen ekstra knapp.",
+    "label": "My E-Z Toll-appen"
+   },
+   {
+    "text": "Appen viser deg virksomheten din med ett blikk. Delen som snakker med Turo, går stille i bakgrunnen."
+   },
+   {
+    "text": "Nå fire innstillinger på telefonen, så Android ikke stopper appen. Åpne telefonens Innstillinger, så Apper, så My E-Z Toll. For det første: Varsler må være tillatt.",
+    "label": "Appinformasjon"
+   },
+   {
+    "text": "For det andre: Slå av Administrer appen hvis den ikke brukes. Ellers tar Android fra appen tillatelsene etter noen stille uker."
+   },
+   {
+    "text": "For det tredje: Batteri. Velg Ubegrenset. Ellers setter telefonen appen i dvale, og Turo-bookingene blir liggende og vente på den.",
+    "label": "Batteri"
+   },
+   {
+    "text": "For det fjerde: Vises øverst. På noen telefoner heter det Vis over andre apper. Slå det på. Appen trenger det for å åpne Turo-sider.",
+    "label": "Vises øverst"
+   },
+   {
+    "text": "Sjekk det nå i portalen: Selskap, Innstillinger, Turo-agenter. Telefonen din skal stå der med en grønn Aktiv-etikett.",
+    "label": "Turo-agenter"
+   },
+   {
+    "text": "Du kan logge inn på mer enn én telefon. Bare én arbeider om gangen. De andre venter, og tar over hvis den stopper."
+   },
+   {
+    "text": "Hvis telefonen din vises som Frakoblet, åpner du bare appen én gang. Hold telefonen ladet og koblet til internett. Det er alt.",
+    "label": " "
+   }
+  ]
+ },
+ "27": {
+  "title": "HQ Rental Software, del 1: tilkoblingen",
+  "sub": "De to nøklene du får fra HQ, og hva som skjer når de er på plass",
+  "lines": [
+   {
+    "text": "Hvis du driver utleien din i HQ Rental Software, kan portalen lese bookingene rett derfra. Du fortsetter å arbeide i HQ. Ingenting skrives to ganger.",
+    "label": "Bookingene dine, i portalen"
+   },
+   {
+    "text": "Bookingene kommer med en etikett som sier hvor de er fra, og bompengene for hver av dem kreves inn på samme måte som HQ krever inn alt annet.",
+    "label": "Hvor bookingen kom fra"
+   },
+   {
+    "text": "For å sette det opp trenger vi to nøkler fra HQ. Begge ligger der allerede. Du skal bare finne dem og kopiere dem.",
+    "label": "HQ · Integrations"
+   },
+   {
+    "text": "I HQ åpner du Settings, tannhjulet til venstre, og så Integrations."
+   },
+   {
+    "text": "Det første kortet er Custom Integration Kit. Der skal det stå Enabled. Står det Enable, trykker du på det én gang. Da opprettes brukeren som portalen logger inn med.",
+    "label": "Custom Integration Kit"
+   },
+   {
+    "text": "Nå den første nøkkelen. Gå tilbake til Settings og åpne delen som heter Integrations.",
+    "label": "Tenant API Token"
+   },
+   {
+    "text": "Til høyre står Tenant API Token. Den nøkkelen sier hvilket selskap du er. Merk den og kopier den."
+   },
+   {
+    "text": "Behandle den som et passord. Alle som har den, kan lese bookingene dine."
+   },
+   {
+    "text": "Den andre nøkkelen tilhører en bruker. Åpne User Management, og så Users.",
+    "label": "Users"
+   },
+   {
+    "text": "Den du skal ha i listen, heter Custom Integration. Klikk på navnet."
+   },
+   {
+    "text": "Et skjema åpnes. Nesten nederst står User API Token. Det er den andre nøkkelen. Kopier den også.",
+    "label": "User API Token"
+   },
+   {
+    "text": "Ved siden av står Generate new token. Trykk bare på den hvis nøkkelen har kommet på avveie. En ny nøkkel gjør at den gamle slutter å virke, og da stopper tilkoblingen også."
+   },
+   {
+    "text": "Nå til portalen. Åpne Administrasjon, så Innstillinger, og legg til programtillegget HQ Rental Software. Velg regionen din og lim inn begge nøklene. Ingen andre trenger dem: Send dem aldri på e-post.",
+    "label": "Portalen · Administrasjon → Innstillinger"
+   },
+   {
+    "text": "Trykk på Legg til integrasjon, og så Synkroniser nå. Episode sekstifire går gjennom det trinn for trinn."
+   },
+   {
+    "text": "Når det er på, dukker denne siden opp, med navnet til HQ. Én fane for bookinger som venter på deg, én for sjåfører, én for bilene som ble funnet i HQ, og en historikk.",
+    "label": "Portalen · HQ Rental Software"
+   },
+   {
+    "text": "Og siden Bookinger får en ny knapp: Hent fra HQ Rental Software. Trykk på den én gang, så starter den første innlastingen.",
+    "label": "Hent fra HQ Rental Software"
+   },
+   {
+    "text": "Etter det trenger du ikke å trykke på noe. Portalen spør HQ av seg selv, omtrent én gang i timen, og de neste tre videoene viser hva den henter."
+   }
+  ]
+ },
+ "32": {
+  "title": "Inkasso, del 2: køen",
+  "sub": "Lese en sak, henvise den til inkasso, eller avslå den",
+  "lines": [
+   {
+    "text": "Køen har én fane for hvert trinn: venter på godkjenning, klar til sending, hos byrået, delvis inndrevet, avslått.",
+    "label": "Venter på godkjenning"
+   },
+   {
+    "text": "Én rad er hele historien på én linje: hvem, hvilken utleie, hva som skyldes, og hva som ville bli krevd. Det er gjelden pluss byråets gebyr, som står under.",
+    "label": "Skyldig · Krav"
+   },
+   {
+    "text": "Så hvor lenge det er forfalt, hvor mange varsler som er sendt, hvilket byrå saken skal til, og hvor den står nå."
+   },
+   {
+    "text": "Klikk på sjåføren, så åpnes saken. Her er alt avgjørelsen bygger på, slik det var den dagen saken ble opprettet.",
+    "label": "Saken"
+   },
+   {
+    "text": "Hva som er skyldig, post for post: bompengene og bøtene som aldri ble betalt, og datoen for den eldste.",
+    "label": "Hva som er skyldig"
+   },
+   {
+    "text": "Hva sjåføren ble tilsendt, brev for brev, med datoen hvert av dem gikk ut.",
+    "label": "Hva sjåføren ble tilsendt"
+   },
+   {
+    "text": "Og hvorfor kortet ikke betalte, sammen med landet vi har registrert på sjåføren. Det er de to tingene et inkassobyrå spør om først.",
+    "label": "Hvorfor kortet ikke betalte"
+   },
+   {
+    "text": "Hvis saken er verdt å sende videre, krysser du av for den og trykker på Henvis. Du blir bedt om å bekrefte, for fra det øyeblikket kontakter en tredjepart kunden din.",
+    "label": "Henvis"
+   },
+   {
+    "text": "Hvis ikke, trykker du på Avslå og sier hvorfor. Begrunnelsen blir liggende på saken, så neste år står det fortsatt der hva du visste i dag.",
+    "label": "Avslått"
+   },
+   {
+    "text": "Noen byråer tar ikke imot saker elektronisk. Da venter saken under Klar til sending. Last ned saksmappen, send den, og trykk på Jeg sendte den selv.",
+    "label": "Klar til sending"
+   },
+   {
+    "text": "Noen ganger avviser byrået en sak. Avvist viser hvorfor, med byråets egne ord, og med en lenke til siden der de vil ha noe rettet.",
+    "label": "Avvist"
+   },
+   {
+    "text": "Rett det opp: Rediger sjåførdetaljer ligger i menyen på raden. Trykk så på Send til inkassobyrå, og saken går ut på nytt."
+   },
+   {
+    "text": "Når byrået har fått saken, viser Hos byrået saksnummeret deres. Det oppgir du når du ringer dem. Der står det også at sjåførens faktura er lukket: Fra nå av betales gjelden gjennom byrået, ikke til deg.",
+    "label": "Hos byrået"
+   }
+  ]
+ },
+ "1": {
+  "title": "En omvisning i portalen",
+  "sub": "Hvor alt ligger, og den ene innstillingen som skjuler dataene dine",
+  "lines": [
+   {
+    "text": "Logg inn på owner.myeztoll.com, og dette er det første du ser: Kontrollpanel.",
+    "label": "Kontrollpanelet",
+    "say": "Logg inn på owner punktum my e z toll punktum com, og dette er det første du ser: Kontrollpanel."
+   },
+   {
+    "text": "Tolv kort, ett for hver ting du skal gjøre her. Hvert av dem har et ferskt tall: hvor mange kjøretøy du har, og hvor mange betalinger du må se på."
+   },
+   {
+    "text": "Den egentlige navigasjonen er sidemenyen til venstre. Den er gruppert etter oppgave, ikke etter skjerm.",
+    "label": "Sidemenyen"
+   },
+   {
+    "text": "Selskap, Fakturering, Bookinger, Kjøretøy, Sjåfører, Partnerskap, Betalinger, Bompenger og bøter, Rapporter, SMS og e-post, Administrasjon. Klikk på en gruppe for å åpne den."
+   },
+   {
+    "text": "Gruppen åpnes der den står. Ingenting av det du så på, forsvinner."
+   },
+   {
+    "text": "Øverst til høyre er språkvelgeren. Alt i denne serien fungerer helt likt på alle språkene som står der.",
+    "label": "Språk"
+   },
+   {
+    "text": "Ved siden av er Hjelp. Den vet hvilken side du er på, og svarer om den siden, ikke om produktet generelt.",
+    "label": "Hjelp"
+   },
+   {
+    "text": "Ved siden av logoen er mikrofonen. Trykk på den og si hva du trenger, så åpnes siden. Episode sekstifem viser hvordan.",
+    "label": "Talekommandoer"
+   },
+   {
+    "text": "Og øverst til venstre: navnet på selskapet ditt. Det er viktigere enn det ser ut til.",
+    "label": "Hvem du arbeider som"
+   },
+   {
+    "text": "Er du administrator eller partner, kan du arbeide som enhver eier du har tilgang til. Da viser hver side den eieren og ingen andre."
+   },
+   {
+    "text": "Så når en side ser tom ut, og du er sikker på at den ikke skal være det, se her først. Å arbeide som feil eier er den aller vanligste grunnen til at en skjerm er tom."
+   },
+   {
+    "text": "Det var hele kartet. I neste episode setter vi reglene for virksomheten din, før det finnes en eneste booking.",
+    "label": " "
+   }
+  ]
+ },
+ "5": {
+  "title": "Få bilparken inn i systemet",
+  "sub": "Et regneark, én bil for hånd, eller rett fra et bompengeselskap",
+  "lines": [
+   {
+    "text": "Det er mer enn én måte å få kjøretøy inn i systemet på. Hvilken som er raskest, avhenger av hvor listen din ligger i dag.",
+    "label": "Fem veier inn"
+   },
+   {
+    "text": "Bruker du allerede en bookingplattform, som HQ Rental, Renteon, RENTALL eller TSD, henter du bilparken derfra, og da følger bookingene med. Hvis et bompengeselskap allerede kjenner bilene dine, oppretter du dem derfra, og koblingen til bombrikken følger med på kjøpet."
+   },
+   {
+    "text": "Hvis det du har, er et regneark, trykker du på Importer."
+   },
+   {
+    "text": "Slipp filen her. CSV, xlsx og xls fungerer, og kolonnene kobles for deg. Du trenger ikke å koble noe for hånd.",
+    "label": "Importer kjøretøy"
+   },
+   {
+    "text": "To kolonner er påkrevd: skiltnummer og delstat for skiltet. Det er de to sammen som identifiserer et kjøretøy for et bompengeselskap. Mangler delstaten i filen, kan du fylle den inn etterpå i én operasjon."
+   },
+   {
+    "text": "For én eller to biler går det raskere for hånd. Legg til kjøretøy."
+   },
+   {
+    "text": "Fire faner: Grunninfo, Priser, Lokasjon og Bilder. Fyll ut den første nå, de andre kan vente. Bilder legges til etter at bilen er lagret.",
+    "label": "Kjøretøyskjemaet"
+   },
+   {
+    "text": "Tittel og beskrivelse er det leietakeren leser. Tittelen er påkrevd, og det er navnet bilen får på alle andre skjermer."
+   },
+   {
+    "text": "To avkrysningsbokser avgjør om bilen er synlig i det hele tatt. Publiser annonse legger den i nettbutikken din. Vis på My E-Z Wheels legger den til på den felles markedsplassen.",
+    "label": "Hvor den vises"
+   },
+   {
+    "text": "Bompengesystemer er raden som avgjør om bompenger for denne bilen kan belastes i det hele tatt. Legg til knytter et bompengeselskap til bilen. En tom liste her er den vanligste grunnen til at det kommer bompenger uten noen å belaste.",
+    "label": "Bompengesystemer"
+   },
+   {
+    "text": "Så Kjøretøyinformasjon. Type, merke, modell, år og farger. Og antall aksler: to for en personbil. Lastebiler og bobiler betaler bompenger etter aksler.",
+    "label": "Kjøretøyinformasjon"
+   },
+   {
+    "text": "Skiltnummer og delstat for skiltet. Disse to betyr mer enn alt annet i skjemaet: Er delstaten feil, vil selskapet aldri kjenne igjen denne bilen."
+   },
+   {
+    "text": "VIN og IMEI for GPS-sporer er valgfrie. Men det er IMEI-nummeret som knytter en sporer til denne bilen, og med en sporer kan systemet finne en passering selskapet aldri har krevd deg for.",
+    "say": "V I N og I M E I for GPS-sporer er valgfrie. Men det er I M E I-nummeret som knytter en sporer til denne bilen, og med en sporer kan systemet finne en passering selskapet aldri har krevd deg for."
+   },
+   {
+    "text": "Lagre kjøretøy. Da er én bil inne. Neste gang: trinnet folk hopper over, for så å lure i en måned på hvor pengene ble av.",
+    "label": "Lagre kjøretøy"
+   }
+  ]
+ }
+}

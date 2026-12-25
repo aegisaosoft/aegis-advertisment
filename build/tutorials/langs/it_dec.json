@@ -1,0 +1,435 @@
+{
+ "65": {
+  "title": "Comandi vocali: lo dica, e il portale lo apre",
+  "sub": "Pensati per il telefono: prenotazioni, date e veicoli senza menu. L'ultimo pulsante lo preme Lei.",
+  "lines": [
+   {
+    "text": "Sul telefono, i menu e le tabelle piccole sono lenti. Ora basta dire che cosa Le serve. Tocchi il microfono in alto sullo schermo.",
+    "label": "Il microfono"
+   },
+   {
+    "text": "La prima volta, il browser chiede di usare il microfono. Lo consenta. Quando vede In ascolto, parli."
+   },
+   {
+    "text": "Per esempio: Mostra le mie prenotazioni di gennaio. Quello che è stato sentito appare scritto sotto il pulsante.",
+    "label": "Lo dica"
+   },
+   {
+    "text": "Si aprono le prenotazioni, con le date già impostate: dal primo al trentuno gennaio. Una ricerca fatta in precedenza viene cancellata.",
+    "label": "Filtri già impostati"
+   },
+   {
+    "text": "Ora ha davanti una prenotazione, e il cliente vuole tenere l'auto più a lungo. Tocchi il microfono e dica: Estendi di tre giorni. Niente nome, niente numero. Vale per la prenotazione che sta guardando.",
+    "label": "La prenotazione sullo schermo"
+   },
+   {
+    "text": "Si apre la finestra con la nuova data di fine già inserita: il quindici invece del dodici. La controlli: poi tocca a Lei premere Salva modifiche."
+   },
+   {
+    "text": "Allo stesso modo può dire Modifica, oppure Annulla questa prenotazione. Nulla viene salvato, prenotato o annullato finché non preme l'ultimo pulsante.",
+    "label": "L'ultimo pulsante lo preme Lei"
+   },
+   {
+    "text": "Per prenotare un'auto, dica la targa e le date.",
+    "label": "Prenotare a voce"
+   },
+   {
+    "text": "Si apre la finestra di prenotazione per quell'auto, con quei giorni già scelti. Aggiunga il conducente e concluda."
+   },
+   {
+    "text": "Sul computer, il microfono è accanto al logo.",
+    "label": "Sul computer"
+   },
+   {
+    "text": "Lì può indicare la riga: Estendi la terza prenotazione di cinque giorni."
+   },
+   {
+    "text": "Si apre la terza prenotazione della tabella, con cinque giorni in più."
+   },
+   {
+    "text": "Se le prenotazioni possibili sono più di una, per esempio due dello stesso cliente, scelga quella giusta dall'elenco.",
+    "label": "Più risultati"
+   },
+   {
+    "text": "Apre anche altre pagine: Apri account pedaggi. Aggiungi un conducente. Mostra il veicolo, e la targa. Si possono aprire solo le pagine presenti nel Suo menu.",
+    "label": "Altre cose da dire"
+   },
+   {
+    "text": "Parli nella lingua impostata nel portale. Funzionano tutte e diciotto. Usi Chrome o Safari: se il pulsante del microfono non c'è, quel browser non può ascoltare.",
+    "label": "Diciotto lingue"
+   }
+  ]
+ },
+ "66": {
+  "title": "L'assicurazione della Sua auto: la aggiunga con una foto",
+  "sub": "Responsabilità civile e copertura completa, ognuna con polizza, date e documento",
+  "lines": [
+   {
+    "text": "La Sua assicurazione su un'auto si conserva nel veicolo stesso. Apra il veicolo e scelga la scheda Prezzi.",
+    "label": "Modifica veicolo · Prezzi"
+   },
+   {
+    "text": "In fondo c'è Assicurazione: responsabilità civile a sinistra, copertura completa a destra. Ognuna ha la propria polizza.",
+    "label": "Assicurazione"
+   },
+   {
+    "text": "Prema Aggiungi assicurazione."
+   },
+   {
+    "text": "Cominci dalla tessera assicurativa. Scatti una foto, carichi una foto o un PDF, oppure la fotografi con il telefono.",
+    "label": "La tessera assicurativa"
+   },
+   {
+    "text": "La tessera viene letta per Lei. La compagnia, il numero di polizza e le date si compilano da soli. Li controlli.",
+    "label": "Letta per Lei"
+   },
+   {
+    "text": "Il documento viene anche confrontato con l'auto. Se la polizza è di un altro veicolo, o è intestata a un'altra persona, compare un avviso. Può comunque salvare.",
+    "label": "Confrontata con l'auto"
+   },
+   {
+    "text": "Prema Salva assicurazione. Per un'auto già presente, il salvataggio è immediato. Per un'auto nuova, viene salvata insieme al veicolo.",
+    "label": "Salva assicurazione"
+   },
+   {
+    "text": "Ora la pagina mostra la compagnia, il numero di polizza, le date e il documento. Passata la data di fine, segnala che la polizza è scaduta.",
+    "label": "Sempre a portata di mano"
+   },
+   {
+    "text": "Questa è la Sua assicurazione sull'auto. Quella per un singolo noleggio si registra nella prenotazione: l'episodio cinquantanove mostra come.",
+    "label": "Un'auto, non un noleggio"
+   }
+  ]
+ },
+ "9": {
+  "title": "Dove arrivano i Suoi pedaggi",
+  "sub": "L'elenco compilato dagli enti, e quello che richiede Lei",
+  "lines": [
+   {
+    "text": "Pedaggi e multe, poi Pedaggi. Qui c'è ogni pedaggio che il sistema ha raccolto per Lei, dal più recente.",
+    "label": "Pedaggi"
+   },
+   {
+    "text": "In questo account sono centinaia, dieci per pagina. Nessuno li ha scritti a mano: sono arrivati perché gli account pedaggi dell'episodio tre sono collegati."
+   },
+   {
+    "text": "Legga la riga da sinistra. Data, ora, targa, e l'ente che ha addebitato il pedaggio: GSP, NYSTA, NJTP, PANYNJ. Indica la strada, con la sigla usata dall'ente.",
+    "say": "Legga la riga da sinistra. Data, ora, targa, e l'ente che ha addebitato il pedaggio: G S P, N Y S T A, N J T P, P A N Y N J. Indica la strada, con la sigla usata dall'ente."
+   },
+   {
+    "text": "Poi due importi, e quello che conta è la differenza. Importo è quanto ha chiesto la strada. Importo rettificato è quanto si addebita al conducente.",
+    "label": "Importo e Importo rettificato"
+   },
+   {
+    "text": "E Stato è l'esito. Riuscito significa che il denaro è stato incassato. Nuovo, che non è ancora stato addebitato. Non riuscito, che la carta ha rifiutato: quello va nella schermata Pagamenti non riusciti.",
+    "label": "Stato"
+   },
+   {
+    "text": "Viaggio del proprietario è la voce da conoscere. Significa che l'auto è passata fuori da ogni prenotazione: non c'è un conducente a cui addebitare, e il pedaggio è Suo. Se ne vede molti, di solito manca una prenotazione, non significa che guidasse Lei.",
+    "label": "Viaggio del proprietario"
+   },
+   {
+    "text": "Le righe Costo di registrazione non sono pedaggi. Sono il costo applicato una volta per prenotazione, e stanno nello stesso elenco perché si addebitano allo stesso modo."
+   },
+   {
+    "text": "Quell'elenco è ciò che gli enti Le hanno inviato. C'è una seconda schermata, per quando vuole andare a prenderli di persona: Transazioni di pedaggio.",
+    "label": "Transazioni di pedaggio"
+   },
+   {
+    "text": "Scelga un account, scelga le date e prema Carica transazioni. Il sistema legge il portale dell'ente in diretta, in quel momento, senza aspettare la prossima raccolta programmata.",
+    "label": "Carica transazioni"
+   },
+   {
+    "text": "Il risultato è più dettagliato dell'elenco dei pedaggi: il gestore, il transponder, il nome della struttura, e i caselli di entrata e di uscita.",
+    "label": "Struttura, ingresso, uscita"
+   },
+   {
+    "text": "I pedaggi nuovi si salvano da soli. Non deve premere altro. Un messaggio dice quanti sono stati salvati, quanti c'erano già, e quanti non corrispondono a nessuna auto.",
+    "label": "Salvati per Lei"
+   },
+   {
+    "text": "Excel e PDF esportano esattamente ciò che è sullo schermo, filtri compresi. È il modo più rapido per rispondere a un conducente che dice che un pedaggio non è suo.",
+    "label": "Excel e PDF"
+   }
+  ]
+ },
+ "24": {
+  "title": "Turo, parte 3: l'agente sul telefono",
+  "sub": "Installare My E-Z Toll, le quattro impostazioni che lo tengono attivo, e verificare che funzioni",
+  "lines": [
+   {
+    "text": "Questo passaggio è facoltativo. I Suoi viaggi arrivano già dalle e-mail di Turo, e il file Guadagni collega le Sue auto: episodio sessantadue. L'app è un extra, per chi vuole che anche un telefono legga la propria pagina Turo.",
+    "label": "Scarica"
+   },
+   {
+    "text": "Per avere l'app, faccia clic sull'icona Android in fondo a qualsiasi pagina del portale."
+   },
+   {
+    "text": "Su un telefono Android, sotto My E-Z Toll Proprietario, tocchi Scarica da Google Play e la installi come qualsiasi altra app.",
+    "label": "My E-Z Toll — Proprietario"
+   },
+   {
+    "text": "Apra l'app e acceda con l'e-mail e la password del portale. Non serve altro per avviarla: non ci sono altri pulsanti.",
+    "label": "App My E-Z Toll"
+   },
+   {
+    "text": "L'app mostra la Sua attività a colpo d'occhio. La parte che comunica con Turo lavora in silenzio, in background."
+   },
+   {
+    "text": "Ora quattro impostazioni del telefono, perché Android non fermi l'app. Apra le Impostazioni del telefono, poi App, poi My E-Z Toll. Prima: le Notifiche devono essere consentite.",
+    "label": "Informazioni app"
+   },
+   {
+    "text": "Seconda: disattivi Gestisci app se inutilizzata. Altrimenti, dopo qualche settimana di inattività, Android toglie all'app le autorizzazioni."
+   },
+   {
+    "text": "Terza: Batteria. Scelga Senza restrizioni. Altrimenti il telefono mette l'app a riposo, e le prenotazioni Turo restano in attesa.",
+    "label": "Batteria"
+   },
+   {
+    "text": "Quarta: Mostra in primo piano. Su alcuni telefoni si chiama Mostra sopra altre app. La attivi. L'app ne ha bisogno per aprire le pagine di Turo.",
+    "label": "Mostra in primo piano"
+   },
+   {
+    "text": "Ora verifichi nel portale: Azienda, Impostazioni, Agenti Turo. Il Suo telefono deve comparire lì, con l'etichetta verde Attivo.",
+    "label": "Agenti Turo"
+   },
+   {
+    "text": "Può accedere da più di un telefono. Ne lavora solo uno alla volta. Gli altri aspettano, e subentrano se quello si ferma."
+   },
+   {
+    "text": "Se il telefono risulta Offline, basta aprire l'app una volta. Lo tenga carico e connesso a internet, e questo è tutto.",
+    "label": " "
+   }
+  ]
+ },
+ "27": {
+  "title": "HQ Rental Software, parte 1: il collegamento",
+  "sub": "Le due chiavi che Le dà HQ, e che cosa succede una volta inserite",
+  "lines": [
+   {
+    "text": "Se gestisce i Suoi noleggi in HQ Rental Software, il portale può leggerli direttamente da lì. Lei continua a lavorare in HQ. Nulla va scritto due volte.",
+    "label": "Le Sue prenotazioni, nel portale"
+   },
+   {
+    "text": "Le prenotazioni arrivano con un'etichetta che dice da dove vengono, e i pedaggi di ognuna si incassano nello stesso modo in cui HQ incassa tutto il resto.",
+    "label": "Da dove viene la prenotazione"
+   },
+   {
+    "text": "Per il collegamento servono due chiavi di HQ. Ci sono già entrambe. Deve solo trovarle e copiarle.",
+    "label": "HQ · Integrations"
+   },
+   {
+    "text": "In HQ, apra Settings, l'ingranaggio a sinistra, e poi Integrations."
+   },
+   {
+    "text": "Il primo riquadro è Custom Integration Kit. Deve esserci scritto Enabled. Se c'è scritto Enable, lo prema una volta: così si crea l'utente con cui il portale accede.",
+    "label": "Custom Integration Kit"
+   },
+   {
+    "text": "Ora la prima chiave. Torni a Settings e apra la sezione chiamata Integrations.",
+    "label": "Tenant API Token"
+   },
+   {
+    "text": "A destra c'è Tenant API Token. Quella chiave dice qual è la Sua azienda. La selezioni e la copi."
+   },
+   {
+    "text": "La tratti come una password. Chiunque ce l'abbia può leggere le Sue prenotazioni."
+   },
+   {
+    "text": "La seconda chiave appartiene a un utente. Apra User Management, poi Users.",
+    "label": "Users"
+   },
+   {
+    "text": "Nell'elenco, quello che cerca si chiama Custom Integration. Faccia clic sul nome."
+   },
+   {
+    "text": "Si apre un modulo. Verso il fondo c'è User API Token. È la seconda chiave: copi anche questa.",
+    "label": "User API Token"
+   },
+   {
+    "text": "Accanto c'è Generate new token. Lo prema solo se la chiave è finita in mani sbagliate: una nuova disattiva la vecchia, e con lei si ferma il collegamento."
+   },
+   {
+    "text": "Ora il portale. Apra Amministrazione, poi Impostazioni, e aggiunga il plugin HQ Rental Software. Scelga la Sua regione e incolli le due chiavi. Non servono a nessun altro: non le invii mai per e-mail.",
+    "label": "Il portale · Amministrazione → Impostazioni"
+   },
+   {
+    "text": "Prema Aggiungi integrazione, e poi Sincronizza ora. L'episodio sessantaquattro lo spiega passo per passo."
+   },
+   {
+    "text": "Quando è attivo, compare questa pagina, con il nome di HQ. Una scheda per le prenotazioni che La aspettano, una per i conducenti, una per le auto trovate in HQ, e una cronologia.",
+    "label": "Il portale · HQ Rental Software"
+   },
+   {
+    "text": "E nella pagina Prenotazioni compare un pulsante: Ottieni da HQ Rental Software. Lo prema una volta, e parte il primo caricamento.",
+    "label": "Ottieni da HQ Rental Software"
+   },
+   {
+    "text": "Dopo, non deve premere più nulla. Il portale interroga HQ da solo, circa una volta all'ora, e i prossimi tre video mostrano che cosa porta."
+   }
+  ]
+ },
+ "32": {
+  "title": "Recupero crediti, parte 2: l'elenco delle pratiche",
+  "sub": "Leggere una pratica, segnalarla all'agenzia, oppure declinarla",
+  "lines": [
+   {
+    "text": "L'elenco ha una scheda per ogni fase: in attesa di approvazione, pronti per l'invio, presso l'agenzia, recuperati in parte, declinati.",
+    "label": "In attesa di approvazione"
+   },
+   {
+    "text": "Ogni riga racconta tutta la storia: chi, quale noleggio, quanto è dovuto, e quanto verrebbe richiesto, cioè il debito più la commissione dell'agenzia, indicata sotto.",
+    "label": "Dovuto · Credito"
+   },
+   {
+    "text": "Poi da quanto tempo è scaduto, quanti avvisi sono partiti, a quale agenzia è destinata, e a che punto è la pratica."
+   },
+   {
+    "text": "Faccia clic sul conducente e la pratica si apre. Qui c'è tutto ciò su cui si basa la decisione, fissato al giorno in cui la pratica è stata creata.",
+    "label": "La pratica"
+   },
+   {
+    "text": "Cosa è dovuto, addebito per addebito: i pedaggi e le multe mai pagati, e la data del più vecchio.",
+    "label": "Cosa è dovuto"
+   },
+   {
+    "text": "Cosa è stato inviato al conducente, lettera per lettera, con la data di ogni invio.",
+    "label": "Cosa è stato inviato al conducente"
+   },
+   {
+    "text": "E perché la carta non ha pagato, con il Paese che risulta per il conducente: le prime due cose che un'agenzia chiede.",
+    "label": "Perché la carta non ha pagato"
+   },
+   {
+    "text": "Se vale la pena affidarla all'agenzia, selezioni la pratica e prema Segnala. Le viene chiesta una conferma, perché da quel momento un terzo contatta il Suo cliente.",
+    "label": "Segnala"
+   },
+   {
+    "text": "Se non ne vale la pena, prema Declina e dica perché. Il motivo resta nella pratica, e tra un anno ci sarà ancora scritto quello che sapeva oggi.",
+    "label": "Declinati"
+   },
+   {
+    "text": "Alcune agenzie non accettano pratiche per via elettronica. In quel caso la pratica aspetta in Pronti per l'invio. Scarichi il fascicolo, lo invii, e prema L'ho inviata io.",
+    "label": "Pronti per l'invio"
+   },
+   {
+    "text": "A volte l'agenzia rifiuta una pratica. Rifiutati mostra il motivo, con le parole dell'agenzia, e un link alla pagina dove chiedono una correzione.",
+    "label": "Rifiutati"
+   },
+   {
+    "text": "La corregga: Modifica i dati del conducente è nel menu della riga. Poi prema Invia all'agenzia, e la pratica riparte."
+   },
+   {
+    "text": "Quando l'agenzia l'ha ricevuta, Presso l'agenzia mostra il numero della pratica, quello da citare quando li chiama. Mostra anche che la fattura del conducente è chiusa: da ora in poi il debito si paga tramite l'agenzia, non a Lei.",
+    "label": "Presso l'agenzia"
+   }
+  ]
+ },
+ "1": {
+  "title": "Un giro del portale",
+  "sub": "Dove si trova ogni cosa, e l'unica impostazione che nasconde i Suoi dati",
+  "lines": [
+   {
+    "text": "Acceda a owner.myeztoll.com, e la prima cosa che vede è questa: il Pannello di controllo.",
+    "label": "Il Pannello di controllo",
+    "say": "Acceda a owner punto my e z toll punto com, e la prima cosa che vede è questa: il Pannello di controllo."
+   },
+   {
+    "text": "Dodici riquadri, uno per ogni cosa che farà qui. Ognuno riporta un numero aggiornato: quanti veicoli ha, quanti pagamenti richiedono attenzione."
+   },
+   {
+    "text": "La vera navigazione è nella barra laterale a sinistra, organizzata per attività e non per schermate.",
+    "label": "La barra laterale"
+   },
+   {
+    "text": "Azienda, Fatturazione, Prenotazioni, Veicoli, Conducenti, Partnership, Pagamenti, Pedaggi e multe, Rapporti, SMS e posta, Amministrazione. Faccia clic su un gruppo per aprirlo."
+   },
+   {
+    "text": "Il gruppo si apre sul posto. Quello che stava guardando non sparisce."
+   },
+   {
+    "text": "In alto a destra: la scelta della lingua. Tutto in questa serie funziona esattamente allo stesso modo in ognuna delle lingue elencate.",
+    "label": "Lingua"
+   },
+   {
+    "text": "Accanto, Aiuto. Sa in quale pagina si trova e risponde su quella pagina, non sul prodotto in generale.",
+    "label": "Aiuto"
+   },
+   {
+    "text": "Accanto al logo, il microfono. Lo prema, dica che cosa Le serve, e la pagina si apre. L'episodio sessantacinque mostra come.",
+    "label": "Comandi vocali"
+   },
+   {
+    "text": "E in alto a sinistra, il nome della Sua azienda. Questo conta più di quanto sembri.",
+    "label": "Per chi sta lavorando"
+   },
+   {
+    "text": "Se è amministratore o partner, può lavorare per conto di qualsiasi proprietario a cui ha accesso. In quel caso ogni pagina mostra quel proprietario e nessun altro."
+   },
+   {
+    "text": "Quindi, quando una pagina sembra vuota ed ha la certezza che non dovrebbe esserlo, guardi prima qui. Lavorare per conto del proprietario sbagliato è la causa più comune di una schermata vuota."
+   },
+   {
+    "text": "La mappa è tutta qui. Nel prossimo episodio impostiamo le regole della Sua attività, prima ancora che esista una prenotazione.",
+    "label": " "
+   }
+  ]
+ },
+ "5": {
+  "title": "Inserire la Sua flotta",
+  "sub": "Un foglio di calcolo, un'auto a mano, o direttamente da un ente dei pedaggi",
+  "lines": [
+   {
+    "text": "C'è più di un modo per inserire i veicoli nel sistema, e il più veloce dipende da dove si trova già il Suo elenco.",
+    "label": "Cinque modi per iniziare"
+   },
+   {
+    "text": "Se usa già una piattaforma di prenotazione, come HQ Rental, Renteon, RENTALL o TSD, prenda la flotta da lì, e arriverà con le sue prenotazioni. Se un ente dei pedaggi conosce già le Sue auto, le crei da lì, e il collegamento al transponder è compreso."
+   },
+   {
+    "text": "Se quello che ha è un foglio di calcolo, prema Importa."
+   },
+   {
+    "text": "Trascini qui il file. Vanno bene CSV, xlsx e xls, e le colonne vengono riconosciute da sole: non deve abbinare nulla a mano.",
+    "label": "Importa veicoli"
+   },
+   {
+    "text": "Due colonne sono obbligatorie: il numero di targa e lo Stato della targa. Insieme identificano il veicolo presso un ente dei pedaggi. Se nel file manca lo Stato, può aggiungerlo dopo, in un'unica operazione."
+   },
+   {
+    "text": "Per una o due auto si fa prima a mano. Aggiungi veicolo."
+   },
+   {
+    "text": "Quattro schede: Info di base, Prezzi, Posizione e Foto. Compili ora la prima; le altre possono aspettare. Le foto si aggiungono dopo aver salvato l'auto.",
+    "label": "La scheda del veicolo"
+   },
+   {
+    "text": "Titolo e descrizione sono ciò che legge il cliente. Il titolo è obbligatorio, ed è il nome che quest'auto avrà in tutte le altre schermate."
+   },
+   {
+    "text": "Due caselle decidono se l'auto è visibile. Pubblica annuncio la mette nella Sua vetrina; Mostra su My E-Z Wheels la aggiunge al mercato condiviso.",
+    "label": "Dove viene pubblicata"
+   },
+   {
+    "text": "Sistemi di pedaggio è la riga che decide se i pedaggi di quest'auto si possono addebitare. Aggiungi le collega un ente. Un elenco vuoto qui è il motivo più comune per cui arriva un pedaggio senza nessuno a cui addebitarlo.",
+    "label": "Sistemi di pedaggio"
+   },
+   {
+    "text": "Poi Informazioni sul veicolo. Tipo, marca, modello, anno, colori. E il numero di assi: due per un'autovettura. Camion e camper pagano il pedaggio in base agli assi.",
+    "label": "Informazioni sul veicolo"
+   },
+   {
+    "text": "Numero di targa e Stato della targa. Sono i due campi più importanti del modulo: se lo Stato è sbagliato, l'ente non riconoscerà mai quest'auto."
+   },
+   {
+    "text": "Il VIN e l'IMEI del tracker GPS sono facoltativi. Ma è l'IMEI che collega un tracker a quest'auto, ed è il tracker che permette al sistema di trovare un pedaggio che l'ente non Le ha mai addebitato.",
+    "say": "Il V I N e l'IMEI del tracker GPS sono facoltativi. Ma è l'IMEI che collega un tracker a quest'auto, ed è il tracker che permette al sistema di trovare un pedaggio che l'ente non Le ha mai addebitato."
+   },
+   {
+    "text": "Salva veicolo. Un'auto è dentro. Prossimo episodio: il passaggio che molti saltano, per poi chiedersi per un mese dove siano finiti i loro soldi.",
+    "label": "Salva veicolo"
+   }
+  ]
+ }
+}

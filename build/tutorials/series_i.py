@@ -6,6 +6,9 @@ notification emails, so this part starts where that mail has to arrive: a mailbo
 owner's own, inside the portal.
 """
 from model import B, E
+import series_aa
+
+DL_OWNER = series_aa.ring('dl-01-download', 'play')
 
 
 # =============================================================================== 22
@@ -232,36 +235,30 @@ EP24 = E(
     'Installing My E-Z Toll, the four settings that keep it alive, and checking it works',
     'Instalar My E-Z Toll, los cuatro ajustes que lo mantienen vivo, y comprobar que funciona',
     [
-        B(en='Some Turo work has to happen on a phone, because Turo blocks our computers but '
-             'not phones. So you install our app on one Android phone.',
-          es='Parte del trabajo con Turo tiene que hacerse en un teléfono, porque Turo bloquea '
-             'nuestros ordenadores pero no los teléfonos. Así que instala nuestra aplicación '
-             'en un teléfono Android.',
-          shot='39-download-app', url='/download', cam=(0.5, 0.40, 1.0),
+        # 24.12.2026 (user): the agent is in the Google Play app too, and hardly anybody needs it.
+        B(en='This step is optional. Your trips already arrive from the Turo emails, and the Earnings '
+             'file links your cars: episode sixty-two. The phone app is an extra, for owners who '
+             'also want a phone to read their Turo page.',
+          es='Este paso es opcional. Sus viajes ya llegan por los correos de Turo, y el archivo de '
+             'ganancias enlaza sus coches: episodio sesenta y dos. La aplicación es un extra, para '
+             'quien también quiera que un teléfono lea su página de Turo.',
+          shot='dl-01-download', url='/download', cam=(0.5, 0.40, 1.0),
           label_en='Download', label_es='Descargas'),
 
         B(en='To get the app, click the Android icon at the bottom of any page in the portal.',
           es='Para conseguir la aplicación, haga clic en el icono de Android al pie de '
              'cualquier página del portal.',
-          cam=(0.52, 0.80, 1.30),
-          point=(0.5275, 0.954), click=1.6,
-          ring=(0.515, 0.940, 0.025, 0.030)),
+          shot='39-download-app', cam=(0.52, 0.80, 1.30),
+          point={'en': (0.5275, 0.954), 'es': (0.5818, 0.9540)}, click=1.6,
+          ring={'en': (0.515, 0.940, 0.025, 0.030), 'es': (0.5693, 0.9400, 0.025, 0.0300)}),
 
-        B(en='On the Android phone you will keep with your cars, tap Download Owner app. Do '
-             'not use Google Play: that version cannot do this job.',
-          es='En el teléfono Android que tendrá con sus coches, pulse Descargar app Owner. '
-             'No use Google Play: esa versión no puede hacer este trabajo.',
-          cam=(0.595, 0.34, 1.40),
-          point=(0.594, 0.320), click=2.0,
-          ring=(0.470, 0.240, 0.248, 0.110),
+        B(en='On an Android phone, under My E-Z Toll Owner, tap Get it on Google Play, and install '
+             'it like any other app.',
+          es='En un teléfono Android, en My E-Z Toll Owner, pulse Disponible en Google Play, e '
+             'instálela como cualquier otra aplicación.',
+          shot='dl-01-download', cam=series_aa.look(DL_OWNER, 1.4), ring=DL_OWNER,
+          point=series_aa.mid(DL_OWNER), click=3.0,
           label_en='My E-Z Toll — Owner', label_es='My E-Z Toll — Owner'),
-
-        B(en='The first time, Android asks whether it may install apps from your browser. Say '
-             'yes. How to install shows each step.',
-          es='La primera vez, Android pregunta si puede instalar aplicaciones desde su '
-             'navegador. Diga que sí. Cómo instalar enseña cada paso.',
-          cam=(0.595, 0.55, 1.30),
-          ring=(0.470, 0.664, 0.248, 0.050)),
 
         B(en='Open the app and sign in with your portal email and password. That is all it '
              'takes to start it — there is no extra button.',

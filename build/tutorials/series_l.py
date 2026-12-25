@@ -274,8 +274,8 @@ EP35 = E(
           es='Invitar socio envía a un propietario un enlace, por SMS o por correo. Un '
              'propietario que se registra por ese enlace es suyo desde el primer día.',
           cam=(0.70, 0.18, 1.30),
-          point=(0.778, 0.132), click=1.8,
-          ring=(0.733, 0.115, 0.090, 0.035),
+          point={'en': (0.778, 0.132), 'es': (0.764, 0.132)}, click=1.8,
+          ring={'en': (0.733, 0.115, 0.090, 0.035), 'es': (0.726, 0.115, 0.076, 0.035)},
           label_en='Invite Partner', label_es='Invitar socio'),
 
         B(en='The link is the owner registration page with your id on it, so it also '

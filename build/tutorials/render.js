@@ -43,7 +43,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 /** Every ep<NN>.<lang>.html build.py has written, as {num, lang, slug}. */
 function built() {
   return fs.readdirSync(HERE)
-    .map((f) => /^ep(\d\d)\.([a-z]{2})\.html$/.exec(f))
+    .map((f) => /^ep(\d\d)\.([a-z]{2}(?:-[A-Za-z]+)?)\.html$/.exec(f))
     .filter(Boolean)
     .map((m) => ({ num: Number(m[1]), lang: m[2], file: m[0] }))
     .sort((a, b) => a.num - b.num || a.lang.localeCompare(b.lang));
@@ -147,7 +147,10 @@ async function stills(entry, seconds) {
   const args = process.argv.slice(2);
   const wantStills = args.includes('--stills');
   const nums = args.filter((a) => /^\d+$/.test(a)).map(Number);
-  const langs = args.filter((a) => /^[a-z]{2}$/.test(a));
+  const langs = args.filter((a) => /^[a-z]{2}(-[A-Za-z]+)?$/.test(a));
+  // An argument nobody understood used to mean "every language", and overwrote finished videos.
+  const strange = args.filter((a) => a !== '--stills' && !/^\d+(\.\d+)?$/.test(a) && !langs.includes(a));
+  if (strange.length) throw new Error(`not an episode or a language: ${strange.join(', ')}`);
 
   if (wantStills) {
     const entries = built().filter((e) => (!langs.length || langs.includes(e.lang)));

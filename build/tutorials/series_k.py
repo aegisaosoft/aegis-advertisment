@@ -12,6 +12,18 @@ cases; no real debtor is shown, and the portal's own redaction rules blur the dr
 the rows anyway.
 """
 from model import B, E
+import io
+import json
+import os
+
+import series_aa
+
+# The collections frames capture-nov-features.js measures (shots/_nov_boxes.json), read through series_aa's helpers.
+with io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'shots', '_nov_boxes.json'), encoding='utf-8') as _f:
+    series_aa.BOXES.update({k: v for k, v in json.load(_f).items() if '/nov-1' in k})
+COL_REFUSED = series_aa.ring('nov-10-col-refused', 'row1')
+COL_SEND = series_aa.ring('nov-10-col-refused', 'send')
+COL_READY = series_aa.ring('nov-12-col-ready', 'byhand', 'file')
 
 
 # =============================================================================== 31
@@ -33,15 +45,15 @@ EP31 = E(
              'yet — this queue is a list of debts worth a decision.',
           es='Cuando se acaban las cartas, el portal abre un expediente aquí. Todavía no se envía '
              'nada: esta cola es una lista de deudas que merecen una decisión.',
-          cam=(0.5, 0.155, 1.22),
-          ring=(0.105, 0.120, 0.760, 0.075)),
+          cam=(0.55, 0.250, 1.18),
+          ring=(0.205, 0.207, 0.780, 0.115)),
 
         B(en='Referring a debt is not selling it. The debt stays yours, and you can recall it at '
              'any moment — the line under the title says so.',
           es='Ceder una deuda no es venderla. La deuda sigue siendo suya y puede retirarla en '
              'cualquier momento: la línea bajo el título lo dice.',
-          cam=(0.42, 0.115, 1.34),
-          ring=(0.110, 0.108, 0.680, 0.030)),
+          cam=(0.50, 0.170, 1.26),
+          ring=(0.226, 0.143, 0.565, 0.028)),
 
         B(en='Before any of this works, you tell us which agency you have an agreement with. '
              'That is in Settings, under Collections.',
@@ -85,65 +97,65 @@ EP32 = E(
     'Reading a case, referring it, and turning one down',
     'Leer un expediente, cederlo, y rechazarlo',
     [
-        B(en='The queue has one tab per stage: waiting for you, approved, with the agency, '
-             'part-recovered, declined.',
-          es='La cola tiene una pestaña por etapa: esperándole, aprobados, con la agencia, '
+        B(en='The queue has one tab per stage: waiting for you, ready to send, with the '
+             'agency, part-recovered, declined.',
+          es='La cola tiene una pestaña por etapa: esperándole, pendientes de envío, con la agencia, '
              'cobrados en parte, rechazados.',
-          shot='col-10-queue', url='/payments/collections', cam=(0.5, 0.155, 1.20),
-          ring=(0.105, 0.140, 0.420, 0.035),
+          shot='col-10-queue', url='/payments/collections', cam=(0.44, 0.24, 1.20),
+          ring={'en': (0.213, 0.172, 0.385, 0.034), 'es': (0.213, 0.172, 0.430, 0.034)},
           label_en='Awaiting approval', label_es='A la espera de aprobación'),
 
         B(en='A row is the whole story in one line: who, which rental, what is owed, and what '
              'would be claimed — the debt plus the agency fee underneath it.',
           es='Una fila es toda la historia en una línea: quién, qué alquiler, cuánto se debe, y '
              'qué se reclamaría: la deuda más la comisión de la agencia debajo.',
-          cam=(0.62, 0.195, 1.30),
-          ring=(0.560, 0.180, 0.180, 0.055),
+          cam=(0.62, 0.26, 1.30),
+          ring={'en': (0.628, 0.208, 0.112, 0.108), 'es': (0.618, 0.208, 0.132, 0.108)},
           label_en='Owed · Claim', label_es='Debe · Reclamación'),
 
         B(en='Then how long it has been overdue, how many notices went out, which agency it is '
              'routed to, and where the case stands.',
           es='Después cuánto lleva vencida, cuántos avisos salieron, a qué agencia va, y en qué '
              'punto está el expediente.',
-          cam=(0.83, 0.195, 1.30),
-          ring=(0.745, 0.180, 0.220, 0.055)),
+          cam=(0.83, 0.26, 1.30),
+          ring={'en': (0.744, 0.208, 0.200, 0.108), 'es': (0.754, 0.208, 0.192, 0.108)}),
 
         B(en='Click the driver and the case opens. This is everything the decision rests on, '
              'frozen the day the case was made.',
           es='Pulse el conductor y el expediente se abre. Aquí está todo en lo que se apoya la '
              'decisión, congelado el día en que se creó.',
           shot='col-11-evidence', cam=(0.5, 0.20, 1.10),
-          point=(0.150, 0.192), click=1.5,
+          point=(0.310, 0.250), click=1.5,
           label_en='The case', label_es='El expediente'),
 
         B(en='What is owed, charge by charge — the tolls and the violations that were never '
              'paid, and the date the oldest one arose.',
           es='Qué se debe, cargo a cargo: los peajes y las multas que nunca se pagaron, y la '
              'fecha del más antiguo.',
-          cam=(0.24, 0.30, 1.32),
-          ring=(0.105, 0.265, 0.235, 0.085),
+          cam=(0.36, 0.32, 1.32),
+          ring=(0.222, 0.288, 0.244, 0.098),
           label_en='What is owed', label_es='Qué se debe'),
 
         B(en='What the driver was sent, letter by letter, with the date each one went out.',
           es='Qué se le envió al conductor, carta por carta, con la fecha de cada envío.',
-          cam=(0.50, 0.30, 1.32),
-          ring=(0.345, 0.265, 0.255, 0.085),
+          cam=(0.58, 0.32, 1.32),
+          ring=(0.470, 0.288, 0.246, 0.085),
           label_en='What was sent', label_es='Qué se envió'),
 
         B(en='And why the card did not pay, with the country we have for the driver — the two '
              'things an agency asks first.',
           es='Y por qué no pagó la tarjeta, con el país que tenemos del conductor: las dos cosas '
              'que pregunta primero una agencia.',
-          cam=(0.76, 0.30, 1.32),
-          ring=(0.605, 0.265, 0.270, 0.085),
+          cam=(0.78, 0.32, 1.32),
+          ring={'en': (0.718, 0.288, 0.165, 0.060), 'es': (0.718, 0.288, 0.205, 0.060)},
           label_en='Why the card did not pay', label_es='Por qué no pagó la tarjeta'),
 
         B(en='If it is worth referring, tick the case and press Refer. You are asked to confirm, '
              'because from that moment a third party contacts your customer.',
           es='Si merece cederse, marque el expediente y pulse Ceder. Se le pide confirmación, '
              'porque desde ese momento un tercero contacta a su cliente.',
-          shot='col-10-queue', cam=(0.30, 0.155, 1.30),
-          point=(0.115, 0.175), click=1.4,
+          shot='col-10-queue', cam=(0.40, 0.24, 1.30),
+          point=(0.222, 0.254), click=1.4,
           label_en='Refer', label_es='Ceder'),
 
         B(en='If it is not, press Decline and say why. The reason is kept on the case, so next '
@@ -153,12 +165,12 @@ EP32 = E(
           shot='col-15-declined', cam=(0.5, 0.20, 1.10),
           label_en='Declined', label_es='Rechazados'),
 
-        B(en='Some agencies take no cases electronically. For those the case moves to Approved '
-             'and offers you a file to download and send yourself.',
+        B(en='Some agencies take no cases electronically. For those the case waits under Ready '
+             'to send. Download the case file, send it, and press I sent it myself.',
           es='Algunas agencias no reciben expedientes por vía electrónica. En ese caso el '
-             'expediente pasa a Aprobado y le ofrece un archivo para descargar y enviar usted.',
-          shot='col-12-approved', cam=(0.5, 0.20, 1.10),
-          label_en='Approved', label_es='Aprobados'),
+             'expediente espera en Pendiente de envío. Descárguelo, envíelo y pulse Lo envié yo.',
+          shot='nov-12-col-ready', cam=series_aa.look(COL_READY, 1.4), ring=COL_READY,
+          label_en='Ready to send', label_es='Pendiente de envío'),
 
         # 2026-11-08 (owner-web #711/#713, API 3.0.302): a refusal says why, with the agency's link, and the case
         # can be placed again; a placed case shows the agency's case number and that the driver's invoice is closed.
@@ -166,17 +178,14 @@ EP32 = E(
              'link to the page where they want something fixed.',
           es='A veces la agencia rechaza un expediente. Rechazados por la agencia muestra por qué, en '
              'palabras de la agencia, con un enlace a la página donde piden corregir algo.',
-          shot='nov-10-col-refused', cam={'en': (0.62, 0.20, 1.45), 'es': (0.62, 0.20, 1.45)},
-          ring={'en': (0.686, 0.146, 0.208, 0.096), 'es': (0.694, 0.146, 0.215, 0.096)},
+          shot='nov-10-col-refused', cam=series_aa.look(COL_REFUSED, 1.3), ring=COL_REFUSED,
           label_en='Refused', label_es='Rechazado por la agencia'),
 
-        B(en='Fix it, then press Place again. You are asked to confirm, and the case goes back to the '
-             'agency within the hour.',
-          es='Corríjalo y pulse Enviar de nuevo. Se le pide confirmación, y el expediente vuelve a la '
-             'agencia en menos de una hora.',
-          cam={'en': (0.62, 0.20, 1.45), 'es': (0.62, 0.20, 1.45)},
-          ring={'en': (0.686, 0.216, 0.050, 0.024), 'es': (0.694, 0.216, 0.065, 0.024)},
-          point={'en': (0.711, 0.228), 'es': (0.727, 0.228)}, click=1.2),
+        B(en='Fix it: Edit driver details is in the row menu. Then press Send to agency, and the case goes '
+             'out again.',
+          es='Corríjalo: Editar datos del conductor está en el menú de la fila. Después pulse Enviar a la '
+             'agencia, y el expediente sale otra vez.',
+          cam=series_aa.look(COL_SEND, 1.6), ring=COL_SEND, point=series_aa.mid(COL_SEND), click=3.6),
 
         B(en='Once the agency has it, With the agency shows its case number — the one to quote when you '
              'call them — and that the driver\'s invoice is closed: from now on the debt is paid through '
@@ -228,8 +237,8 @@ EP33 = E(
           es='Aceptar y condonar el resto cierra el expediente y perdona la diferencia. Si no lo '
              'hace, la deuda sigue abierta, pero entonces el conductor seguirá recibiendo cartas '
              'por una deuda ya pagada en parte.',
-          cam=(0.5, 0.31, 1.24),
-          ring=(0.105, 0.265, 0.560, 0.075)),
+          cam=(0.70, 0.31, 1.24),
+          ring=(0.826, 0.269, 0.112, 0.026)),
 
         B(en='An agency with no electronic intake tells you by email instead. Then you record it: '
              'The agency collected it, and the amount.',
