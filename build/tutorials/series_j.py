@@ -12,14 +12,15 @@ control in English and give the meaning beside it, the way somebody explaining a
 menu would. The portal's own screens are captured in Spanish as usual.
 """
 from model import B, E
+import series_z
 
 
 # =============================================================================== 27
 EP27 = E(
     27, 'hq-connect',
     'HQ Rental Software, part 1: connecting it', 'HQ Rental Software, parte 1: conectarlo',
-    'The two keys HQ gives you, and what happens once we have them',
-    'Las dos claves que le da HQ, y qué pasa cuando las tenemos',
+    'The two keys HQ gives you, and what happens once they are in',
+    'Las dos claves que le da HQ, y qué pasa cuando están puestas',
     [
         B(en='If you run your rentals in HQ Rental Software, the portal can read them straight '
              'from it. You keep working in HQ. Nothing is typed twice.',
@@ -102,21 +103,32 @@ EP27 = E(
           cam=(0.45, 0.56, 1.34),
           ring=(0.386, 0.541, 0.112, 0.022)),
 
-        B(en='Send both keys to MyEZToll support. We enter them and switch the connection on — '
-             'there is nothing for you to fill in on our side.',
-          es='Envíe las dos claves al soporte de MyEZToll. Nosotros las introducimos y activamos '
-             'la conexión: en nuestro lado usted no tiene que rellenar nada.',
-          shot='hq-p-53-pending', url='/p2p-bookings/hqrental', cam=(0.5, 0.20, 1.06),
-          label_en='The portal · HQ Rental Software',
-          label_es='El portal · HQ Rental Software'),
+        # 24.12.2026: owners connect HQ themselves since 11.12 (episode 64); the keys are never sent to anybody.
+        B(en='Now the portal. Open Administration, then Settings, and add the HQ Rental Software '
+             'plugin. Choose your region and paste both keys. Nobody else needs them: never send '
+             'them by email.',
+          es='Ahora el portal. Abra Administración, después Configuración, y añada el plugin HQ '
+             'Rental Software. Elija su región y pegue las dos claves. Nadie más las necesita: '
+             'nunca las envíe por correo.',
+          shot='bp-03-filled', url='/admin/settings', cam=series_z.look(series_z.KEYS, 1.3), ring=series_z.KEYS,
+          label_en='The portal · Administration → Settings',
+          label_es='El portal · Administración → Configuración'),
+
+        B(en='Press Add integration, and then Sync now. Episode sixty-four goes through it step by '
+             'step.',
+          es='Pulse Añadir integración, y después Sincronizar ahora. El episodio sesenta y cuatro lo '
+             'explica paso a paso.',
+          shot='bp-04-saved', cam=series_z.look(series_z.VERIFY_SYNC, 1.6), ring=series_z.VERIFY_SYNC),
 
         B(en='When it is on, this page appears, named after HQ. One tab for bookings waiting for '
              'you, one for drivers, one for the cars found in HQ, and a history.',
           es='Cuando está activa aparece esta página, con el nombre de HQ. Una pestaña para las '
              'reservas que le esperan, otra para los conductores, otra para los coches '
              'encontrados en HQ, y un historial.',
-          cam=(0.42, 0.115, 1.30),
-          ring=(0.172, 0.088, 0.480, 0.046)),
+          shot='hq-p-53-pending', url='/p2p-bookings/hqrental', cam=(0.42, 0.115, 1.30),
+          ring=(0.172, 0.088, 0.480, 0.046),
+          label_en='The portal · HQ Rental Software',
+          label_es='El portal · HQ Rental Software'),
 
         B(en='And the Bookings page grows a button: Get from HQ Rental Software. Press it once, '
              'and the first load runs.',

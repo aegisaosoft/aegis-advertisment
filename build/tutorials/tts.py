@@ -36,7 +36,7 @@ VOICES = {
     'es': ('Terry', 'Y4K0Zmn5yVLFKu1SopbT'),
 }
 # The pilot languages (episode 58): Alice, through the model that speaks all of them.
-for _lang in ('tr', 'uk', 'uz', 'ka', 'hy', 'fa', 'ur'):
+for _lang in ('tr', 'uk', 'uz', 'ka', 'hy', 'fa', 'ur', 'ru', 'fr', 'de', 'pt', 'it', 'ja', 'nb', 'zh-Hans', 'zh-Hant'):
     VOICES[_lang] = ('Alice', 'Xb7hH8MSUJpSbSDYk0k2')
 # English and Spanish stay on the model they were recorded with.
 MODELS = {'en': MODEL, 'es': MODEL}
@@ -69,7 +69,8 @@ def key():
 def speak(voice_id, text, model=MODEL, language=None):
     body = {'text': text, 'model_id': model, 'voice_settings': SETTINGS}
     if language and model != MODEL:
-        body['language_code'] = language
+        # ElevenLabs codes: one Chinese for both scripts, 'no' for Norwegian (as in aegis-voice-agent).
+        body['language_code'] = {'zh-Hans': 'zh', 'zh-Hant': 'zh', 'nb': 'no'}.get(language, language)
     req = urllib.request.Request(
         '%s/v1/text-to-speech/%s?output_format=mp3_44100_128' % (BASE, voice_id),
         data=json.dumps(body).encode(),

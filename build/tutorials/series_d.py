@@ -1,6 +1,21 @@
 # -*- coding: utf-8 -*-
 """Episodes 9 to 11 — the tolls themselves, what they cost, and the tickets."""
 from model import B, E
+import series_aa
+import series_x
+
+
+def _load_button():
+    """Load Transactions sits between the dates (and the reload button) and Add paper toll bill."""
+    out = {}
+    for lang in ('en', 'es'):
+        b = series_x.BOXES['%s/pb-01-page' % lang]
+        x0 = b['dates'][0] + b['dates'][2] + 0.038
+        out[lang] = (round(x0, 4), round(b['add'][1] - 0.008, 4), round(b['add'][0] - 0.006 - x0, 4), round(b['add'][3] + 0.016, 4))
+    return out
+
+
+TX_LOAD = _load_button()
 
 
 # =============================================================================== 09
@@ -69,53 +84,45 @@ EP09 = E(
           cam=(0.64, 0.42, 1.26),
           ring=(0.606, 0.393, 0.090, 0.030)),
 
-        B(en='That list is what the agencies pushed to you. There is a second screen for when '
-             'you want to go and get them yourself.',
-          es='Esa lista es lo que las agencias le enviaron. Hay una segunda pantalla para '
-             'cuando quiera ir a buscarlos usted mismo.',
-          shot='61-toll-transactions', url='/toll-transactions', cam=(0.5, 0.40, 1.0),
+        # 24.12.2026: loading saves by itself, the Save to System button is gone (owner-web TollTransactionsPage). The
+        # frames are episode 61's.
+        B(en='That list is what the agencies pushed to you. There is a second screen for when you '
+             'want to go and get them yourself: Toll Transactions.',
+          es='Esa lista es lo que las agencias le trajeron. Hay una segunda pantalla para cuando '
+             'quiere ir a buscarlos usted mismo: Transacciones de peaje.',
+          shot='pb-01-page', url='/toll-transactions', cam=(0.55, 0.3, 1.0),
           label_en='Toll Transactions', label_es='Transacciones de peaje'),
 
-        B(en='Pick an account, pick a date range, and press Load Transactions. It signs in '
-             'and reads the agency portal live, right now, rather than waiting for the next '
-             'scheduled collection.',
-          es='Elija una cuenta, elija un rango de fechas, y pulse Cargar transacciones. Entra '
-             'y lee el portal de la agencia en vivo, ahora mismo, en vez de esperar a la '
-             'siguiente recogida programada.',
-          cam=(0.42, 0.22, 1.24),
-          point={'en': (0.665, 0.214), 'es': (0.672, 0.214)}, click=1.9,
-          ring={'en': (0.200, 0.192, 0.530, 0.042),
-                'es': (0.200, 0.192, 0.545, 0.042)},
+        B(en='Pick an account, pick a date range, and press Load Transactions. It reads the '
+             'agency portal live, right now, rather than waiting for the next scheduled '
+             'collection.',
+          es='Elija una cuenta, elija un rango de fechas y pulse Cargar transacciones. Lee el '
+             'portal de la agencia en vivo, ahora mismo, sin esperar a la siguiente recogida '
+             'programada.',
+          cam=series_aa.look(TX_LOAD, 1.5), ring=TX_LOAD, point=series_aa.mid(TX_LOAD), click=3.4,
           label_en='Load Transactions', label_es='Cargar transacciones'),
 
         B(en='What comes back is finer-grained than the toll list: provider, transponder, the '
              'named facility, and the entry and exit plazas.',
           es='Lo que vuelve es más detallado que la lista de peajes: proveedor, '
              'transpondedor, la instalación con nombre, y las plazas de entrada y salida.',
-          cam={'en': (0.68, 0.50, 1.20), 'es': (0.68, 0.55, 1.20)},
-          ring={'en': (0.626, 0.355, 0.256, 0.404),
-                'es': (0.626, 0.406, 0.256, 0.404)},
+          shot='pb-07-page-after', cam=(0.62, 0.55, 1.15),
           label_en='Facility, entry, exit', label_es='Instalación, entrada, salida'),
 
-        B(en='Loading is only looking. Nothing you see here is in your system until you press '
-             'Save to System — that is the button that commits it.',
-          es='Cargar es solo mirar. Nada de lo que ve aquí está en su sistema hasta que pulse '
-             'Guardar en el sistema: ese es el botón que lo confirma.',
-          cam=(0.72, 0.22, 1.28),
-          point={'en': (0.792, 0.214), 'es': (0.817, 0.214)}, click=1.7,
-          ring={'en': (0.732, 0.193, 0.116, 0.040),
-                'es': (0.746, 0.193, 0.140, 0.040)},
-          label_en='Save to System', label_es='Guardar en el sistema'),
+        B(en='New tolls are saved by themselves. There is nothing more to press. A message says how '
+             'many were saved, how many you already had, and how many matched no car.',
+          es='Los peajes nuevos se guardan solos. No hay que pulsar nada más. Un mensaje dice '
+             'cuántos se guardaron, cuántos ya tenía y cuántos no corresponden a ningún coche.',
+          cam=(0.5, 0.45, 1.0),
+          label_en='Saved for you', label_es='Se guardan solos'),
 
         B(en='Excel and PDF export exactly what is on screen, filters and all — which is the '
              'quickest way to answer a driver who says a toll is not theirs.',
           es='Excel y PDF exportan exactamente lo que está en pantalla, filtros incluidos, y '
              'es la forma más rápida de responder a un conductor que dice que un peaje no es '
              'suyo.',
-          cam={'en': (0.86, 0.22, 1.28), 'es': (0.80, 0.24, 1.24)},
-          point={'en': (0.885, 0.214), 'es': (0.924, 0.214)}, click=1.5,
-          ring={'en': (0.854, 0.193, 0.124, 0.040),
-                'es': (0.213, 0.193, 0.766, 0.098)}),
+          cam=(0.6, 0.15, 1.15),
+          label_en='Excel and PDF', label_es='Excel y PDF'),
     ])
 
 

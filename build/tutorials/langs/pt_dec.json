@@ -1,0 +1,435 @@
+{
+ "65": {
+  "title": "Comandos de voz: diga o que quer e o portal abre",
+  "sub": "Feito para o telemóvel: reservas, datas e veículos sem menus. O último botão é seu.",
+  "lines": [
+   {
+    "text": "No telemóvel, os menus e as tabelas pequenas são lentos. Agora basta dizer o que precisa. Toque no microfone no topo do ecrã.",
+    "label": "O microfone"
+   },
+   {
+    "text": "Da primeira vez, o navegador pede para usar o microfone. Permita. Quando vir A ouvir, fale."
+   },
+   {
+    "text": "Por exemplo: Mostra as minhas reservas de janeiro. O que foi ouvido aparece escrito por baixo do botão.",
+    "label": "Diga"
+   },
+   {
+    "text": "As reservas abrem já com as datas definidas: de um a trinta e um de janeiro. A pesquisa que tinha feito antes é apagada.",
+    "label": "Filtros já preenchidos"
+   },
+   {
+    "text": "Agora tem uma reserva à sua frente, e o cliente quer ficar mais tempo com o carro. Toque no microfone e diga: Prolonga três dias. Sem nome, sem número. O comando aplica-se à reserva que está a ver.",
+    "label": "A reserva no seu ecrã"
+   },
+   {
+    "text": "A janela abre com a nova data de fim já preenchida: dia quinze em vez de dia doze. Confirme-a e, depois, prima você Salvar Alterações."
+   },
+   {
+    "text": "Da mesma forma, pode dizer Editar, ou Cancelar esta reserva. Nada é guardado, reservado ou cancelado até premir o último botão.",
+    "label": "O último botão é seu"
+   },
+   {
+    "text": "Para reservar um carro, diga a matrícula e as datas.",
+    "label": "Reservar por voz"
+   },
+   {
+    "text": "A janela de reserva abre para esse carro, com esses dias escolhidos. Adicione o condutor e termine."
+   },
+   {
+    "text": "No computador, o microfone está ao lado do logótipo.",
+    "label": "No computador"
+   },
+   {
+    "text": "Aí pode indicar a linha: Prolonga a terceira reserva cinco dias."
+   },
+   {
+    "text": "Abre-se a terceira reserva da tabela, com mais cinco dias."
+   },
+   {
+    "text": "Se houver várias reservas possíveis, por exemplo duas do mesmo cliente, escolha a certa na lista.",
+    "label": "Vários resultados"
+   },
+   {
+    "text": "Também abre outras páginas: Abrir contas de pedágio. Adicionar um condutor. Mostrar o veículo, e a matrícula. Só se abrem as páginas que estão no seu menu.",
+    "label": "Outras coisas que pode dizer"
+   },
+   {
+    "text": "Fale no idioma em que tem o portal. Os dezoito funcionam. Use o Chrome ou o Safari: se não houver botão de microfone, esse navegador não consegue ouvir.",
+    "label": "Dezoito idiomas"
+   }
+  ]
+ },
+ "66": {
+  "title": "O seguro do seu carro: adicione-o com uma foto do cartão",
+  "sub": "Responsabilidade civil e cobertura total, cada um com a sua apólice, datas e documento",
+  "lines": [
+   {
+    "text": "O seu próprio seguro de um carro fica guardado no veículo. Abra o veículo e escolha o separador Preços.",
+    "label": "Editar Veículo · Preços"
+   },
+   {
+    "text": "Ao fundo está Seguro: responsabilidade civil à esquerda, cobertura total à direita. Cada um tem a sua apólice.",
+    "label": "Seguro"
+   },
+   {
+    "text": "Prima Adicionar seguro."
+   },
+   {
+    "text": "Comece pelo cartão do seguro. Tire uma foto, envie uma foto ou um PDF, ou fotografe-o com o telemóvel.",
+    "label": "O cartão do seguro"
+   },
+   {
+    "text": "O cartão é lido por si. A seguradora, o número da apólice e as datas preenchem-se sozinhos. Confirme-os.",
+    "label": "Lido automaticamente"
+   },
+   {
+    "text": "O documento também é comparado com o carro. Se a apólice for de outro veículo, ou estiver em nome de outra pessoa, aparece um aviso. O aviso não o impede de guardar.",
+    "label": "Comparado com o carro"
+   },
+   {
+    "text": "Prima Guardar seguro. Num carro que já existe, fica logo guardado. Num carro novo, é guardado juntamente com o veículo.",
+    "label": "Guardar seguro"
+   },
+   {
+    "text": "Agora a página mostra a seguradora, o número da apólice, as datas e o documento. Quando passa a data de fim, indica que a apólice expirou.",
+    "label": "Sempre à mão"
+   },
+   {
+    "text": "Este é o seu próprio seguro do carro. O seguro de um só aluguer regista-se na reserva: o episódio cinquenta e nove mostra como.",
+    "label": "Um carro, não um aluguer"
+   }
+  ]
+ },
+ "9": {
+  "title": "Onde aparecem as suas portagens",
+  "sub": "A lista que as entidades preenchem e a que vai buscar por si",
+  "lines": [
+   {
+    "text": "Pedágios e infrações, depois Pedágios. Estão aqui todas as portagens que o sistema recolheu por si, com as mais recentes primeiro.",
+    "label": "Pedágios"
+   },
+   {
+    "text": "São centenas nesta conta, dez por página. Ninguém as escreveu à mão: chegaram porque as contas de portagem do episódio três estão ligadas."
+   },
+   {
+    "text": "Leia a linha a partir da esquerda. Data, hora, matrícula e a entidade que cobrou a portagem: GSP, NYSTA, NJTP, PANYNJ. É a estrada, na abreviatura da própria entidade.",
+    "say": "Leia a linha a partir da esquerda. Data, hora, matrícula e a entidade que cobrou a portagem: G S P, N Y S T A, N J T P, P A N Y N J. É a estrada, na abreviatura da própria entidade."
+   },
+   {
+    "text": "Depois há dois valores, e o importante é a diferença entre eles. Valor é o que a estrada cobrou. Valor ajustado é o que se cobra ao condutor.",
+    "label": "Valor e Valor ajustado"
+   },
+   {
+    "text": "E Status é o resultado. Sucesso quer dizer que o dinheiro foi cobrado. Novo, que ainda não foi cobrado. Falhou, que o cartão recusou: esse vai para o ecrã Pagamentos falhados.",
+    "label": "Status"
+   },
+   {
+    "text": "Viagem do proprietário é o que vale a pena conhecer. Significa que o carro passou sem estar numa reserva: não há condutor a quem cobrar, e a portagem é sua. Se vir muitas destas, normalmente é porque falta uma reserva, e não porque estivesse a conduzir.",
+    "label": "Viagem do proprietário"
+   },
+   {
+    "text": "As linhas Taxa de registo não são portagens. São a taxa cobrada uma vez por reserva, e estão na mesma lista porque se cobram da mesma forma."
+   },
+   {
+    "text": "Essa lista é o que as entidades lhe enviaram. Há um segundo ecrã para quando quiser ir buscar as portagens por si: Transações de pedágio.",
+    "label": "Transações de pedágio"
+   },
+   {
+    "text": "Escolha uma conta, escolha as datas e prima Carregar transações. O sistema lê o portal da entidade em direto, naquele momento, sem esperar pela próxima recolha programada.",
+    "label": "Carregar transações"
+   },
+   {
+    "text": "O que recebe é mais detalhado do que a lista de portagens: a entidade, o transponder, o nome da estrada ou ponte, e as praças de entrada e de saída.",
+    "label": "Instalação, entrada, saída"
+   },
+   {
+    "text": "As portagens novas ficam guardadas sozinhas. Não precisa de premir mais nada. Uma mensagem diz quantas foram guardadas, quantas já tinha e quantas não correspondem a nenhum carro.",
+    "label": "Guardadas por si"
+   },
+   {
+    "text": "Excel e PDF exportam exatamente o que está no ecrã, com os filtros. É a forma mais rápida de responder a um condutor que diz que uma portagem não é dele.",
+    "label": "Excel e PDF"
+   }
+  ]
+ },
+ "24": {
+  "title": "Turo, parte 3: a aplicação no telemóvel",
+  "sub": "Instalar o My E-Z Toll, as quatro definições que o mantêm ativo, e confirmar que funciona",
+  "lines": [
+   {
+    "text": "Este passo é opcional. As suas viagens já chegam pelos e-mails da Turo, e o ficheiro Ganhos associa os seus carros: episódio sessenta e dois. A aplicação é um extra, para quem também quer que um telemóvel leia a sua página da Turo.",
+    "label": "Transferir"
+   },
+   {
+    "text": "Para obter a aplicação, clique no ícone do Android ao fundo de qualquer página do portal."
+   },
+   {
+    "text": "Num telemóvel Android, em My E-Z Toll Owner, toque em Disponível no Google Play e instale-a como qualquer outra aplicação.",
+    "label": "My E-Z Toll — Owner"
+   },
+   {
+    "text": "Abra a aplicação e inicie sessão com o e-mail e a palavra-passe do portal. É só isso para a pôr a funcionar: não há mais nenhum botão.",
+    "label": "Aplicação My E-Z Toll"
+   },
+   {
+    "text": "A aplicação mostra o seu negócio num relance. A parte que fala com a Turo trabalha discretamente em segundo plano."
+   },
+   {
+    "text": "Agora, quatro definições do telemóvel, para o Android não parar a aplicação. Abra as Definições do telemóvel, depois Aplicações, depois My E-Z Toll. Primeira: as Notificações têm de estar permitidas.",
+    "label": "Informações da aplicação"
+   },
+   {
+    "text": "Segunda: desative Gerir app se não for usada. Caso contrário, após algumas semanas sem uso, o Android retira as autorizações à aplicação."
+   },
+   {
+    "text": "Terceira: Bateria. Escolha Sem restrições. Caso contrário, o telemóvel adormece a aplicação, e as reservas da Turo ficam à espera dela.",
+    "label": "Bateria"
+   },
+   {
+    "text": "Quarta: Aparecer por cima. Em alguns telemóveis chama-se Sobrepor a outras apps. Ative-a. A aplicação precisa disso para abrir as páginas da Turo.",
+    "label": "Aparecer por cima"
+   },
+   {
+    "text": "Agora confirme no portal: Empresa, Configurações, Agentes Turo. O seu telemóvel deve estar nessa lista, com a etiqueta verde Ativo.",
+    "label": "Agentes Turo"
+   },
+   {
+    "text": "Pode iniciar sessão em mais do que um telemóvel. Só um trabalha de cada vez. Os outros esperam, e assumem se ele parar."
+   },
+   {
+    "text": "Se o seu telemóvel aparecer como Offline, basta abrir a aplicação uma vez. Mantenha o telemóvel carregado e ligado à internet. É tudo.",
+    "label": " "
+   }
+  ]
+ },
+ "27": {
+  "title": "HQ Rental Software, parte 1: fazer a ligação",
+  "sub": "As duas chaves que o HQ lhe dá, e o que acontece depois de as colocar",
+  "lines": [
+   {
+    "text": "Se gere os seus alugueres no HQ Rental Software, o portal pode lê-los diretamente de lá. Continua a trabalhar no HQ. Nada se escreve duas vezes.",
+    "label": "As suas reservas, no portal"
+   },
+   {
+    "text": "As reservas chegam com uma etiqueta que diz de onde vieram, e as portagens de cada uma são cobradas da mesma forma que o HQ cobra tudo o resto.",
+    "label": "De onde veio a reserva"
+   },
+   {
+    "text": "Para configurar, precisamos de duas chaves do HQ. Ambas já lá estão. Só tem de as encontrar e copiar.",
+    "label": "HQ · Integrations"
+   },
+   {
+    "text": "No HQ, abra Settings, a roda dentada à esquerda, e depois Integrations."
+   },
+   {
+    "text": "O primeiro cartão é Custom Integration Kit. Deve dizer Enabled. Se disser Enable, prima uma vez: isso cria o utilizador com que o portal inicia sessão.",
+    "label": "Custom Integration Kit"
+   },
+   {
+    "text": "Agora a primeira chave. Volte a Settings e abra a secção chamada Integrations.",
+    "label": "Tenant API Token"
+   },
+   {
+    "text": "À direita está Tenant API Token. Essa chave diz que empresa é a sua. Selecione-a e copie-a."
+   },
+   {
+    "text": "Trate-a como uma palavra-passe. Quem a tiver pode ler as suas reservas."
+   },
+   {
+    "text": "A segunda chave pertence a um utilizador. Abra User Management, depois Users.",
+    "label": "Users"
+   },
+   {
+    "text": "Na lista, o que procura chama-se Custom Integration. Clique no nome."
+   },
+   {
+    "text": "Abre-se um formulário. Perto do fundo está User API Token. É a segunda chave: copie-a também.",
+    "label": "User API Token"
+   },
+   {
+    "text": "Ao lado está Generate new token. Prima apenas se a chave tiver sido divulgada: uma nova faz a antiga deixar de funcionar, e a ligação para com ela."
+   },
+   {
+    "text": "Agora o portal. Abra Administração, depois Configurações, e adicione o plugin HQ Rental Software. Escolha a sua região e cole as duas chaves. Mais ninguém precisa delas: nunca as envie por e-mail.",
+    "label": "O portal · Administração → Configurações"
+   },
+   {
+    "text": "Prima Adicionar integração e depois Sincronizar agora. O episódio sessenta e quatro explica tudo passo a passo."
+   },
+   {
+    "text": "Quando estiver ligado, aparece esta página, com o nome do HQ. Um separador para as reservas à sua espera, um para os condutores, um para os carros encontrados no HQ, e um histórico.",
+    "label": "O portal · HQ Rental Software"
+   },
+   {
+    "text": "E a página Reservas ganha um botão: Obter de HQ Rental Software. Prima uma vez, e começa o primeiro carregamento.",
+    "label": "Obter de HQ Rental Software"
+   },
+   {
+    "text": "Depois disso, não prime mais nada. O portal consulta o HQ sozinho, cerca de uma vez por hora, e os próximos três vídeos mostram o que ele traz."
+   }
+  ]
+ },
+ "32": {
+  "title": "Cobranças, parte 2: a fila de processos",
+  "sub": "Ler um processo, entregá-lo à agência, ou recusá-lo",
+  "lines": [
+   {
+    "text": "A fila tem um separador por etapa: a aguardar aprovação, aguardando envio, na empresa, cobrança parcial, recusados.",
+    "label": "A aguardar aprovação"
+   },
+   {
+    "text": "Cada linha conta a história toda: quem, que aluguer, quanto está em dívida, e quanto seria exigido, ou seja, a dívida mais a comissão da agência, indicada por baixo.",
+    "label": "Em dívida · Exigido"
+   },
+   {
+    "text": "Depois, há quanto tempo está em atraso, quantos avisos foram enviados, a que agência se destina, e em que ponto está o processo."
+   },
+   {
+    "text": "Clique no condutor e o processo abre. Está aqui tudo aquilo em que se baseia a decisão, tal como estava no dia em que o processo foi criado.",
+    "label": "O processo"
+   },
+   {
+    "text": "O que é devido, cobrança a cobrança: as portagens e as multas que nunca foram pagas, e a data da mais antiga.",
+    "label": "O que é devido"
+   },
+   {
+    "text": "O que foi enviado ao condutor, carta a carta, com a data em que cada uma saiu.",
+    "label": "O que foi enviado ao condutor"
+   },
+   {
+    "text": "E porque o cartão não pagou, com o país que temos para o condutor: as duas coisas que uma agência pergunta primeiro.",
+    "label": "Porque o cartão não pagou"
+   },
+   {
+    "text": "Se valer a pena entregar o caso, marque o processo e prima Entregar. É-lhe pedida confirmação, porque a partir desse momento um terceiro contacta o seu cliente.",
+    "label": "Entregar"
+   },
+   {
+    "text": "Se não valer a pena, prima Recusar e diga porquê. O motivo fica no processo, e daqui a um ano ainda lá está o que sabia hoje.",
+    "label": "Recusado"
+   },
+   {
+    "text": "Algumas agências não aceitam processos por via eletrónica. Nesses casos, o processo espera em Aguardando envio. Descarregue o processo, envie-o e prima Enviei eu mesmo.",
+    "label": "Aguardando envio"
+   },
+   {
+    "text": "Por vezes a agência recusa um processo. Recusados pela empresa mostra o motivo, nas palavras da própria agência, com uma ligação para a página onde pedem a correção.",
+    "label": "Recusados pela empresa"
+   },
+   {
+    "text": "Corrija: Editar dados do motorista está no menu da linha. Depois prima Enviar à agência, e o processo segue outra vez."
+   },
+   {
+    "text": "Quando a agência já o tem, Na empresa mostra o número do processo, que deve indicar quando lhes telefonar. Mostra também que a fatura do condutor está fechada: a partir de agora, a dívida paga-se através da agência, não a si.",
+    "label": "Na empresa"
+   }
+  ]
+ },
+ "1": {
+  "title": "Uma visita ao portal",
+  "sub": "Onde está cada coisa, e a única definição que esconde os seus dados",
+  "lines": [
+   {
+    "text": "Inicie sessão em owner.myeztoll.com. A primeira coisa que vê é esta: o Painel de Controle.",
+    "label": "O Painel de Controle",
+    "say": "Inicie sessão em owner ponto my e z toll ponto com. A primeira coisa que vê é esta: o Painel de Controle."
+   },
+   {
+    "text": "Doze cartões, um para cada coisa que vai fazer aqui. Cada um tem um número atualizado: quantos veículos tem, quantos pagamentos precisam de atenção."
+   },
+   {
+    "text": "A verdadeira navegação está na barra lateral, à esquerda, organizada por tarefas e não por ecrãs.",
+    "label": "A barra lateral"
+   },
+   {
+    "text": "Empresa, Faturamento, Reservas, Veículos, Utilizadores, Parceria, Pagamentos, Pedágios e infrações, Relatórios, SMS e E-mail, Administração. Clique num grupo para o abrir."
+   },
+   {
+    "text": "O grupo abre-se ali mesmo. Nada do que estava a ver desaparece."
+   },
+   {
+    "text": "Em cima, à direita: o seletor de idioma. Tudo nesta série funciona exatamente da mesma forma em qualquer um dos idiomas dessa lista.",
+    "label": "Idioma"
+   },
+   {
+    "text": "Ao lado, Ajuda. Sabe em que página está e responde sobre essa página, não sobre o produto em geral.",
+    "label": "Ajuda"
+   },
+   {
+    "text": "Ao lado do logótipo, o microfone. Prima, diga o que precisa, e a página abre. O episódio sessenta e cinco mostra como.",
+    "label": "Comandos de voz"
+   },
+   {
+    "text": "E em cima, à esquerda, o nome da sua empresa. Este é mais importante do que parece.",
+    "label": "Em nome de quem trabalha"
+   },
+   {
+    "text": "Se for administrador ou parceiro, pode trabalhar em nome de qualquer proprietário a que tenha acesso. Nesse caso, todas as páginas mostram esse proprietário e mais nenhum."
+   },
+   {
+    "text": "Por isso, quando uma página parecer vazia e tiver a certeza de que não devia estar, veja aqui primeiro. Trabalhar em nome do proprietário errado é a causa mais comum de um ecrã em branco."
+   },
+   {
+    "text": "O mapa completo é este. No próximo episódio definimos as regras do seu negócio, antes de existir qualquer reserva.",
+    "label": " "
+   }
+  ]
+ },
+ "5": {
+  "title": "Colocar a sua frota no sistema",
+  "sub": "Uma folha de cálculo, um carro à mão, ou diretamente de uma entidade de portagens",
+  "lines": [
+   {
+    "text": "Há mais do que uma forma de colocar veículos no sistema, e a mais rápida depende de onde já tem a sua lista.",
+    "label": "Cinco formas de entrar"
+   },
+   {
+    "text": "Se já usa uma plataforma de reservas, como HQ Rental, Renteon, RENTALL ou TSD, importe a frota de lá, e ela chega com as reservas. Se uma entidade de portagens já conhece os seus carros, crie-os a partir dela, e a ligação ao transponder vem incluída."
+   },
+   {
+    "text": "Se o que tem é uma folha de cálculo, prima Importar."
+   },
+   {
+    "text": "Largue lá o ficheiro. CSV, xlsx e xls funcionam, e as colunas são reconhecidas por si: não tem de associar nada à mão.",
+    "label": "Importar veículos"
+   },
+   {
+    "text": "Duas colunas são obrigatórias: o número da matrícula e o estado da matrícula. São as duas juntas que identificam um veículo perante uma entidade de portagens. Se o ficheiro não tiver o estado, pode preenchê-lo depois, de uma só vez."
+   },
+   {
+    "text": "Para um ou dois carros, é mais rápido à mão. Adicionar Veículo."
+   },
+   {
+    "text": "Quatro separadores: Informações Básicas, Preços, Localização e Fotos. Preencha já o primeiro; os outros podem esperar. As fotos adicionam-se depois de guardar o carro.",
+    "label": "O formulário do veículo"
+   },
+   {
+    "text": "O título e a descrição são o que o cliente lê. O título é obrigatório, e é o nome que este carro terá em todos os outros ecrãs."
+   },
+   {
+    "text": "Duas caixas decidem se o carro fica visível. Publicar anúncio coloca-o na sua montra; Mostrar no My E-Z Wheels adiciona-o ao mercado partilhado.",
+    "label": "Onde é anunciado"
+   },
+   {
+    "text": "Sistemas de pedágio é a linha que decide se as portagens deste carro podem ser cobradas. Adicionar associa-lhe uma entidade. Uma lista vazia aqui é a razão mais comum para chegar uma portagem sem ninguém a quem a cobrar.",
+    "label": "Sistemas de pedágio"
+   },
+   {
+    "text": "Depois, Informações do Veículo. Tipo, marca, modelo, ano, cores. E o número de eixos: dois num carro ligeiro. Camiões e autocaravanas pagam portagem pelo número de eixos.",
+    "label": "Informações do Veículo"
+   },
+   {
+    "text": "Número da matrícula e estado da matrícula. São os dois campos mais importantes do formulário: se o estado estiver errado, a entidade nunca vai reconhecer este carro."
+   },
+   {
+    "text": "O VIN e o IMEI do rastreador GPS são opcionais. Mas é o IMEI que liga um rastreador a este carro, e é o rastreador que permite ao sistema encontrar uma portagem que a entidade nunca lhe cobrou.",
+    "say": "O V I N e o IMEI do rastreador GPS são opcionais. Mas é o IMEI que liga um rastreador a este carro, e é o rastreador que permite ao sistema encontrar uma portagem que a entidade nunca lhe cobrou."
+   },
+   {
+    "text": "Salvar Veículo. Já está um carro no sistema. A seguir: o passo que muitos saltam, e depois passam um mês a perguntar para onde foi o dinheiro.",
+    "label": "Salvar Veículo"
+   }
+  ]
+ }
+}

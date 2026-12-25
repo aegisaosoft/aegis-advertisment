@@ -21,7 +21,8 @@ import episodes
 import youtube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = r'C:\aegis-aa\aegis-aa-web\client\src\data\tutorials.ts'
+# AAWEB=<folder> writes into another checkout of the site, such as a worktree.
+OUT = os.path.join(os.environ.get('AAWEB', r'C:\aegis-aa\aegis-aa-web'), 'client', 'src', 'data', 'tutorials.ts')
 MARK = 'export const TUTORIALS: TutorialEpisode[] = ['
 
 

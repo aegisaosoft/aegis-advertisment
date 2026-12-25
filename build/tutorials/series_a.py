@@ -7,6 +7,44 @@ field is left for the guide rather than narrated over a screen that has no such
 control on it.
 """
 from model import B, E
+import series_aa
+
+# Measured on the languages captured by capture-dec-features.js; the others keep the hand-written numbers.
+NAV_LANG = series_aa.ring('02-navigation-menu', 'lang')
+NEW_CAPTURE = ('ru', 'fr', 'de', 'pt', 'it', 'ja', 'nb', 'zh-Hans', 'zh-Hant')
+NAV_HELP = series_aa.ring('02-navigation-menu', 'help')
+_ADMIN = series_aa.ring('02-navigation-menu', 'admin')
+NAV_GROUP = series_aa.more((0.0, 0.720, 0.190, 0.200), {k: (0.0, y, 0.19, round(min(0.2, 1.0 - y), 4)) for k, (x, y, w, h) in (_ADMIN or {}).items()})
+NAV_POINT = series_aa.more((0.094, 0.825), {k: (0.094, round(y + h / 2 + 0.05, 4)) for k, (x, y, w, h) in (_ADMIN or {}).items()})
+
+# The seven languages captured in November: no page header, four small buttons in the top corner instead,
+# and no box measurements, so every place is given here. Persian and Urdu are mirrored.
+_N7 = {  # (language button x, w), side menu (y, h), last group's y on 01, opened group (y, h) and its first line on 02
+    'tr': ((0.912, 0.046), (0.163, 0.440), 0.583, (0.566, 0.121), 0.624),
+    'uk': ((0.896, 0.062), (0.160, 0.433), 0.540, (0.523, 0.117), 0.579),   # its capture has SMS and Mail open
+    'uz': ((0.910, 0.048), (0.163, 0.455), 0.599, (0.581, 0.121), 0.640),
+    'ka': ((0.897, 0.061), (0.154, 0.416), 0.552, (0.535, 0.132), 0.600),
+    'hy': ((0.904, 0.054), (0.160, 0.447), 0.588, (0.571, 0.119), 0.628),
+    'fa': ((0.049, 0.038), (0.169, 0.457), 0.606, (0.587, 0.125), 0.648),
+    'ur': ((0.049, 0.033), (0.169, 0.457), 0.606, (0.587, 0.125), 0.648),
+}
+_RTL = ('fa', 'ur')
+_side = {l: 0.810 if l in _RTL else 0.0 for l in _N7}
+_side_x = {l: 0.906 if l in _RTL else 0.094 for l in _N7}
+NAV_LANG = series_aa.more(NAV_LANG or {}, {l: (v[0][0], 0.002, v[0][1], 0.025) for l, v in _N7.items()})
+NAV_HELP = series_aa.more(NAV_HELP or {}, {l: (0.033 if l in _RTL else 0.955, 0.002, 0.017, 0.025) for l in _N7})
+SIDE_MENU = series_aa.more((0.0, 0.262, 0.190, 0.485), {l: (_side[l], v[1][0], 0.190, v[1][1]) for l, v in _N7.items()})
+SIDE_LAST = series_aa.more((0.094, 0.735), {l: (_side_x[l], v[2]) for l, v in _N7.items()})
+NAV_GROUP = series_aa.more(NAV_GROUP, {l: (_side[l], v[3][0], 0.190, v[3][1]) for l, v in _N7.items()})
+NAV_POINT = series_aa.more(NAV_POINT, {l: (_side_x[l], v[4]) for l, v in _N7.items()})
+
+# The nine December captures: the menu and the "Failed payments" card, measured on 01-dashboard.
+_DEC_CARD = {'de': (0.497, 0.271), 'ja': (0.475, 0.248), 'zh-Hans': (0.4795, 0.216), 'zh-Hant': (0.4795, 0.216)}
+SIDE_MENU.update({l: (0.0, 0.287, 0.190, 0.488) for l in NEW_CAPTURE})
+SIDE_LAST.update({l: (0.094, 0.750) for l in NEW_CAPTURE})
+FAILED_CARD = series_aa.more({'en': (0.395, 0.415, 0.205, 0.235), 'es': (0.395, 0.4365, 0.205, 0.2302)}, {
+    l: (0.395, round(y - 0.007, 4), 0.205, round(h + 0.014, 4))
+    for l, (y, h) in ((l, _DEC_CARD.get(l, (0.497, 0.249))) for l in NEW_CAPTURE)})
 
 
 # =============================================================================== 01
@@ -32,14 +70,14 @@ EP01 = E(
           es='Doce tarjetas, una por cada cosa que hará aquí. Cada una lleva un número '
              'real: cuántos vehículos tiene, cuántos pagos necesitan atención.',
           cam=(0.55, 0.42, 1.12),
-          ring=(0.395, 0.415, 0.205, 0.235)),
+          ring=FAILED_CARD),
 
         B(en='The real navigation is the sidebar on the left, and it is grouped by job '
              'rather than by screen.',
           es='La navegación de verdad es la barra lateral izquierda, agrupada por tarea '
              'y no por pantalla.',
           cam=(0.30, 0.48, 1.18),
-          ring=(0.0, 0.262, 0.190, 0.485),
+          ring=SIDE_MENU,
           label_en='The sidebar', label_es='La barra lateral'),
 
         B(en='Company, Billing, Bookings, Vehicles, Drivers, Partnership, Payments, '
@@ -49,38 +87,49 @@ EP01 = E(
              'Peajes y Multas, Informes, SMS y Correo, Administración. Haga clic en un '
              'grupo para abrirlo.',
           cam=(0.24, 0.50, 1.30),
-          point=(0.094, 0.735), click=1.5),
+          point=SIDE_LAST, click=1.5),
 
         B(en='The group unfolds in place. Nothing you were looking at goes away.',
           es='El grupo se despliega ahí mismo. Nada de lo que estaba mirando desaparece.',
           shot='02-navigation-menu', cam=(0.24, 0.60, 1.30),
-          point=(0.094, 0.825),
-          ring=(0.0, 0.720, 0.190, 0.200)),
+          point=NAV_POINT,
+          ring=NAV_GROUP),
 
         B(en='Top right: the language selector. Everything in this series works exactly '
              'the same in any of the languages listed there.',
           es='Arriba a la derecha: el selector de idioma. Todo en esta serie funciona '
              'igual en cualquiera de los idiomas de esa lista.',
-          cam=(0.80, 0.10, 1.32),
-          point={'en': (0.878, 0.042), 'es': (0.853, 0.041)},
-          ring={'en': (0.855, 0.026, 0.048, 0.032), 'es': (0.830, 0.025, 0.047, 0.031)},
+          cam=series_aa.more((0.80, 0.10, 1.32), series_aa.look(NAV_LANG, 1.32)),
+          point=series_aa.more({'en': (0.878, 0.042), 'es': (0.853, 0.041)}, series_aa.mid(NAV_LANG)),
+          ring=series_aa.more({'en': (0.855, 0.026, 0.048, 0.032), 'es': (0.830, 0.025, 0.047, 0.031)}, NAV_LANG),
           label_en='Language', label_es='Idioma'),
 
         B(en='Next to it, Help. It knows which page you are on and answers about that '
              'page, not about the product in general.',
           es='A su lado, Ayuda. Sabe en qué página está y responde sobre esa página, '
              'no sobre el producto en general.',
-          cam={'en': (0.76, 0.10, 1.32), 'es': (0.73, 0.10, 1.32)},
-          point={'en': (0.820, 0.042), 'es': (0.789, 0.041)},
-          ring={'en': (0.793, 0.026, 0.054, 0.032), 'es': (0.762, 0.025, 0.055, 0.031)},
+          cam=series_aa.more({'en': (0.76, 0.10, 1.32), 'es': (0.73, 0.10, 1.32)}, series_aa.look(NAV_HELP, 1.32)),
+          point=series_aa.more({'en': (0.820, 0.042), 'es': (0.789, 0.041)}, series_aa.mid(NAV_HELP)),
+          ring=series_aa.more({'en': (0.793, 0.026, 0.054, 0.032), 'es': (0.762, 0.025, 0.055, 0.031)}, NAV_HELP),
           label_en='Help', label_es='Ayuda'),
+
+        # 24.12.2026: the voice command button (owner-web VoiceCommandButton); episode 65 is about it.
+        B(en='Next to the logo, the microphone. Press it and say what you need, and the page '
+             'opens. Episode sixty-five shows how.',
+          es='Junto al logotipo, el micrófono. Púlselo, diga lo que necesita, y se abre la '
+             'página. El episodio sesenta y cinco enseña cómo.',
+          shot='vd-01-header', cam=series_aa.look(series_aa.D_MIC, 1.8), ring=series_aa.D_MIC,
+          point=series_aa.mid(series_aa.D_MIC), click=1.4,
+          label_en='Voice commands', label_es='Comandos de voz'),
 
         B(en='And top left, your company name. This one matters more than it looks.',
           es='Y arriba a la izquierda, el nombre de su compañía. Este importa más de lo '
              'que parece.',
+          shot='02-navigation-menu',
           cam=(0.16, 0.16, 1.32),
-          point=(0.10, 0.135),
-          ring=(0.010, 0.098, 0.180, 0.085),
+          # The nine languages captured in December have the page header in the frame, so the block sits lower there.
+          point=series_aa.more((0.10, 0.135), {l: (0.10, 0.150) for l in NEW_CAPTURE}),
+          ring=series_aa.more((0.010, 0.098, 0.180, 0.085), {l: (0.010, 0.108, 0.180, 0.092) for l in NEW_CAPTURE}),
           label_en='Who you are working as', label_es='Como quién está trabajando'),
 
         B(en='If you are an administrator or a partner, you can work as any owner you '
@@ -96,7 +145,7 @@ EP01 = E(
              'estarlo, mire aquí primero. Trabajar como el propietario equivocado es la '
              'causa más común de una pantalla en blanco.',
           cam=(0.16, 0.16, 1.32),
-          ring=(0.010, 0.098, 0.180, 0.085), hold=0.5),
+          ring=series_aa.more((0.010, 0.098, 0.180, 0.085), {l: (0.010, 0.108, 0.180, 0.092) for l in NEW_CAPTURE}), hold=0.5),
 
         B(en='That is the whole map. In the next episode we set the rules your business '
              'runs on, before a single booking exists.',

@@ -114,6 +114,7 @@ const CASES = [
   kase(2, 'Placed', 'Drew', 'Parker', 'Hyundai Sonata NJP5521', 840, {
     agencyCaseNumber: 'DBT-50288', agencyCaseUrl: 'https://app.example.org/cases/DBT-50288',
   }),
+  kase(3, 'Approved', 'Casey', 'Lin', 'Toyota Camry NJT4102', 455, {}),
 ];
 
 // ------------------------------------------------------------------ the ticket "photo"
@@ -161,6 +162,7 @@ const STAGE_OWNER_FN = function (owner) {
   localStorage.setItem('aegis-auth-storage', JSON.stringify(auth));
   const app = JSON.parse(localStorage.getItem('aegis-app-storage') || '{"state":{},"version":0}');
   app.state = app.state || {}; app.state.selectedOwner = null;
+  app.state.guiSettings = { pages: {} };   // no page-visibility settings = every page visible (Collections is hidden on dev)
   localStorage.setItem('aegis-app-storage', JSON.stringify(app));
   return auth.state.user.id;
 };
@@ -287,12 +289,16 @@ function screens(L, ticketFile) {
     { name: 'nov-10-col-refused', path: '/payments/collections', cases: CASES,
       steps: [tab(L('collectionsQueue.tabFailed', 'Refused'))],
       measure: [['tab', L('collectionsQueue.tabFailed', 'Refused'), 'btn'], ['row1', 'Lane', 'row'],
-        ['retry', L('collectionsQueue.retryPlacement', 'Place again'), 'btn'],
+        ['send', L('collectionsSend.send', 'Send to agency'), 'btn'],
         ['open', L('collectionsQueue.openAgencyStep', 'Open the agency page'), 'btn']] },
     { name: 'nov-11-col-placed', path: '/payments/collections', cases: CASES,
       steps: [tab(L('collectionsQueue.tabPlaced', 'With the agency'))],
       measure: [['tab', L('collectionsQueue.tabPlaced', 'With the agency'), 'btn'], ['row1', 'Parker', 'row'],
         ['case', 'DBT-50288', 'btn']] },
+    { name: 'nov-12-col-ready', path: '/payments/collections', cases: CASES,
+      steps: [tab(L('collectionsQueue.tabApproved', 'Ready to send'))],
+      measure: [['row1', 'Lin', 'row'], ['file', L('collectionsQueue.downloadFile', 'Download the case file'), 'btn'],
+        ['byhand', L('collectionsHand.open', 'I sent it myself'), 'btn']] },
   ];
 }
 
@@ -332,6 +338,7 @@ function screens(L, ticketFile) {
     const url = req.url(); const m = req.method();
     const json = (body, status = 200) => req.respond({ status, contentType: 'application/json', body: JSON.stringify(body) }).catch(() => {});
     if (current) {
+      if (m === 'GET' && /\/api\/OwnerSettings\//i.test(url)) return undefined;   // left waiting: the answer would bring dev's page visibility back
       if (m === 'GET' && /\/api\/owner-violations\/plugins/i.test(url)) return json([{ key: 'demo-agency', canSearchByPlate: true, endpointCount: 3 }]);
       if (m === 'GET' && /\/api\/owner-violations\/progress\//i.test(url)) return json({ ownerId: 'self', status: 'not_found', progress: 0 });
       if (m === 'GET' && /\/api\/owner-violations(\?|$)/i.test(url)) return json(listOf(savedOnce && current.after ? current.after : current.list || []));
@@ -385,6 +392,7 @@ function screens(L, ticketFile) {
         fs.writeFileSync(path.join(SHOTS, lang, `${s.name}.png`), await page.screenshot());
       } catch (err) {
         console.log(`  FAILED: ${err.message}`);
+        if (args.includes('--debug')) { console.log(page.url()); fs.writeFileSync(path.join(__dirname, 'stills', '_failed.png'), await page.screenshot()); }
         failures.push({ lang, name: s.name, error: err.message });
       }
     }

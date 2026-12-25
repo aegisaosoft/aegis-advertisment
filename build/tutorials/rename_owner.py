@@ -32,21 +32,22 @@ def lum(p):
     return 0.299 * p[0] + 0.587 * p[1] + 0.114 * p[2]
 
 
-def repaint(path, x, y):
-    """`x, y`: top-left of the first word of the name, in image pixels."""
+def repaint(path, x, y, rtl=False):
+    """`x, y`: top-left of the first word of the name, in image pixels. On a right-to-left screen (Persian,
+    Urdu) the block is mirrored: `x` is then the RIGHT edge of the name."""
     im = Image.open(path).convert('RGB')
     d = ImageDraw.Draw(im)
 
     # ---- the name: two lines of text to the right of the avatar
-    box = (x - 8, y - 12, x + 250, y + 78)
+    box = (x - 250, y - 12, x + 8, y + 78) if rtl else (x - 8, y - 12, x + 250, y + 78)
     region = im.crop(box)
     ink = min(region.getdata(), key=lum)
-    bg = im.getpixel((x - 14, y + 20))
+    bg = im.getpixel((x + 14 if rtl else x - 14, y + 20))
     d.rectangle(box, fill=bg)
-    d.text((x - 1, y - 6), NAME, font=FONT, fill=ink)
+    d.text((x + 1 - d.textlength(NAME, font=FONT) if rtl else x - 1, y - 6), NAME, font=FONT, fill=ink)
 
     # ---- the initials inside the avatar circle
-    cx, cy = x - 86, y + 73
+    cx, cy = (x + 83 if rtl else x - 86), y + 73
     lx0, lx1, ly0, ly1 = cx - 36, cx + 36, cy - 22, cy + 22
     light = max(im.crop((lx0, ly0, lx1, ly1)).getdata(), key=lum)
     for yy in range(ly0, ly1 + 1):
@@ -59,6 +60,15 @@ def repaint(path, x, y):
     im.save(path)
 
 
+def backup_and_repaint(path, x, y, rtl=False):
+    backup = os.path.join(HERE, 'shots', '_originals',
+                          ntpath.basename(ntpath.dirname(path)), ntpath.basename(path))
+    os.makedirs(os.path.dirname(backup), exist_ok=True)
+    if not os.path.exists(backup):
+        shutil.copy2(path, backup)
+    repaint(path, x, y, rtl)
+
+
 def main(hits):
     done = set()
     for line in io.open(hits, encoding='utf-8', errors='replace'):
@@ -69,12 +79,7 @@ def main(hits):
         if path in done:
             continue
         x, y = [int(v) for v in parts[2].split(' ')[0].split(',')[:2]]
-        backup = os.path.join(HERE, 'shots', '_originals',
-                              ntpath.basename(ntpath.dirname(path)), ntpath.basename(path))
-        os.makedirs(os.path.dirname(backup), exist_ok=True)
-        if not os.path.exists(backup):
-            shutil.copy2(path, backup)
-        repaint(path, x, y)
+        backup_and_repaint(path, x, y)
         done.add(path)
     print('repainted %d screenshots' % len(done))
 

@@ -1,0 +1,622 @@
+{
+ "language": "fa",
+ "ui_labels": {
+  "Date": [
+   "تاریخ"
+  ],
+  "Vehicle": [
+   "خودرو"
+  ],
+  "Amount": [
+   "مبلغ"
+  ],
+  "Excel": [
+   "Excel",
+   "اکسل"
+  ],
+  "Start": [
+   "شروع"
+  ],
+  "Send": [
+   "ارسال"
+  ],
+  "Cancel": [
+   "لغو",
+   "انصراف"
+  ],
+  "Active": [
+   "فعال"
+  ],
+  "Offline": [
+   "آفلاین"
+  ],
+  "When": [
+   "زمان"
+  ],
+  "Company": [
+   "شرکت",
+   "شرکتی",
+   "Company"
+  ],
+  "Bookings": [
+   "رزروها"
+  ],
+  "Failed Payments": [
+   "پرداخت‌های ناموفق"
+  ],
+  "Settings": [
+   "تنظیمات"
+  ],
+  "Payments": [
+   "پرداخت‌ها"
+  ],
+  "Administration": [
+   "مدیریت"
+  ],
+  "Tolls and Violations": [
+   "عوارض و تخلفات"
+  ],
+  "Tolls": [
+   "عوارض"
+  ],
+  "Transactions": [
+   "تراکنش‌ها"
+  ],
+  "Violations": [
+   "تخلفات"
+  ],
+  "Collections": [
+   "وصول مطالبات",
+   "وصول"
+  ],
+  "Integrations": [
+   "یکپارچه‌سازی‌ها"
+  ],
+  "January": [
+   "ژانویه"
+  ],
+  "Owner": [
+   "مالک"
+  ],
+  "Toll": [
+   "عوارض",
+   "عوارض راه"
+  ],
+  "Select": [
+   "انتخاب",
+   "انتخاب کنید"
+  ],
+  "Save": [
+   "ذخیره"
+  ],
+  "Edit": [
+   "ویرایش"
+  ],
+  "Save Changes": [
+   "ذخیره تغییرات"
+  ],
+  "Download": [
+   "دانلود"
+  ],
+  "Google Play": [
+   "Google Play"
+  ],
+  "Status": [
+   "وضعیت"
+  ],
+  "Turo Agents": [
+   "عامل‌های Turo"
+  ],
+  "Failed": [
+   "ناموفق"
+  ],
+  "Both": [
+   "هر دو"
+  ],
+  "Turo": [
+   "Turo"
+  ],
+  "HQ Rental": [
+   "HQ Rental"
+  ],
+  "Insurance": [
+   "بیمه"
+  ],
+  "Trip": [
+   "سفر"
+  ],
+  "Extend": [
+   "تمدید"
+  ],
+  "Adjusted Amount": [
+   "مبلغ تعدیل شده"
+  ],
+  "Edit Vehicle": [
+   "ویرایش خودرو"
+  ],
+  "Pricing": [
+   "قیمت‌گذاری"
+  ],
+  "Awaiting approval": [
+   "در انتظار تأیید"
+  ],
+  "Toll Transactions": [
+   "تراکنش‌های عوارض"
+  ],
+  "Facility": [
+   "تأسیسات"
+  ],
+  "Earnings": [
+   "درآمد"
+  ],
+  "Success": [
+   "موفق"
+  ],
+  "Load Transactions": [
+   "بارگذاری تراکنش‌ها"
+  ],
+  "Rental": [
+   "اجاره"
+  ],
+  "User": [
+   "نام کاربری"
+  ],
+  "Add integration": [
+   "افزودن یکپارچه‌سازی"
+  ],
+  "Sync now": [
+   "همین حالا همگام‌سازی کن"
+  ],
+  "Generate": [
+   "ایجاد"
+  ],
+  "My E-Z Toll": [
+   "My E-Z Toll"
+  ],
+  "Show": [
+   "نمایش"
+  ],
+  "Registration": [
+   "ثبت‌نام"
+  ],
+  "Open": [
+   "باز",
+   "باز کردن"
+  ],
+  "Other": [
+   "سایر",
+   "دیگر"
+  ],
+  "Get it on Google Play": [
+   "دریافت از Google Play"
+  ],
+  "My E-Z Toll — Owner": [
+   "My E-Z Toll — Owner"
+  ],
+  "Owed": [
+   "بدهی"
+  ],
+  "You keep": [
+   "سهم شما"
+  ],
+  "Saved": [
+   "ذخیره شد"
+  ],
+  "Token": [
+   "توکن"
+  ],
+  "Ready to send": [
+   "در انتظار ارسال"
+  ],
+  "With the agency": [
+   "نزد شرکت",
+   "نزد مؤسسه"
+  ],
+  "Refused": [
+   "ردشده توسط شرکت"
+  ],
+  "Declined": [
+   "ردشده"
+  ],
+  "Refer": [
+   "واگذاری"
+  ],
+  "Decline": [
+   "رد"
+  ],
+  "Claim": [
+   "مطالبه"
+  ],
+  "What is owed": [
+   "بابت چه چیزی"
+  ],
+  "What the driver was sent": [
+   "چه چیزی برای راننده فرستاده شد"
+  ],
+  "Why the card did not pay": [
+   "چرا کارت پرداخت نکرد"
+  ],
+  "Download the case file": [
+   "دانلود فایل پرونده"
+  ],
+  "Check": [
+   "بررسی"
+  ],
+  "Changes": [
+   "تغییرات"
+  ],
+  "Registration Fee": [
+   "هزینه ثبت‌نام"
+  ],
+  "Owner Trip": [
+   "سفر مالک"
+  ],
+  "After": [
+   "پس از"
+  ],
+  "Your car": [
+   "خودروی شما"
+  ],
+  "Reading": [
+   "در حال خواندن"
+  ],
+  "Ready": [
+   "آماده"
+  ],
+  "Send to agency": [
+   "ارسال به آژانس"
+  ],
+  "I sent it myself": [
+   "خودم فرستادم"
+  ],
+  "Edit driver details": [
+   "ویرایش اطلاعات راننده"
+  ],
+  "Add insurance": [
+   "افزودن بیمه"
+  ],
+  "Take a photo": [
+   "عکس بگیرید"
+  ],
+  "Save insurance": [
+   "ذخیره بیمه"
+  ],
+  "Open toll accounts": [
+   "باز کردن حساب‌های عوارض"
+  ]
+ },
+ "spoken_phrases": {
+  "january": "رزروهای ژانویهٔ من را نشان بده",
+  "extend": "سه روز تمدید کن",
+  "third": "رزرو سوم را پنج روز تمدید کن",
+  "book": "خودروی ABC1234 را از ۱۴ تا ۱۶ ژانویه رزرو کن"
+ },
+ "episodes": {
+  "65": {
+   "title": "Voice commands: say it, and the portal opens it",
+   "sub": "Made for the phone: bookings, dates and vehicles without menus. You press the last button.",
+   "lines": [
+    {
+     "text": "On a phone, menus and small tables are slow. So now you can just say what you need. Tap the microphone at the top of the screen.",
+     "label": "The microphone"
+    },
+    {
+     "text": "The first time, the browser asks to use the microphone. Allow it. When you see Listening, speak."
+    },
+    {
+     "text": "For example: Show my bookings for January. What was heard is written under the button.",
+     "label": "Say it"
+    },
+    {
+     "text": "The bookings open, and the dates are already set: the first to the thirty-first of January. A search you made before is cleared.",
+     "label": "Filters set for you"
+    },
+    {
+     "text": "Now a booking is in front of you, and the renter wants to keep the car. Tap the microphone and say: Extend by three days. No name, no number. It works on the booking you are looking at.",
+     "label": "The booking on your screen"
+    },
+    {
+     "text": "The window opens with the new end date filled in: the fifteenth instead of the twelfth. Check it, and press Save Changes yourself."
+    },
+    {
+     "text": "The same way, you can say Edit, or Cancel this booking. Nothing is saved, booked or cancelled until you press the last button.",
+     "label": "You press the last button"
+    },
+    {
+     "text": "To book a car, say its plate and the dates.",
+     "label": "Book by voice"
+    },
+    {
+     "text": "The booking window opens for that car, with those days chosen. Add the driver and finish."
+    },
+    {
+     "text": "On a computer, the microphone is next to the logo.",
+     "label": "On a computer"
+    },
+    {
+     "text": "There you can go by row: Extend the third booking by five days."
+    },
+    {
+     "text": "It opens the third booking in the table, with five days added."
+    },
+    {
+     "text": "If several bookings match, for example two for the same renter, choose the right one from the list.",
+     "label": "Several match"
+    },
+    {
+     "text": "It opens other pages too: Open toll accounts. Add a driver. Show vehicle, and the plate. Only the pages in your own menu can be opened.",
+     "label": "Other things to say"
+    },
+    {
+     "text": "Speak the language the portal is set to. All eighteen work. Use Chrome or Safari: if there is no microphone button, that browser cannot listen.",
+     "label": "Eighteen languages"
+    }
+   ]
+  },
+  "66": {
+   "title": "Your car’s insurance: add it from a photo of the card",
+   "sub": "Liability and full coverage, each with its policy, its dates and its document",
+   "lines": [
+    {
+     "text": "Your own insurance on a car is kept on the vehicle itself. Open the vehicle, and choose the Pricing tab.",
+     "label": "Edit Vehicle · Pricing"
+    },
+    {
+     "text": "At the bottom is Insurance: liability on the left, full coverage on the right. Each one has its own policy.",
+     "label": "Insurance"
+    },
+    {
+     "text": "Press Add insurance."
+    },
+    {
+     "text": "Start with the insurance card. Take a photo, upload a photo or a PDF, or take the picture with your phone.",
+     "label": "The insurance card"
+    },
+    {
+     "text": "The card is read for you. The company, the policy number and the dates fill in by themselves. Check them.",
+     "label": "Read for you"
+    },
+    {
+     "text": "The document is also compared with the car. If the policy is for another vehicle, or in another person's name, you see a warning. It does not stop you from saving.",
+     "label": "Checked against the car"
+    },
+    {
+     "text": "Press Save insurance. On a car you already have, it is saved at once. On a new car, it is saved together with the vehicle.",
+     "label": "Save insurance"
+    },
+    {
+     "text": "Now the page shows the company, the policy number, the dates and the document. When the end date passes, it says that the policy has expired.",
+     "label": "Always at hand"
+    },
+    {
+     "text": "This is your own insurance on the car. The insurance for one rental is recorded on the booking: episode fifty-nine shows how.",
+     "label": "One car, not one rental"
+    }
+   ]
+  },
+  "9": {
+   "title": "Where your tolls land",
+   "sub": "The list the agencies fill in, and the one you pull yourself",
+   "lines": [
+    {
+     "text": "Tolls and Violations, then Tolls. Every toll the system has collected for you is here, newest first.",
+     "label": "Tolls"
+    },
+    {
+     "text": "Hundreds of them on this account, ten to a page. Nobody typed any of them in — they arrived because the toll accounts from episode three are connected."
+    },
+    {
+     "text": "Read the row from the left. Date, time, plate, and the toll authority that billed it — GSP, NYSTA, NJTP, PANYNJ. That is which road, in the agency’s own shorthand."
+    },
+    {
+     "text": "Then two amounts, and the difference between them is the point. Amount is what the road charged. Adjusted Amount is what the driver is billed.",
+     "label": "Amount vs Adjusted"
+    },
+    {
+     "text": "And Status is the outcome. Success means the money moved. New means it has not been billed yet. Failed means the card refused it — that one goes to the Failed Payments screen.",
+     "label": "Status"
+    },
+    {
+     "text": "Owner Trip is the one worth knowing. It means the car was not on a booking when it went through, so there is no driver to charge and the toll is yours. Seeing a lot of these usually means a booking is missing, not that you were driving.",
+     "label": "Owner Trip"
+    },
+    {
+     "text": "Registration Fee rows are not road tolls at all — they are the once-per-booking fee, sitting in the same list because it is charged the same way."
+    },
+    {
+     "text": "That list is what the agencies pushed to you. There is a second screen for when you want to go and get them yourself: Toll Transactions.",
+     "label": "Toll Transactions"
+    },
+    {
+     "text": "Pick an account, pick a date range, and press Load Transactions. It reads the agency portal live, right now, rather than waiting for the next scheduled collection.",
+     "label": "Load Transactions"
+    },
+    {
+     "text": "What comes back is finer-grained than the toll list: provider, transponder, the named facility, and the entry and exit plazas.",
+     "label": "Facility, entry, exit"
+    },
+    {
+     "text": "New tolls are saved by themselves. There is nothing more to press. A message says how many were saved, how many you already had, and how many matched no car.",
+     "label": "Saved for you"
+    },
+    {
+     "text": "Excel and PDF export exactly what is on screen, filters and all — which is the quickest way to answer a driver who says a toll is not theirs.",
+     "label": "Excel and PDF"
+    }
+   ]
+  },
+  "24": {
+   "title": "Turo, part 3: the phone agent",
+   "sub": "Installing My E-Z Toll, the four settings that keep it alive, and checking it works",
+   "lines": [
+    {
+     "text": "This step is optional. Your trips already arrive from the Turo emails, and the Earnings file links your cars: episode sixty-two. The phone app is an extra, for owners who also want a phone to read their Turo page.",
+     "label": "Download"
+    },
+    {
+     "text": "To get the app, click the Android icon at the bottom of any page in the portal."
+    },
+    {
+     "text": "On an Android phone, under My E-Z Toll Owner, tap Get it on Google Play, and install it like any other app.",
+     "label": "My E-Z Toll — Owner"
+    },
+    {
+     "text": "Open the app and sign in with your portal email and password. That is all it takes to start it — there is no extra button.",
+     "label": "My E-Z Toll app"
+    },
+    {
+     "text": "The app shows your business at a glance. The part that talks to Turo runs quietly in the background."
+    },
+    {
+     "text": "Now four phone settings, so that Android does not stop the app. Open the phone's Settings, then Apps, then My E-Z Toll. First: Notifications must be allowed.",
+     "label": "App info"
+    },
+    {
+     "text": "Second: turn off Manage app if unused. Otherwise, after a few quiet weeks, Android takes the app's permissions away."
+    },
+    {
+     "text": "Third: Battery. Choose Unrestricted. Otherwise the phone puts the app to sleep, and Turo bookings wait for it.",
+     "label": "Battery"
+    },
+    {
+     "text": "Fourth: Appear on top — some phones call it Display over other apps. Turn it on. The app needs it to open Turo pages.",
+     "label": "Appear on top"
+    },
+    {
+     "text": "Now check it in the portal: Company, Settings, Turo Agents. Your phone should be listed there with a green Active label.",
+     "label": "Turo Agents"
+    },
+    {
+     "text": "You can sign in on more than one phone. Only one works at a time. The others wait, and take over if it stops."
+    },
+    {
+     "text": "If your phone shows Offline, just open the app once. Keep the phone charged and connected to the internet, and that is all.",
+     "label": " "
+    }
+   ]
+  },
+  "27": {
+   "title": "HQ Rental Software, part 1: connecting it",
+   "sub": "The two keys HQ gives you, and what happens once they are in",
+   "lines": [
+    {
+     "text": "If you run your rentals in HQ Rental Software, the portal can read them straight from it. You keep working in HQ. Nothing is typed twice.",
+     "label": "Your bookings, in the portal"
+    },
+    {
+     "text": "Your bookings arrive with a label that says where they came from, and the tolls of each one are collected the way HQ collects everything else.",
+     "label": "Where the booking came from"
+    },
+    {
+     "text": "To set this up we need two keys from HQ. Both are already there. You only have to find them and copy them.",
+     "label": "HQ · Integrations"
+    },
+    {
+     "text": "In HQ, open Settings — the gear on the left — and then Integrations."
+    },
+    {
+     "text": "The first card is Custom Integration Kit. It should say Enabled. If it says Enable, press it once — that creates the user the portal signs in as.",
+     "label": "Custom Integration Kit"
+    },
+    {
+     "text": "Now the first key. Go back to Settings and open the section called Integrations.",
+     "label": "Tenant API Token"
+    },
+    {
+     "text": "On the right is Tenant API Token. That key says which company you are. Select it and copy it."
+    },
+    {
+     "text": "Treat it like a password. Anybody holding it can read your bookings."
+    },
+    {
+     "text": "The second key belongs to a user. Open User Management, then Users.",
+     "label": "Users"
+    },
+    {
+     "text": "In the list, the one you want is called Custom Integration. Click the name."
+    },
+    {
+     "text": "A form opens. Near the bottom is User API Token. That is the second key — copy it as well.",
+     "label": "User API Token"
+    },
+    {
+     "text": "Beside it there is Generate new token. Press that only if the key has leaked — a new one stops the old one working, and the connection stops with it."
+    },
+    {
+     "text": "Now the portal. Open Administration, then Settings, and add the HQ Rental Software plugin. Choose your region and paste both keys. Nobody else needs them: never send them by email.",
+     "label": "The portal · Administration → Settings"
+    },
+    {
+     "text": "Press Add integration, and then Sync now. Episode sixty-four goes through it step by step."
+    },
+    {
+     "text": "When it is on, this page appears, named after HQ. One tab for bookings waiting for you, one for drivers, one for the cars found in HQ, and a history.",
+     "label": "The portal · HQ Rental Software"
+    },
+    {
+     "text": "And the Bookings page grows a button: Get from HQ Rental Software. Press it once, and the first load runs.",
+     "label": "Get from HQ Rental Software"
+    },
+    {
+     "text": "After that you do not press anything. The portal asks HQ by itself, about once an hour, and the next three videos show what it brings."
+    }
+   ]
+  },
+  "32": {
+   "title": "Collections, part 2: the queue",
+   "sub": "Reading a case, referring it, and turning one down",
+   "lines": [
+    {
+     "text": "The queue has one tab per stage: waiting for you, ready to send, with the agency, part-recovered, declined.",
+     "label": "Awaiting approval"
+    },
+    {
+     "text": "A row is the whole story in one line: who, which rental, what is owed, and what would be claimed — the debt plus the agency fee underneath it.",
+     "label": "Owed · Claim"
+    },
+    {
+     "text": "Then how long it has been overdue, how many notices went out, which agency it is routed to, and where the case stands."
+    },
+    {
+     "text": "Click the driver and the case opens. This is everything the decision rests on, frozen the day the case was made.",
+     "label": "The case"
+    },
+    {
+     "text": "What is owed, charge by charge — the tolls and the violations that were never paid, and the date the oldest one arose.",
+     "label": "What is owed"
+    },
+    {
+     "text": "What the driver was sent, letter by letter, with the date each one went out.",
+     "label": "What was sent"
+    },
+    {
+     "text": "And why the card did not pay, with the country we have for the driver — the two things an agency asks first.",
+     "label": "Why the card did not pay"
+    },
+    {
+     "text": "If it is worth referring, tick the case and press Refer. You are asked to confirm, because from that moment a third party contacts your customer.",
+     "label": "Refer"
+    },
+    {
+     "text": "If it is not, press Decline and say why. The reason is kept on the case, so next year it still says what you knew today.",
+     "label": "Declined"
+    },
+    {
+     "text": "Some agencies take no cases electronically. For those the case waits under Ready to send. Download the case file, send it, and press I sent it myself.",
+     "label": "Ready to send"
+    },
+    {
+     "text": "Sometimes the agency refuses a case. Refused shows why, in the agency's own words, with a link to the page where they want something fixed.",
+     "label": "Refused"
+    },
+    {
+     "text": "Fix it: Edit driver details is in the row menu. Then press Send to agency, and the case goes out again."
+    },
+    {
+     "text": "Once the agency has it, With the agency shows its case number — the one to quote when you call them — and that the driver's invoice is closed: from now on the debt is paid through the agency, not to you.",
+     "label": "With the agency"
+    }
+   ]
+  }
+ }
+}

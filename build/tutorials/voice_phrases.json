@@ -1,0 +1,18 @@
+{
+ "ru": {"january": "Покажи мои брони за январь", "extend": "Продли на три дня", "third": "Продли третью бронь на пять дней", "book": "Забронируй машину ABC1234 с 14 по 16 января", "riley": "Измени бронь Riley Morgan"},
+ "fr": {"january": "Affiche mes réservations de janvier", "extend": "Prolonge de trois jours", "third": "Prolonge la troisième réservation de cinq jours", "book": "Réserve le véhicule ABC1234 du 14 au 16 janvier", "riley": "Modifie la réservation de Riley Morgan"},
+ "de": {"january": "Zeige meine Buchungen für Januar", "extend": "Um drei Tage verlängern", "third": "Verlängere die dritte Buchung um fünf Tage", "book": "Buche Fahrzeug ABC1234 vom 14. bis 16. Januar", "riley": "Bearbeite die Buchung von Riley Morgan"},
+ "pt": {"january": "Mostra as minhas reservas de janeiro", "extend": "Prolonga três dias", "third": "Prolonga a terceira reserva cinco dias", "book": "Reserva o veículo ABC1234 de 14 a 16 de janeiro", "riley": "Edita a reserva de Riley Morgan"},
+ "it": {"january": "Mostra le mie prenotazioni di gennaio", "extend": "Estendi di tre giorni", "third": "Estendi la terza prenotazione di cinque giorni", "book": "Prenota il veicolo ABC1234 dal 14 al 16 gennaio", "riley": "Modifica la prenotazione di Riley Morgan"},
+ "ja": {"january": "1月の予約を見せて", "extend": "3日間延長して", "third": "3番目の予約を5日間延長して", "book": "ABC1234を1月14日から16日まで予約して", "riley": "Riley Morganの予約を編集して"},
+ "nb": {"january": "Vis bestillingene mine for januar", "extend": "Forleng med tre dager", "third": "Forleng den tredje bestillingen med fem dager", "book": "Bestill bil ABC1234 fra 14. til 16. januar", "riley": "Rediger bestillingen til Riley Morgan"},
+ "zh-Hans": {"january": "显示我一月份的预订", "extend": "延长三天", "third": "把第三个预订延长五天", "book": "预订车辆 ABC1234，1月14日到16日", "riley": "编辑 Riley Morgan 的预订"},
+ "zh-Hant": {"january": "顯示我一月份的預訂", "extend": "延長三天", "third": "把第三個預訂延長五天", "book": "預訂車輛 ABC1234，1月14日到16日", "riley": "編輯 Riley Morgan 的預訂"},
+ "tr": {"january": "Ocak rezervasyonlarımı göster", "extend": "Üç gün uzat", "third": "Üçüncü rezervasyonu beş gün uzat", "book": "ABC1234 aracını 14-16 Ocak için rezerve et", "riley": "Riley Morgan rezervasyonunu düzenle"},
+ "uk": {"january": "Покажи мої бронювання за січень", "extend": "Продовж на три дні", "third": "Продовж третє бронювання на п’ять днів", "book": "Забронюй авто ABC1234 з 14 до 16 січня", "riley": "Зміни бронювання Riley Morgan"},
+ "uz": {"january": "Yanvar uchun bronlarimni ko‘rsat", "extend": "Uch kunga uzaytir", "third": "Uchinchi bronni besh kunga uzaytir", "book": "ABC1234 mashinasini 14-yanvardan 16-yanvargacha bron qil", "riley": "Riley Morgan bronini tahrirla"},
+ "ka": {"january": "მაჩვენე იანვრის ჯავშნები", "extend": "გაახანგრძლივე სამი დღით", "third": "მესამე ჯავშანი ხუთი დღით გაახანგრძლივე", "book": "დაჯავშნე მანქანა ABC1234 14-დან 16 იანვრამდე", "riley": "შეცვალე Riley Morgan-ის ჯავშანი"},
+ "hy": {"january": "Ցույց տուր հունվարի ամրագրումներս", "extend": "Երկարացրու երեք օրով", "third": "Երրորդ ամրագրումը երկարացրու հինգ օրով", "book": "Ամրագրիր ABC1234 մեքենան հունվարի 14-ից 16-ը", "riley": "Խմբագրիր Riley Morgan-ի ամրագրումը"},
+ "fa": {"january": "رزروهای ژانویهٔ من را نشان بده", "extend": "سه روز تمدید کن", "third": "رزرو سوم را پنج روز تمدید کن", "book": "خودروی ABC1234 را از ۱۴ تا ۱۶ ژانویه رزرو کن", "riley": "رزرو Riley Morgan را ویرایش کن"},
+ "ur": {"january": "جنوری کی میری بکنگز دکھاؤ", "extend": "تین دن بڑھا دو", "third": "تیسری بکنگ پانچ دن بڑھا دو", "book": "گاڑی ABC1234 کو 14 سے 16 جنوری تک بک کرو", "riley": "Riley Morgan کی بکنگ میں ترمیم کرو"}
+}

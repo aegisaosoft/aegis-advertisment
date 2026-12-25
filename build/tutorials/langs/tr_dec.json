@@ -1,0 +1,329 @@
+{
+ "65": {
+  "title": "Sesli komutlar: siz söyleyin, portal açsın",
+  "sub": "Telefon için: menüsüz rezervasyonlar, tarihler ve araçlar. Son düğmeye siz basarsınız.",
+  "lines": [
+   {
+    "text": "Telefonda menüler ve küçük tablolar insanı yavaşlatır. Artık ne istediğinizi söylemeniz yeterli. Ekranın üstündeki mikrofona dokunun.",
+    "label": "Mikrofon"
+   },
+   {
+    "text": "İlk seferinde tarayıcı mikrofonu kullanmak için izin ister. İzin verin. Dinliyorum yazısını görünce konuşun."
+   },
+   {
+    "text": "Örneğin: Ocak rezervasyonlarımı göster. Duyulan sözler düğmenin altında yazılı olarak görünür.",
+    "label": "Söyleyin"
+   },
+   {
+    "text": "Rezervasyonlar açılır, tarihler de hazırdır: bir Ocak'tan otuz bir Ocak'a kadar. Daha önce yaptığınız arama temizlenir.",
+    "label": "Filtreler hazır"
+   },
+   {
+    "text": "Şimdi önünüzde bir rezervasyon var ve kiracı aracı biraz daha tutmak istiyor. Mikrofona dokunup şunu söyleyin: Üç gün uzat. İsim yok, numara yok. Komut, baktığınız rezervasyon için geçerlidir.",
+    "label": "Ekranınızdaki rezervasyon"
+   },
+   {
+    "text": "Pencere, yeni bitiş tarihi doldurulmuş olarak açılır: ayın on ikisi yerine on beşi. Kontrol edin ve Değişiklikleri Kaydet'e kendiniz basın."
+   },
+   {
+    "text": "Aynı şekilde Düzenle ya da Bu rezervasyonu iptal et diyebilirsiniz. Siz son düğmeye basana kadar hiçbir şey kaydedilmez, ayrılmaz ya da iptal edilmez.",
+    "label": "Son düğmeye siz basarsınız"
+   },
+   {
+    "text": "Bir araca rezervasyon yapmak için plakasını ve tarihleri söyleyin.",
+    "label": "Sesle rezervasyon"
+   },
+   {
+    "text": "Rezervasyon penceresi o araç için, o günler seçilmiş olarak açılır. Sürücüyü ekleyin ve tamamlayın."
+   },
+   {
+    "text": "Bilgisayarda mikrofon, logonun yanındadır.",
+    "label": "Bilgisayarda"
+   },
+   {
+    "text": "Orada satırı da söyleyebilirsiniz: Üçüncü rezervasyonu beş gün uzat."
+   },
+   {
+    "text": "Tablodaki üçüncü rezervasyon, beş gün eklenmiş olarak açılır."
+   },
+   {
+    "text": "Birden fazla rezervasyon uyuyorsa, örneğin aynı kiracının iki rezervasyonu varsa, listeden doğru olanı seçin.",
+    "label": "Birden fazla eşleşme"
+   },
+   {
+    "text": "Başka sayfaları da açar: Geçiş hesaplarını aç. Sürücü ekle. Önce plaka, sonra: aracını göster. Yalnızca kendi menünüzdeki sayfalar açılabilir.",
+    "label": "Başka neler söylenebilir"
+   },
+   {
+    "text": "Portal hangi dildeyse o dilde konuşun. On sekiz dilin hepsi çalışır. Chrome ya da Safari kullanın: mikrofon düğmesi yoksa o tarayıcı dinleyemez.",
+    "label": "On sekiz dil"
+   }
+  ]
+ },
+ "66": {
+  "title": "Aracınızın sigortası: kartın fotoğrafıyla ekleyin",
+  "sub": "Sorumluluk sigortası ve tam kasko; her birinin poliçesi, tarihleri ve belgesi ayrı",
+  "lines": [
+   {
+    "text": "Araca yaptırdığınız kendi sigortanız, aracın kendi kaydında tutulur. Aracı açın ve Fiyatlandırma sekmesini seçin.",
+    "label": "Aracı Düzenle · Fiyatlandırma"
+   },
+   {
+    "text": "En altta Sigorta var: solda sorumluluk sigortası, sağda tam kasko. Her birinin kendi poliçesi vardır.",
+    "label": "Sigorta"
+   },
+   {
+    "text": "Sigorta ekle'ye basın."
+   },
+   {
+    "text": "Sigorta kartıyla başlayın. Fotoğraf çekin, bir fotoğraf ya da PDF yükleyin veya resmi telefonunuzla çekin.",
+    "label": "Sigorta kartı"
+   },
+   {
+    "text": "Kart sizin için okunur. Şirket, poliçe numarası ve tarihler kendiliğinden dolar. Bunları kontrol edin.",
+    "label": "Sizin için okunur"
+   },
+   {
+    "text": "Belge araçla da karşılaştırılır. Poliçe başka bir araca aitse ya da başka birinin adınaysa bir uyarı görürsünüz. Bu uyarı kaydetmenize engel olmaz.",
+    "label": "Araçla karşılaştırılır"
+   },
+   {
+    "text": "Sigortayı kaydet'e basın. Kayıtlı bir araçta hemen kaydedilir. Yeni bir araçta ise araçla birlikte kaydedilir.",
+    "label": "Sigortayı kaydet"
+   },
+   {
+    "text": "Artık sayfada şirket, poliçe numarası, tarihler ve belge görünür. Bitiş tarihi geçince, poliçenin süresinin dolduğu yazar.",
+    "label": "Hep elinizin altında"
+   },
+   {
+    "text": "Bu, araca yaptırdığınız kendi sigortanızdır. Tek bir kiralamanın sigortası rezervasyona kaydedilir: nasıl yapıldığını elli dokuzuncu bölüm gösteriyor.",
+    "label": "Araç için, tek kiralama için değil"
+   }
+  ]
+ },
+ "9": {
+  "title": "Geçiş ücretleriniz nereye düşer",
+  "sub": "Kurumların doldurduğu liste ve kendiniz çektiğiniz liste",
+  "lines": [
+   {
+    "text": "Geçiş ücretleri ve ihlaller, sonra Geçiş Ücretleri. Sistemin sizin için topladığı her geçiş ücreti burada, en yenisi en üstte.",
+    "label": "Geçiş Ücretleri"
+   },
+   {
+    "text": "Bu hesapta yüzlercesi var, her sayfada on tane. Hiçbirini kimse elle yazmadı. Üçüncü bölümdeki geçiş hesapları bağlı olduğu için geldiler."
+   },
+   {
+    "text": "Satırı soldan okuyun. Tarih, saat, plaka ve ücreti kesen kurum: GSP, NYSTA, NJTP, PANYNJ. Bu, kurumun kendi kısaltmasıyla hangi yol olduğudur.",
+    "say": "Satırı soldan okuyun. Tarih, saat, plaka ve ücreti kesen kurum: G S P, N Y S T A, N J T P, P A N Y N J. Bu, kurumun kendi kısaltmasıyla hangi yol olduğudur."
+   },
+   {
+    "text": "Sonra iki tutar gelir; önemli olan aralarındaki farktır. Tutar, yolun aldığı ücrettir. Düzeltilmiş tutar, sürücüden alınan ücrettir.",
+    "label": "Tutar ve Düzeltilmiş tutar"
+   },
+   {
+    "text": "Durum da sonucu gösterir. Başarılı, para alındı demektir. Yeni, henüz tahsil edilmedi demektir. Başarısız, kart reddetti demektir; o, Başarısız Ödemeler ekranına gider.",
+    "label": "Durum"
+   },
+   {
+    "text": "Araç sahibi seyahati, bilmeniz gereken durumdur. Araç geçtiği sırada bir rezervasyonda değildi demektir; ücret alınacak sürücü yoktur, ücret size kalır. Bunlardan çok görüyorsanız, genelde aracı siz kullandığınız için değil, bir rezervasyon eksik olduğu içindir.",
+    "label": "Araç sahibi seyahati"
+   },
+   {
+    "text": "Kayıt ücreti satırları yol geçiş ücreti değildir. Rezervasyon başına bir kez alınan ücrettir; aynı şekilde tahsil edildiği için aynı listede durur."
+   },
+   {
+    "text": "Bu liste, kurumların size gönderdikleridir. Gidip kendiniz almak istediğinizde ikinci bir ekran var: Geçiş Ücreti İşlemleri.",
+    "label": "Geçiş Ücreti İşlemleri"
+   },
+   {
+    "text": "Bir hesap seçin, tarih aralığını seçin ve İşlemleri Yükle'ye basın. Sistem bir sonraki planlı toplamayı beklemez, kurumun portalını o anda canlı okur.",
+    "label": "İşlemleri Yükle"
+   },
+   {
+    "text": "Gelen bilgi, geçiş listesinden daha ayrıntılıdır: sağlayıcı, transponder, tesisin adı, giriş ve çıkış gişeleri.",
+    "label": "Tesis, giriş, çıkış"
+   },
+   {
+    "text": "Yeni geçiş ücretleri kendiliğinden kaydedilir. Başka bir şeye basmanız gerekmez. Bir mesaj, kaçının kaydedildiğini, kaçının zaten sizde olduğunu ve kaçının hiçbir araçla eşleşmediğini söyler.",
+    "label": "Sizin için kaydedilir"
+   },
+   {
+    "text": "Excel ve PDF, ekranda ne varsa onu, filtreleriyle birlikte dışa aktarır. Bu geçiş bana ait değil diyen bir sürücüye yanıt vermenin en hızlı yolu budur.",
+    "label": "Excel ve PDF"
+   }
+  ]
+ },
+ "24": {
+  "title": "Turo, 3. bölüm: telefondaki ajan",
+  "sub": "My E-Z Toll'u kurmak, onu açık tutan dört ayar ve çalıştığını kontrol etmek",
+  "lines": [
+   {
+    "text": "Bu adım isteğe bağlıdır. Yolculuklarınız zaten Turo e-postalarından geliyor, araçlarınızı da Kazanç dosyası bağlıyor: altmış ikinci bölüm. Telefon uygulaması, Turo sayfasını bir telefonun da okumasını isteyen araç sahipleri için bir ektir.",
+    "label": "İndir"
+   },
+   {
+    "text": "Uygulamayı almak için, portalda herhangi bir sayfanın altındaki Android simgesine tıklayın."
+   },
+   {
+    "text": "Android telefonda, My E-Z Toll Owner altında Google Play'den alın'a dokunun ve herhangi bir uygulama gibi yükleyin.",
+    "label": "My E-Z Toll — Owner"
+   },
+   {
+    "text": "Uygulamayı açın, portaldaki e-posta ve şifrenizle oturum açın. Başlatmak için bu yeterlidir; başka bir düğme yoktur.",
+    "label": "My E-Z Toll uygulaması"
+   },
+   {
+    "text": "Uygulama işinizi bir bakışta gösterir. Turo ile konuşan kısım arka planda sessizce çalışır."
+   },
+   {
+    "text": "Şimdi, Android uygulamayı durdurmasın diye dört telefon ayarı. Telefonun Ayarlar'ını, sonra Uygulamalar'ı, sonra My E-Z Toll'u açın. Birincisi: Bildirimlere izin verilmiş olmalı.",
+    "label": "Uygulama bilgileri"
+   },
+   {
+    "text": "İkincisi: Kullanılmıyorsa uygulamayı yönet seçeneğini kapatın. Yoksa Android, birkaç sessiz haftadan sonra uygulamanın izinlerini geri alır."
+   },
+   {
+    "text": "Üçüncüsü: Pil. Kısıtlanmamış'ı seçin. Yoksa telefon uygulamayı uyutur ve Turo rezervasyonları onu bekler.",
+    "label": "Pil"
+   },
+   {
+    "text": "Dördüncüsü: Üstte görünme. Bazı telefonlarda adı Diğer uygulamaların üzerinde göster'dir. Bunu açın. Uygulama, Turo sayfalarını açmak için buna ihtiyaç duyar.",
+    "label": "Üstte görünme"
+   },
+   {
+    "text": "Şimdi portalda kontrol edin: Şirket, Ayarlar, Turo Ajanları. Telefonunuz orada yeşil Aktif etiketiyle görünmelidir.",
+    "label": "Turo Ajanları"
+   },
+   {
+    "text": "Birden fazla telefonda oturum açabilirsiniz. Aynı anda yalnızca biri çalışır. Diğerleri bekler ve o durursa yerini alır."
+   },
+   {
+    "text": "Telefonunuz Çevrimdışı görünüyorsa, uygulamayı bir kez açmanız yeterli. Telefonu şarjlı ve internete bağlı tutun. Hepsi bu.",
+    "label": " "
+   }
+  ]
+ },
+ "27": {
+  "title": "HQ Rental Software, 1. bölüm: bağlantıyı kurmak",
+  "sub": "HQ'nun size verdiği iki anahtar ve bunlar girildikten sonra olanlar",
+  "lines": [
+   {
+    "text": "Kiralamalarınızı HQ Rental Software'de yönetiyorsanız, portal onları doğrudan oradan okuyabilir. Siz HQ'da çalışmaya devam edersiniz. Hiçbir şey iki kez yazılmaz.",
+    "label": "Rezervasyonlarınız portalda"
+   },
+   {
+    "text": "Rezervasyonlarınız, nereden geldiklerini söyleyen bir etiketle gelir. Her birinin geçiş ücretleri de, HQ diğer her şeyi nasıl tahsil ediyorsa öyle tahsil edilir.",
+    "label": "Rezervasyon nereden geldi"
+   },
+   {
+    "text": "Bunu kurmak için HQ'dan iki anahtar gerekiyor. İkisi de zaten orada. Yalnızca bulup kopyalamanız yeterli.",
+    "label": "HQ · Integrations"
+   },
+   {
+    "text": "HQ'da Settings'i, yani soldaki dişli simgesini, sonra Integrations'ı açın."
+   },
+   {
+    "text": "İlk kart Custom Integration Kit. Üzerinde Enabled yazmalı. Enable yazıyorsa bir kez basın; bu, portalın oturum açtığı kullanıcıyı oluşturur.",
+    "label": "Custom Integration Kit"
+   },
+   {
+    "text": "Şimdi birinci anahtar. Settings'e dönün ve Integrations adlı bölümü açın.",
+    "label": "Tenant API Token"
+   },
+   {
+    "text": "Sağda Tenant API Token var. Bu anahtar hangi şirket olduğunuzu söyler. Seçip kopyalayın."
+   },
+   {
+    "text": "Ona bir şifre gibi davranın. Elinde bulunduran herkes rezervasyonlarınızı okuyabilir."
+   },
+   {
+    "text": "İkinci anahtar bir kullanıcıya aittir. User Management'ı, sonra Users'ı açın.",
+    "label": "Users"
+   },
+   {
+    "text": "Listede aradığınız kullanıcının adı Custom Integration. Ada tıklayın."
+   },
+   {
+    "text": "Bir form açılır. Alta yakın bir yerde User API Token var. İkinci anahtar budur; onu da kopyalayın.",
+    "label": "User API Token"
+   },
+   {
+    "text": "Yanında Generate new token var. Ona yalnızca anahtar başkasının eline geçtiyse basın. Yeni anahtar eskisini geçersiz kılar, bağlantı da onunla birlikte durur."
+   },
+   {
+    "text": "Şimdi portal. Yönetim'i, sonra Ayarlar'ı açın ve HQ Rental Software eklentisini ekleyin. Bölgenizi seçin ve iki anahtarı da yapıştırın. Bunlar başka kimseye gerekmez: asla e-postayla göndermeyin.",
+    "label": "Portal · Yönetim → Ayarlar"
+   },
+   {
+    "text": "Entegrasyon ekle'ye, sonra Şimdi eşitle'ye basın. Altmış dördüncü bölüm bunu adım adım anlatıyor."
+   },
+   {
+    "text": "Bağlantı açılınca, HQ'nun adını taşıyan bu sayfa görünür. Sizi bekleyen rezervasyonlar için bir sekme, sürücüler için bir sekme, HQ'da bulunan araçlar için bir sekme ve bir geçmiş.",
+    "label": "Portal · HQ Rental Software"
+   },
+   {
+    "text": "Rezervasyonlar sayfasına da bir düğme eklenir: HQ Rental Software kaynağından al. Bir kez basın, ilk yükleme başlar.",
+    "label": "HQ Rental Software kaynağından al"
+   },
+   {
+    "text": "Bundan sonra hiçbir şeye basmazsınız. Portal yaklaşık saatte bir HQ'ya kendisi sorar. Sonraki üç video, neler getirdiğini gösteriyor."
+   }
+  ]
+ },
+ "32": {
+  "title": "Tahsilat, 2. bölüm: dosya kuyruğu",
+  "sub": "Bir dosyayı okumak, devretmek ya da reddetmek",
+  "lines": [
+   {
+    "text": "Kuyrukta her aşama için bir sekme var: onay bekliyor, gönderilmeyi bekliyor, şirkette, kısmi tahsilat, reddedildi.",
+    "label": "Onay bekliyor"
+   },
+   {
+    "text": "Bir satır bütün hikâyeyi anlatır: kim, hangi kiralama, ne kadar borç var ve ne kadar talep edilecek. Talep, borç ile altında yazan tahsilat şirketi ücretinin toplamıdır.",
+    "label": "Borç · Talep"
+   },
+   {
+    "text": "Sonra ne zamandır geciktiği, kaç bildirim gönderildiği, hangi tahsilat şirketine yönlendirildiği ve dosyanın hangi aşamada olduğu."
+   },
+   {
+    "text": "Sürücüye tıklayın, dosya açılır. Kararın dayandığı her şey burada, dosyanın oluşturulduğu günkü hâliyle durur.",
+    "label": "Dosya"
+   },
+   {
+    "text": "Borcun kalemleri, tek tek: hiç ödenmemiş geçiş ücretleri ve cezalar, bir de en eskisinin tarihi.",
+    "label": "Borcun kalemleri"
+   },
+   {
+    "text": "Sürücüye ne gönderildi: mektup mektup, her birinin gönderildiği tarihle.",
+    "label": "Sürücüye ne gönderildi"
+   },
+   {
+    "text": "Bir de kartın neden ödemediği ve sürücü için kayıtlı ülke. Bir tahsilat şirketinin ilk sorduğu iki şey bunlardır.",
+    "label": "Kart neden ödemedi"
+   },
+   {
+    "text": "Devretmeye değerse dosyayı işaretleyin ve Devret'e basın. Onayınız istenir, çünkü o andan sonra müşterinizle üçüncü bir taraf iletişime geçer.",
+    "label": "Devret"
+   },
+   {
+    "text": "Değmezse Reddet'e basın ve nedenini yazın. Neden dosyada saklanır; gelecek yıl da bugün ne bildiğinizi gösterir.",
+    "label": "Reddedildi"
+   },
+   {
+    "text": "Bazı tahsilat şirketleri elektronik dosya kabul etmez. Onlar için dosya, Gönderilmeyi bekliyor sekmesinde bekler. Dosya kaydını indirin, gönderin ve Kendim gönderdim'e basın.",
+    "label": "Gönderilmeyi bekliyor"
+   },
+   {
+    "text": "Bazen şirket bir dosyayı geri çevirir. Reddedilenler, nedenini şirketin kendi sözleriyle gösterir. Yanında, neyin düzeltilmesini istediklerini gösteren sayfanın bağlantısı da vardır.",
+    "label": "Reddedilenler"
+   },
+   {
+    "text": "Düzeltin: Sürücü bilgilerini düzenle, satır menüsündedir. Sonra Ajansa gönder'e basın, dosya yeniden gider."
+   },
+   {
+    "text": "Dosya şirkete ulaşınca, Şirkette sekmesi dosya numarasını gösterir. Onları aradığınızda bu numarayı söylersiniz. Sürücünün faturasının kapandığı da orada yazar: artık borç size değil, tahsilat şirketi üzerinden ödenir.",
+    "label": "Şirkette"
+   }
+  ]
+ }
+}

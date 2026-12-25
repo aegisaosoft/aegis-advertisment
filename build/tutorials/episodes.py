@@ -34,6 +34,7 @@ import series_w
 import series_x
 import series_y
 import series_z
+import series_aa
 
 SERIES = [
     series_a.EP01, series_a.EP02,                   # find your way around, set the rules
@@ -65,6 +66,8 @@ SERIES = [
     series_z.EP63, series_z.EP64,                 # new 11.12: add a driver yourself; HQ with your own keys
 ]
 
+SERIES += [series_aa.EP65, series_aa.EP66]        # new 24.12: voice commands, the car's own insurance
+
 BY_NUM = dict((e.num, e) for e in SERIES)
 
 
@@ -76,6 +79,7 @@ def _load_translations():
     """
     import importlib.util
     import io
+    import json
     import os
     import re
     here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'langs')
@@ -90,6 +94,18 @@ def _load_translations():
         spec.loader.exec_module(mod)
         for num, t in mod.EPISODES.items():
             BY_NUM[num].translate(m.group(1), t['title'], t['sub'], t['lines'])
+
+    # Whole-language batches (24.12.2026 on): langs/<lang>_dec.json, the same shape.
+    for fn in sorted(os.listdir(here)):
+        m = re.match(r'^([a-z]{2}(?:-[A-Za-z]+)?)_dec\.json$', fn)
+        if not m:
+            continue
+        with io.open(os.path.join(here, fn), encoding='utf-8') as f:
+            for num, t in json.load(f).items():
+                if len(t.get('lines') or []) != len(BY_NUM[int(num)].beats):
+                    print('%s: episode %s is not complete, left out' % (fn, num))
+                    continue
+                BY_NUM[int(num)].translate(m.group(1), t['title'], t['sub'], t['lines'])
 
 
 _load_translations()

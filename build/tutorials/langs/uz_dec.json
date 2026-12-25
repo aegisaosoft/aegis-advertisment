@@ -1,0 +1,329 @@
+{
+ "65": {
+  "title": "Ovozli buyruqlar: ayting, portal o'zi ochadi",
+  "sub": "Telefon uchun qulay: bronlar, sanalar va avtomobillar menyusiz. Oxirgi tugmani o'zingiz bosasiz.",
+  "lines": [
+   {
+    "text": "Telefonda menyular va mayda jadvallar bilan ishlash sekin. Endi nima kerakligini shunchaki aytsangiz bo'ladi. Ekranning yuqorisidagi mikrofonni bosing.",
+    "label": "Mikrofon"
+   },
+   {
+    "text": "Birinchi marta brauzer mikrofondan foydalanishga ruxsat so'raydi. Ruxsat bering. «Eshityapman» yozuvi chiqqach, gapiring."
+   },
+   {
+    "text": "Masalan: «Yanvar uchun bronlarimni ko‘rsat». Eshitilgan gap tugma ostida yoziladi.",
+    "label": "Ayting"
+   },
+   {
+    "text": "Bronlar ochiladi, sanalar esa allaqachon qo'yilgan: birinchi yanvardan o'ttiz birinchi yanvargacha. Avvalgi qidiruvingiz tozalanadi.",
+    "label": "Filtrlar tayyor"
+   },
+   {
+    "text": "Endi oldingizda bitta bron ochiq, ijarachi esa mashinani yana ushlab turmoqchi. Mikrofonni bosing va ayting: «Uch kunga uzaytir». Ism ham, raqam ham kerak emas. Buyruq ko'rib turgan broningizga tegishli bo'ladi.",
+    "label": "Ekrandagi bron"
+   },
+   {
+    "text": "Oyna ochiladi, yangi tugash sanasi yozilgan: o'n ikkinchi o'rniga o'n beshinchi. Tekshiring va «O'zgarishlarni saqlash» tugmasini o'zingiz bosing."
+   },
+   {
+    "text": "Xuddi shunday «Tahrirlash» yoki «Bu bronni bekor qil» deyishingiz mumkin. Oxirgi tugmani bosmaguningizcha hech narsa saqlanmaydi, bron qilinmaydi va bekor qilinmaydi.",
+    "label": "Oxirgi tugmani o'zingiz bosasiz"
+   },
+   {
+    "text": "Mashinani bron qilish uchun uning davlat raqamini va sanalarni ayting.",
+    "label": "Ovoz bilan bron qilish"
+   },
+   {
+    "text": "Shu mashina uchun bron oynasi ochiladi, kunlar tanlangan bo'ladi. Haydovchini qo'shing va yakunlang."
+   },
+   {
+    "text": "Kompyuterda mikrofon logotip yonida turadi.",
+    "label": "Kompyuterda"
+   },
+   {
+    "text": "U yerda qator bo'yicha aytish mumkin: «Uchinchi bronni besh kunga uzaytir»."
+   },
+   {
+    "text": "Jadvaldagi uchinchi bron ochiladi, unga besh kun qo'shilgan bo'ladi."
+   },
+   {
+    "text": "Agar bir nechta bron mos kelsa, masalan bitta ijarachida ikkita bron bo'lsa, ro'yxatdan keraklisini tanlang.",
+    "label": "Bir nechtasi mos kelsa"
+   },
+   {
+    "text": "Boshqa sahifalarni ham ochadi: «Yoʻl toʻlovi hisoblarini ochish», «Haydovchi qo'shish», «Avtomobilni ko'rsat» va davlat raqami. Faqat o'z menyuingizdagi sahifalar ochiladi.",
+    "label": "Yana nima deyish mumkin"
+   },
+   {
+    "text": "Portalda qaysi til tanlangan bo'lsa, o'sha tilda gapiring. O'n sakkizta tilning hammasi ishlaydi. Chrome yoki Safari brauzeridan foydalaning. Mikrofon tugmasi bo'lmasa, demak bu brauzer ovozni eshita olmaydi.",
+    "label": "O'n sakkizta til"
+   }
+  ]
+ },
+ "66": {
+  "title": "Mashinangiz sug'urtasi: karta suratidan qo'shing",
+  "sub": "Javobgarlik sug'urtasi va to'liq qoplama: har birining o'z polisi, sanalari va hujjati bor",
+  "lines": [
+   {
+    "text": "Mashinaga o'zingiz olgan sug'urta shu avtomobilning o'zida saqlanadi. Avtomobilni oching va Narxlash yorlig'ini tanlang.",
+    "label": "Transportni tahrirlash · Narxlash"
+   },
+   {
+    "text": "Pastda Sug'urta bo'limi bor: chapda javobgarlik sug'urtasi, o'ngda to'liq qoplama. Har birining o'z polisi bor.",
+    "label": "Sug'urta"
+   },
+   {
+    "text": "Sug'urta qo'shish tugmasini bosing."
+   },
+   {
+    "text": "Sug'urta kartasidan boshlang. Uni suratga oling, rasm yoki PDF faylni yuklang, yoki telefoningiz bilan suratga oling.",
+    "label": "Sug'urta kartasi"
+   },
+   {
+    "text": "Karta siz uchun o'qib beriladi. Kompaniya, polis raqami va sanalar o'zi to'ldiriladi. Ularni tekshirib chiqing.",
+    "label": "O'zi o'qiydi"
+   },
+   {
+    "text": "Hujjat avtomobil bilan ham solishtiriladi. Agar polis boshqa mashinaga yoki boshqa odam nomiga bo'lsa, ogohlantirish chiqadi. Lekin saqlashga to'sqinlik qilmaydi.",
+    "label": "Mashina bilan solishtiriladi"
+   },
+   {
+    "text": "Sug'urtani saqlash tugmasini bosing. Avval qo'shilgan mashinada u darhol saqlanadi. Yangi mashinada esa avtomobil bilan birga saqlanadi.",
+    "label": "Sug'urtani saqlash"
+   },
+   {
+    "text": "Endi sahifada kompaniya, polis raqami, sanalar va hujjat ko'rinadi. Tugash sanasi o'tgach, polis muddati tugagani yoziladi.",
+    "label": "Doim qo'l ostida"
+   },
+   {
+    "text": "Bu mashinaga o'zingiz olgan sug'urta. Bitta ijaraning sug'urtasi esa bronda yoziladi. Qanday qilinishini ellik to'qqizinchi qism ko'rsatadi.",
+    "label": "Bitta ijara emas, butun mashina uchun"
+   }
+  ]
+ },
+ "9": {
+  "title": "Yo'l to'lovlaringiz qayerga tushadi",
+  "sub": "Agentliklar to'ldiradigan ro'yxat va o'zingiz yuklab oladigan ro'yxat",
+  "lines": [
+   {
+    "text": "Yo'l to'lovlari va qoidabuzarliklar, keyin Yo'l to'lovlari. Tizim siz uchun yig'gan har bir yo'l to'lovi shu yerda, eng yangisi birinchi turadi.",
+    "label": "Yo'l to'lovlari"
+   },
+   {
+    "text": "Bu hisobda ular yuzlab, har sahifada o'ntadan. Ularni hech kim qo'lda kiritmagan. Uchinchi qismdagi yo'l to'lovi hisoblari ulangani uchun o'zi kelgan."
+   },
+   {
+    "text": "Qatorni chapdan o'qing. Sana, vaqt, davlat raqami va to'lovni hisoblagan agentlik: GSP, NYSTA, NJTP, PANYNJ. Bu qaysi yo'l ekanini bildiradi, agentlikning o'z qisqartmasi bilan.",
+    "say": "Qatorni chapdan o'qing. Sana, vaqt, davlat raqami va to'lovni hisoblagan agentlik: G S P, N Y S T A, N J T P, P A N Y N J. Bu qaysi yo'l ekanini bildiradi, agentlikning o'z qisqartmasi bilan."
+   },
+   {
+    "text": "Keyin ikkita summa bor, asosiy gap ularning farqida. Summa — yo'l olgan pul. Tuzatilgan summa — haydovchiga yoziladigan pul.",
+    "label": "Summa va Tuzatilgan summa"
+   },
+   {
+    "text": "Holat esa natijani ko'rsatadi. «Muvaffaqiyatli» — pul o'tdi. «Yangi» — hali hisob yozilmagan. «Muvaffaqiyatsiz» — karta rad etdi, bunday to'lov Muvaffaqiyatsiz to'lovlar sahifasiga tushadi.",
+    "label": "Holat"
+   },
+   {
+    "text": "«Egasining safari» degan yozuvni bilib qo'ygan yaxshi. Bu mashina yo'ldan o'tganda bronda bo'lmaganini bildiradi. Hisob yozadigan haydovchi yo'q, demak to'lov sizning zimmangizda. Bunday qatorlar ko'p bo'lsa, odatda siz haydaganingizni emas, biror bron kiritilmay qolganini bildiradi.",
+    "label": "Egasining safari"
+   },
+   {
+    "text": "Ro‘yxatdan o‘tish to‘lovi qatorlari umuman yo'l to'lovi emas. Bu har bir bron uchun bir marta olinadigan to'lov. U xuddi shu usulda yechilgani uchun shu ro'yxatda turadi."
+   },
+   {
+    "text": "Bu ro'yxatni sizga agentliklar yuborgan. To'lovlarni o'zingiz olib kelmoqchi bo'lsangiz, ikkinchi sahifa bor: Yo'l to'lovi tranzaksiyalari.",
+    "label": "Yo'l to'lovi tranzaksiyalari"
+   },
+   {
+    "text": "Hisobni va sanalar oralig'ini tanlang, keyin Tranzaksiyalarni yuklash tugmasini bosing. Tizim navbatdagi rejali yig'ishni kutmay, agentlik portalini shu zahoti o'qiydi.",
+    "label": "Tranzaksiyalarni yuklash"
+   },
+   {
+    "text": "Natija yo'l to'lovlari ro'yxatidan batafsilroq: provayder, transponder, inshoot nomi, kirish va chiqish punktlari.",
+    "label": "Inshoot, kirish, chiqish"
+   },
+   {
+    "text": "Yangi yo'l to'lovlari o'zi saqlanadi. Boshqa hech narsani bosish shart emas. Nechtasi saqlangani, nechtasi avvaldan borligi va nechtasi hech qaysi mashinaga mos kelmagani xabarda yoziladi.",
+    "label": "O'zi saqlanadi"
+   },
+   {
+    "text": "Excel va PDF aynan ekranda turgan narsani, filtrlari bilan birga chiqarib beradi. Haydovchi «bu to'lov meniki emas» desa, javob berishning eng tez yo'li shu.",
+    "label": "Excel va PDF"
+   }
+  ]
+ },
+ "24": {
+  "title": "Turo, 3-qism: telefondagi agent",
+  "sub": "My E-Z Toll ilovasini o'rnatish, uni ishlatib turadigan to'rtta sozlama va tekshirish",
+  "lines": [
+   {
+    "text": "Bu qadam ixtiyoriy. Safarlaringiz Turo xatlaridan shundoq ham keladi, Daromad fayli esa mashinalaringizni bog'laydi: buni oltmish ikkinchi qismda ko'ring. Telefon ilovasi — qo'shimcha imkoniyat. U Turo sahifasini telefon ham o'qib tursin degan egalar uchun.",
+    "label": "Yuklab olish"
+   },
+   {
+    "text": "Ilovani olish uchun portalning istalgan sahifasi pastidagi Android belgisini bosing."
+   },
+   {
+    "text": "Android telefonda «My E-Z Toll — Owner» ostidagi «Google Play’dan yuklab oling» tugmasini bosing va uni boshqa ilovalar kabi o'rnating.",
+    "label": "My E-Z Toll — Owner"
+   },
+   {
+    "text": "Ilovani oching va portaldagi email va parolingiz bilan kiring. Ishga tushirish uchun shuning o'zi yetarli, boshqa tugma yo'q.",
+    "label": "My E-Z Toll ilovasi"
+   },
+   {
+    "text": "Ilova biznesingiz holatini bir qarashda ko'rsatadi. Turo bilan ishlaydigan qismi esa fonda jimgina ishlab turadi."
+   },
+   {
+    "text": "Endi Android ilovani to'xtatib qo'ymasligi uchun telefonda to'rtta sozlama. Telefon sozlamalarini oching, keyin Ilovalar, keyin My E-Z Toll. Birinchisi: bildirishnomalarga ruxsat berilgan bo'lishi kerak.",
+    "label": "Ilova haqida"
+   },
+   {
+    "text": "Ikkinchisi: ishlatilmayotgan ilovalarni boshqarish sozlamasini o'chiring. Aks holda bir necha hafta ishlatilmasa, Android ilovaning ruxsatlarini olib qo'yadi."
+   },
+   {
+    "text": "Uchinchisi: Batareya. «Cheklanmagan» variantini tanlang. Aks holda telefon ilovani uxlatib qo'yadi va Turo bronlari kutib qoladi.",
+    "label": "Batareya"
+   },
+   {
+    "text": "To'rtinchisi: boshqa ilovalar ustida ko'rsatish. Ba'zi telefonlarda u «Boshqa ilovalar ustidan ochilishi» deb ataladi. Uni yoqing. Ilovaga Turo sahifalarini ochish uchun shu kerak.",
+    "label": "Boshqa ilovalar ustida ko'rsatish"
+   },
+   {
+    "text": "Endi portalda tekshiring: Kompaniya, Sozlamalar, Turo agentlari. Telefoningiz u yerda yashil «Faol» belgisi bilan turishi kerak.",
+    "label": "Turo agentlari"
+   },
+   {
+    "text": "Bir nechta telefonda kirishingiz mumkin. Bir vaqtda faqat bittasi ishlaydi. Qolganlari kutib turadi va u to'xtasa, ishni davom ettiradi."
+   },
+   {
+    "text": "Telefoningiz «Oflayn» deb ko'rinsa, ilovani bir marta ochish kifoya. Telefon quvvatlangan va internetga ulangan bo'lsin, bor gap shu.",
+    "label": " "
+   }
+  ]
+ },
+ "27": {
+  "title": "HQ Rental Software, 1-qism: ulash",
+  "sub": "HQ beradigan ikkita kalit va ular kiritilgandan keyin nima bo'lishi",
+  "lines": [
+   {
+    "text": "Ijaralaringizni HQ Rental Software dasturida yuritsangiz, portal ularni to'g'ridan-to'g'ri o'sha yerdan o'qiy oladi. Siz HQ da ishlayverasiz. Hech narsa ikki marta yozilmaydi.",
+    "label": "Bronlaringiz portalda"
+   },
+   {
+    "text": "Bronlaringiz qayerdan kelganini ko'rsatadigan belgi bilan keladi. Har birining yo'l to'lovlari esa HQ boshqa hamma to'lovlarni qanday yig'sa, xuddi shunday yig'iladi.",
+    "label": "Bron qayerdan kelgan"
+   },
+   {
+    "text": "Buni sozlash uchun HQ dan ikkita kalit kerak. Ikkalasi ham tayyor. Faqat topib, nusxalab olasiz.",
+    "label": "HQ · Integrations"
+   },
+   {
+    "text": "HQ da chapdagi tishli g'ildirak belgisini, ya'ni Settings bo'limini oching, keyin Integrations."
+   },
+   {
+    "text": "Birinchi karta — Custom Integration Kit. Unda Enabled deb yozilgan bo'lishi kerak. Agar Enable deb yozilgan bo'lsa, uni bir marta bosing. Shunda portal kirish uchun ishlatadigan foydalanuvchi yaratiladi.",
+    "label": "Custom Integration Kit"
+   },
+   {
+    "text": "Endi birinchi kalit. Settings bo'limiga qayting va Integrations degan joyni oching.",
+    "label": "Tenant API Token"
+   },
+   {
+    "text": "O'ng tomonda Tenant API Token bor. Bu kalit qaysi kompaniya ekaningizni bildiradi. Uni belgilang va nusxalang."
+   },
+   {
+    "text": "Uni parol kabi ehtiyot qiling. U kimning qo'lida bo'lsa, bronlaringizni o'qiy oladi."
+   },
+   {
+    "text": "Ikkinchi kalit foydalanuvchiga tegishli. User Management bo'limini oching, keyin Users.",
+    "label": "Users"
+   },
+   {
+    "text": "Ro'yxatda sizga kerakligi Custom Integration deb ataladi. Nomini bosing."
+   },
+   {
+    "text": "Forma ochiladi. Pastroqda User API Token bor. Bu ikkinchi kalit, uni ham nusxalang.",
+    "label": "User API Token"
+   },
+   {
+    "text": "Uning yonida Generate new token bor. Uni faqat kalit begona qo'lga tushgan bo'lsa bosing. Yangisi eskisini ishdan chiqaradi va ulanish ham to'xtaydi."
+   },
+   {
+    "text": "Endi portal. Boshqarish, keyin Sozlamalar bo'limini oching va HQ Rental Software plaginini qo'shing. Mintaqangizni tanlang va ikkala kalitni joylang. Ular boshqa hech kimga kerak emas: hech qachon email orqali yubormang.",
+    "label": "Portal · Boshqarish → Sozlamalar"
+   },
+   {
+    "text": "Integratsiya qo‘shish tugmasini, keyin Hozir sinxronlash tugmasini bosing. Oltmish to'rtinchi qism buni qadamma-qadam ko'rsatadi."
+   },
+   {
+    "text": "Ulanish yoqilgach, HQ nomi bilan shu sahifa paydo bo'ladi. Yorliqlari: sizni kutayotgan bronlar, haydovchilar, HQ dan topilgan mashinalar va tarix.",
+    "label": "Portal · HQ Rental Software"
+   },
+   {
+    "text": "Bronlar sahifasida ham yangi tugma chiqadi: HQ Rental Software dan olish. Uni bir marta bosing, birinchi yuklash boshlanadi.",
+    "label": "HQ Rental Software dan olish"
+   },
+   {
+    "text": "Shundan keyin hech narsani bosmaysiz. Portal taxminan soatiga bir marta HQ dan o'zi so'rab turadi. Nimalar kelishini keyingi uchta video ko'rsatadi."
+   }
+  ]
+ },
+ "32": {
+  "title": "Qarz undirish, 2-qism: navbat",
+  "sub": "Ishni o'qish, agentlikka topshirish va rad etish",
+  "lines": [
+   {
+    "text": "Navbatda har bir bosqich uchun bitta yorliq bor: tasdiq kutmoqda, yuborilishini kutmoqda, agentlikda, qisman undirilgan, rad etilgan.",
+    "label": "Tasdiq kutmoqda"
+   },
+   {
+    "text": "Bitta qatorda hamma narsa bor: kim, qaysi ijara, qancha qarz va qancha talab qilinadi. Talab — bu qarz va agentlik komissiyasi, komissiya uning ostida yozilgan.",
+    "label": "Qarz · Talab"
+   },
+   {
+    "text": "Keyin to'lov necha kun kechikkani, nechta ogohlantirish yuborilgani, ish qaysi agentlikka borishi va u hozir qaysi bosqichda ekani."
+   },
+   {
+    "text": "Haydovchini bossangiz, ish ochiladi. Qaror qabul qilish uchun kerak bo'lgan hamma narsa shu yerda, ish ochilgan kundagi holatida saqlangan.",
+    "label": "Ish"
+   },
+   {
+    "text": "«Nima uchun qarz» bo'limida to'lanmagan yo'l to'lovlari va qoidabuzarliklar birma-bir yozilgan. Eng eskisining sanasi ham bor.",
+    "label": "Nima uchun qarz"
+   },
+   {
+    "text": "«Haydovchiga nima yuborilgan» bo'limida har bir xat va u yuborilgan sana ko'rinadi.",
+    "label": "Nima yuborilgan"
+   },
+   {
+    "text": "Yana «Karta nega to‘lamadi» bo'limi va haydovchining bizdagi mamlakati. Agentlik birinchi navbatda shu ikki narsani so'raydi.",
+    "label": "Karta nega to‘lamadi"
+   },
+   {
+    "text": "Agar topshirishga arzisa, ishni belgilang va Topshirish tugmasini bosing. Sizdan tasdiq so'raladi, chunki shu paytdan mijozingiz bilan uchinchi tomon bog'lanadi.",
+    "label": "Topshirish"
+   },
+   {
+    "text": "Arzimasa, Rad etish tugmasini bosing va sababini yozing. Sabab ishda saqlanadi, kelasi yil ham bugun nimani bilganingiz ko'rinib turadi.",
+    "label": "Rad etilgan"
+   },
+   {
+    "text": "Ba'zi agentliklar ishlarni elektron shaklda qabul qilmaydi. Bunday ish «Yuborilishini kutmoqda» yorlig'ida turadi. «Ish faylini yuklab olish» tugmasini bosing, faylni yuboring va «O‘zim yubordim» tugmasini bosing.",
+    "label": "Yuborilishini kutmoqda"
+   },
+   {
+    "text": "Ba'zan agentlik ishni qabul qilmaydi. «Agentlik rad etgan» yorlig'ida sababi agentlikning o'z so'zlari bilan yoziladi. Nimanidir tuzatish kerak bo'lgan sahifaga havola ham bor.",
+    "label": "Agentlik rad etgan"
+   },
+   {
+    "text": "Kamchilikni tuzating: «Haydovchi maʼlumotlarini tahrirlash» bandi qator menyusida. Keyin «Agentlikka yuborish» tugmasini bosing, ish yana jo'natiladi."
+   },
+   {
+    "text": "Agentlik ishni olgach, «Agentlikda» yorlig'i ularning ish raqamini ko'rsatadi. Qo'ng'iroq qilganda shu raqamni aytasiz. Haydovchining hisob-fakturasi yopilgani ham ko'rinadi: endi qarz sizga emas, agentlik orqali to'lanadi.",
+    "label": "Agentlikda"
+   }
+  ]
+ }
+}
