@@ -36,6 +36,7 @@ import series_y
 import series_z
 import series_aa
 import series_ab
+import series_ac
 
 SERIES = [
     series_a.EP01, series_a.EP02,                   # find your way around, set the rules
@@ -70,6 +71,7 @@ SERIES = [
 SERIES += [series_aa.EP65, series_aa.EP66]        # new 24.12: voice commands, the car's own insurance
 
 SERIES += series_ab.EPISODES                       # new 29.12: the owner's site on My E-Z Wheels
+SERIES += series_ac.EPISODES                       # new 30.12: the visual designer of that site
 
 BY_NUM = dict((e.num, e) for e in SERIES)
 

@@ -13,7 +13,7 @@
  */
 
 /*
- * Screenshots for episodes 67-70 (My E-Z Wheels: the site, a renter's booking, the design, the templates).
+ * Screenshots for episodes 67-72 (My E-Z Wheels: the site, a renter's booking, the design, the templates, the designer).
  *
  * The real owner-web and myezwheels builds, with NO SERVER BEHIND THEM: every request is answered in this file, so no
  * sign-in is needed, no customer's data can appear and nothing can be saved. The stock car pictures (--cars) are copies of
@@ -60,6 +60,7 @@ const LOGO = `<svg xmlns="http://www.w3.org/2000/svg" width="240" height="96" vi
 <path d="M34 60h70l-9-22H48z" fill="#fff"/><circle cx="50" cy="64" r="9" fill="#fff"/><circle cx="90" cy="64" r="9" fill="#fff"/>
 <text x="122" y="64" font-family="Arial" font-size="44" font-weight="700" fill="#fff">YC</text></svg>`;
 const LOGO_URL = `${PORTAL}/demo/logo.svg`;
+const PHOTO_URL = `${PORTAL}/demo/airport.jpg`;
 const BANNER_URL = `${PORTAL}/demo/our-photo.jpg`;
 
 // The made-up company's own words in the other languages: langs/<lang>_ab.json, "demo". The site is in English for a
@@ -71,7 +72,11 @@ const DEMO = Object.fromEntries(LANGS.filter((l) => !['en', 'es'].includes(l))
 /** {en, es} plus the other languages from their demo texts, under the site's own language codes. */
 const said = (texts, key) => {
   const out = { ...texts };
-  Object.entries(DEMO).forEach(([l, d]) => { if (SITE_LANG[l]) out[SITE_LANG[l]] = d[key]; });
+  Object.entries(DEMO).forEach(([l, d]) => {
+    if (SITE_LANG[l]) out[SITE_LANG[l]] = d[key];
+    // The designer looks for the owner's language by the portal's code; without it its panel is empty
+    if (SITE_LANG[l] !== l) out[l] = SITE_LANG[l] ? d[key] : texts.en;
+  });
   return out;
 };
 const DESCRIPTION = { en: 'Comfortable mid-size sedan', es: 'Sedán mediano y cómodo', ...Object.fromEntries(Object.entries(DEMO).map(([l, d]) => [l, d.carDescription])) };
@@ -123,9 +128,28 @@ const CONTENT = JSON.stringify([{
     note('n2', 'New cars', 'Coches nuevos', 'Every car is 2024 or newer', 'Todos son de 2024 o posteriores'),
     note('n3', 'We answer', 'Le atendemos', 'By phone, every day', 'Por teléfono, todos los días')],
 }]);
+// What is made in the visual designer (ep. 72). Its texts are in "demo" of langs/<lang>_ab.json too.
+const NEW_TITLE = { en: 'Rent a car in Newark today', es: 'Alquile un coche en Newark hoy', ...Object.fromEntries(Object.entries(DEMO).map(([l, d]) => [l, d.newTitle || 'Rent a car in Newark today'])) };
+const sectionOf = (key, en, es, den, des, notes) => ({ backColor: '#0B2B2A', foreColor: '#FFFFFF', notesLayout: 'horizontal', alignment: 'center',
+  title: said({ en, es }, key), description: said({ en: den, es: des }, `${key}t`), notes });
+const card = (...texts) => ({ ...note(...texts), backColor: '#14403E' });
+const MADE = [
+  sectionOf('s1', 'Good to know', 'Conviene saberlo', 'Everything for your trip', 'Todo para su viaje', [
+    card('s1a', 'Airport pickup', 'Recogida en el aeropuerto', 'We meet you at the terminal', 'Le esperamos en la terminal'),
+    card('s1b', 'Child seat', 'Silla infantil', 'Tell us the age of the child', 'Díganos la edad del niño'),
+    card('s1c', 'Second driver', 'Segundo conductor', 'Add one when you book', 'Añádalo al reservar')]),
+  sectionOf('s2', 'Questions?', '¿Preguntas?', 'Call us, we are glad to help', 'Llámenos, le ayudaremos con gusto', []),
+];
+const EMPTY_SECTION = { backColor: '#ffffff', foreColor: '#000000', notesLayout: 'vertical', alignment: 'left', title: {}, description: {}, notes: [] };
+const designed = (...sections) => {
+  const [top] = JSON.parse(CONTENT);
+  top.title = Object.fromEntries(Object.entries(NEW_TITLE).flatMap(([l, t]) => [[SITE_LANG[l] || l, t], [l, t]]));
+  top.notes[0].picture = { url: PHOTO_URL };
+  return { ...OWN, contentJson: JSON.stringify([top, ...sections]) };
+};
 const ABOUT = JSON.stringify([{
-  title: { en: 'A family company', es: 'Una empresa familiar' },
-  description: { en: 'We rent cars in Newark and look after every one of them ourselves.', es: 'Alquilamos coches en Newark y cuidamos de cada uno personalmente.' }, notes: [],
+  title: said({ en: 'A family company', es: 'Una empresa familiar' }, 'aboutTitle'),
+  description: said({ en: 'We rent cars in Newark and look after every one of them ourselves.', es: 'Alquilamos coches en Newark y cuidamos de cada uno personalmente.' }, 'aboutText'), notes: [],
 }]);
 const SITE_BASE = {
   ownerId: OWNER_ID, subdomain: 'yourcompany', displayName: 'Your Company', isActive: true, vehicleDisplayMode: 'both', translatedLanguages: ['en', 'es', ...Object.keys(DEMO).filter((l) => SITE_LANG[l]).map((l) => SITE_LANG[l])],
@@ -222,6 +246,7 @@ function onRequest(state) {
     if (url.origin !== PORTAL && url.origin !== SITE) return req.abort('blockedbyclient').catch(() => {});
     if (url.pathname === '/demo/logo.svg') return send(200, 'image/svg+xml', LOGO);
     if (url.pathname === '/demo/our-photo.jpg') return file(path.join(PHOTOS, 'coast-road.jpg'));
+    if (url.pathname === '/demo/airport.jpg') return file(path.join(PHOTOS, 'miami.jpg'));
     const photo = /^\/api\/design-templates\/([\w-]+\.jpg)$/.exec(url.pathname);
     if (photo) return file(path.join(PHOTOS, photo[1])) || send(404, 'text/plain', '');
     if (url.pathname.startsWith('/api/')) {
@@ -254,6 +279,23 @@ const SEED = function (portal, lang, site, user, token, renter) {
     ['authToken', 'authUser'].forEach((k) => localStorage.removeItem(k));
     if (renter) { localStorage.setItem('authToken', 'demo'); localStorage.setItem('authUser', JSON.stringify(renter)); }
   }
+};
+
+/** Where an element of the site is in the window: puppeteer's own boundingBox does not know that the frame is shrunk. */
+const insideBox = async (page, css) => {
+  const f = await page.evaluate(() => { const e = document.querySelector('[data-testid="visual-designer"] iframe'); const r = e.getBoundingClientRect(); return { x: r.left, y: r.top, k: r.width / e.offsetWidth }; });
+  const b = await siteFrame(page).evaluate((c) => { const e = document.querySelector(c); const r = e && e.getBoundingClientRect(); return r && { x: r.left, y: r.top, width: r.width, height: r.height }; }, css);
+  return b && { x: f.x + b.x * f.k, y: f.y + b.y * f.k, width: b.width * f.k, height: b.height * f.k };
+};
+
+/** Elements of the site inside the designer, in the fractions of the whole window: [key, css]. */
+const measureInside = async (page, want) => {
+  const out = {};
+  for (const [key, css] of want) {
+    const b = await insideBox(page, css);
+    if (b) out[key] = [b.x / DESKTOP.width, b.y / DESKTOP.height, b.width / DESKTOP.width, b.height / DESKTOP.height].map((v) => Math.round(v * 10000) / 10000);
+  }
+  return out;
 };
 
 const MEASURE = function (want) {
@@ -301,6 +343,20 @@ const group = (title) => async (page) => {
   if (!ok) throw new Error(`no menu group "${title}"`);
   await sleep(700);
 };
+// ---- in the visual designer: the site is in a frame
+const siteFrame = (page) => { const f = page.frames().find((x) => x.url().startsWith(SITE)); if (!f) throw new Error('the site did not open'); return f; };
+const part = (p) => `[data-design="${p}"]`;
+/** Click an element of the site; then the mouse leaves, so that nothing else is outlined. */
+const pick = (css) => async (page) => {
+  await siteFrame(page).waitForSelector(css, { timeout: 15000 });
+  const b = await insideBox(page, css);
+  await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2); await sleep(500); await page.mouse.move(700, 4); await sleep(500);
+};
+const retype = (css, text) => async (page) => {
+  await pick(css)(page);
+  await page.keyboard.down('Control'); await page.keyboard.press('KeyA'); await page.keyboard.up('Control');
+  await page.keyboard.type(text); await sleep(500);
+};
 const type = (css, text) => async (page) => { await page.click(css, { clickCount: 3 }); await page.type(css, text); await sleep(300); };
 /** Bring an element to `at` of the window's height (0 = top). */
 const show = (css, at = 0.12) => async (page) => {
@@ -339,6 +395,17 @@ function screens(L, S) {
     await sleep(2000);
   };
   const look = L('design.preview.title', 'Preview');
+  const openDesigner = async (page) => {
+    await press(L('design.visual.home', 'Home'))(page);
+    await page.waitForFunction(() => document.querySelector('[data-testid="visual-designer"] iframe') && !document.querySelector('[data-testid="visual-designer"] .absolute.inset-0'), { timeout: 20000 });
+    await siteFrame(page).waitForSelector('[data-design="contentJson/0"]', { timeout: 15000 });
+    await sleep(2500); // the site starts in English and then takes its language
+  };
+  const inDesigner = (css) => `[data-testid="visual-designer"] ${css}`;
+  const pageTab = (n) => `nav[aria-label="Tabs"] button:nth-child(${n})`;
+  const frameParts = [['panel', inDesigner('aside'), 'css'], ['others', `${pageTab(5)}, ${pageTab(6)}`, 'css'], ['devices', inDesigner('header > [role="group"]'), 'css'],
+    ['full', inDesigner('header button:has(svg[class*="maximize"])'), 'css'],
+    ['undo', `button[aria-label="${L('design.visual.undo', 'Undo')}"], button[aria-label="${L('design.visual.redo', 'Redo')}"]`, 'css'], save];
   const row = (n) => `tbody tr:nth-child(${n}) button:has(svg.lucide-globe)`;
   const globes = [['green', row(1), 'css'], ['amber', row(5), 'css'], ['grey', row(6), 'css'], ['column', 'tbody button:has(svg.lucide-globe)', 'css']];
   const book = ['book', S('card.book', 'Book'), 'btn'];
@@ -391,6 +458,22 @@ function screens(L, S) {
       steps: [tab('templates', 'Templates'), show(at('mine-1'), 0.45)], measure: [['mine', at('mine-1'), 'css']] },
     { name: 'sd-29-preview', path: '/design', ...own, steps: [tab('templates', 'Templates'), onCard('miami', look)], measure: [['frame', 'iframe', 'css'], ['devices', '[role="group"].bg-gray-100', 'css'], ['note', L('design.preview.note', 'Your site with this design.'), '']] },
     { name: 'sd-31-phone', path: '/design', ...own, steps: [tab('templates', 'Templates'), onCard('miami', look), press(L('design.preview.phone', 'Phone')), () => sleep(1500)], measure: [['frame', 'iframe', 'css'], ['devices', '[role="group"].bg-gray-100', 'css']] },
+    // ---- the visual designer (ep. 72)
+    { name: 'sd-40-open', path: '/design', ...own, steps: [company], measure: [menu('/design'), ['home', pageTab(4), 'css']] },
+    { name: 'sd-41-designer', path: '/design', ...own, steps: [openDesigner], measure: [...frameParts] },
+    { name: 'sd-42-title', path: '/design', ...own, steps: [openDesigner, retype(part('contentJson/0/title'), NEW_TITLE[L.lang])], measure: [...frameParts], inside: [['title', part('contentJson/0/title')]] },
+    { name: 'sd-43-note', path: '/design', ...own, steps: [openDesigner, pick(`${part('contentJson/0/notes/0')} svg, ${part('contentJson/0/notes/0')} > div`)], measure: [...frameParts], inside: [['note', part('contentJson/0/notes/0')]] },
+    { name: 'sd-44-picture', path: '/design', design: designed(), steps: [openDesigner, pick(`${part('contentJson/0/notes/0')} img`)],
+      measure: [...frameParts, ['upload', L('design.upload', 'Upload'), 'btn'], ['picture', L('design.sections.pictureUrl', 'Picture URL'), 'label', 1]], inside: [['note', part('contentJson/0/notes/0')]] },
+    { name: 'sd-45-top', path: '/design', design: designed(), steps: [openDesigner, async (p) => { await p.evaluate(() => document.querySelector('[data-testid="visual-designer"] aside li button').click()); await sleep(900); },
+      async (p) => { await p.evaluate((l) => { const a = document.querySelector('[data-testid="visual-designer"] aside'); const x = Array.from(a.querySelectorAll('label')).find((n) => n.textContent.trim() === l); a.scrollTop += x.getBoundingClientRect().top - 200; }, L('design.banner', 'Banner Image')); await sleep(500); }],
+      measure: [...frameParts, ['banner', L('design.banner', 'Banner Image'), 'label', 1], ['background', L('design.background', 'Background Image'), 'label', 1]] },
+    { name: 'sd-46-empty', path: '/design', design: designed(), steps: [openDesigner, press(L('design.sections.addSection', 'Add Section')), () => sleep(1200)], measure: [...frameParts], inside: [['section', part('contentJson/1')]] },
+    { name: 'sd-47-section', path: '/design', design: designed(...MADE), steps: [openDesigner, async (p) => { await p.evaluate((n) => { Array.from(document.querySelectorAll('[data-testid="visual-designer"] aside li button')).find((b) => b.textContent.includes(n)).click(); }, L('design.sections.section', 'Section {{n}}').replace('{{n}}', '1')); await sleep(1500); }],
+      measure: [...frameParts], inside: [['section', part('contentJson/1')], ['tools', '.design-tools']] },
+    { name: 'sd-48-about', path: '/design', design: designed(...MADE), steps: [openDesigner, async (p) => { await p.click(pageTab(5)); await sleep(2000); }], measure: [...frameParts] },
+    { name: 'sd-49-phone', path: '/design', design: designed(...MADE), steps: [openDesigner, press(L('design.preview.phone', 'Phone')), () => sleep(1500)], measure: [...frameParts, ['frame', 'iframe', 'css']] },
+    { name: 'sd-4a-save', path: '/design', design: designed(...MADE), steps: [openDesigner], measure: [...frameParts] },
     { name: 'sd-30-bookings', path: '/bookings', measure: [['row', 'tbody tr', 'css']] },
     // ---- the site (st-)
     { name: 'st-00-new', site: PLAIN, empty: true, path: '/', measure: [] },
@@ -402,6 +485,8 @@ function screens(L, S) {
       measure: [['extras', 'div:has(> label > input[type="checkbox"])', 'css'], ['total', S('booking.total', 'Total'), '', 1], ['submit', S('booking.completeBooking', 'Complete booking'), 'btn']] },
     { name: 'st-06-email', path: `/car/${CAR_ID}`, dates: true, steps: [press(S('booking.completeBooking', 'Complete booking')), type('.dialog-card input[type="email"]', RENTER.email)], measure: [['dialog', '.dialog-card', 'css']] },
     { name: 'st-07-my-bookings', path: '/my-bookings', renter: true, measure: [['menu', 'header a[href="/my-bookings"]', 'css'], ['change', S('myBookings.editDates', 'Change return date'), 'btn'], ['cancel', S('myBookings.cancel', 'Cancel booking'), 'btn'], ['cards', S('cards.title', 'Payment methods'), 'btn']] },
+    { name: 'st-13-designed', site: designed(...MADE), path: '/', measure: [] },
+    { name: 'st-14-section', site: designed(...MADE), path: '/', steps: [async (p) => { await p.evaluate((c) => document.querySelector(c).scrollIntoView({ block: 'center' }), part('contentJson/1')); await sleep(500); }], measure: [] },
     { name: 'st-08-contact', path: '/contact', measure: [['card', '.shadow-lg', 'css']] },
     { name: 'st-10-template', site: styled('miami'), path: '/', measure: [['form', '.booking-card', 'css']] },
     { name: 'st-11-template-2', site: styled('london'), path: '/', measure: [] },
@@ -451,11 +536,11 @@ async function run(browser, lang, boxes, failures) {
         if (portal) await page.evaluate(() => document.querySelectorAll('footer, .pin-floating-group-bottom').forEach((el) => { el.style.display = 'none'; }));
         await page.evaluate(() => document.fonts.ready);
         await sleep(400);
-        const box = await page.evaluate(MEASURE, s.measure);
+        const box = { ...await page.evaluate(MEASURE, s.measure), ...await measureInside(page, s.inside || []) };
         boxes[`${lang}/${s.name}`] = box;
         fs.mkdirSync(path.join(SHOTS, lang), { recursive: true });
         fs.writeFileSync(path.join(SHOTS, lang, `${s.name}.png`), await page.screenshot());
-        const missing = s.measure.map((x) => x[0]).filter((k) => !box[k]);
+        const missing = [...s.measure, ...(s.inside || [])].map((x) => x[0]).filter((k) => !box[k]);
         console.log(`[${lang}] ${s.name}${missing.length ? `  not on screen: ${missing.join(', ')}` : ''}`);
       } catch (e) {
         failures.push(`${lang}/${s.name}: ${e.message.split('\n')[0]}`);

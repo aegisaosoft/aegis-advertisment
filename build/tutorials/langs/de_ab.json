@@ -12,7 +12,20 @@
   "n2": "Neue Autos",
   "n2t": "Jedes Auto ist Baujahr 2024 oder neuer",
   "n3": "Wir sind erreichbar",
-  "n3t": "Telefonisch, jeden Tag"
+  "n3t": "Telefonisch, jeden Tag",
+  "newTitle": "Heute ein Auto in Newark mieten",
+  "s1": "Gut zu wissen",
+  "s1t": "Alles für Ihre Reise",
+  "s1a": "Abholung am Flughafen",
+  "s1at": "Wir erwarten Sie am Terminal",
+  "s1b": "Kindersitz",
+  "s1bt": "Nennen Sie uns das Alter des Kindes",
+  "s1c": "Zweiter Fahrer",
+  "s1ct": "Bei der Buchung hinzufügen",
+  "s2": "Fragen?",
+  "s2t": "Rufen Sie an, wir helfen gern",
+  "aboutTitle": "Ein Familienbetrieb",
+  "aboutText": "Wir vermieten Autos in Newark und kümmern uns selbst um jedes einzelne."
  },
  "films": {
   "67": {
@@ -294,6 +307,80 @@
     {
      "text": "Ihre Vorlage steht am Ende der Liste, markiert mit „Eigene“. Nur Sie sehen sie. Klicken Sie auf „Verwenden“, wenn Sie diesen Look möchten.",
      "label": "Ihre eigene Vorlage"
+    }
+   ]
+  },
+  "72": {
+   "title": "Visueller Designer: Ihre Website direkt auf der Seite ändern",
+   "sub": "Klicken, schreiben, Bild hochladen und speichern",
+   "lines": [
+    {
+     "text": "Sie können Ihre Website direkt auf der Seite ändern: Klicken Sie an, was anders werden soll, schreiben Sie, und Sie sehen sofort das Ergebnis.",
+     "label": "Direkt auf der Seite ändern"
+    },
+    {
+     "text": "Öffnen Sie im Portal „Unternehmen“, dann „Storefront-Design“.",
+     "label": "Unternehmen · Storefront-Design"
+    },
+    {
+     "text": "Öffnen Sie die Registerkarte „Startseite“.",
+     "label": "Registerkarte „Startseite“"
+    },
+    {
+     "text": "Ihre eigene Website öffnet sich gleich hier. Rechts zeigt ein Bereich die Einstellungen dessen, was Sie anklicken.",
+     "label": "Ihre Website und der Bereich rechts"
+    },
+    {
+     "text": "Beginnen Sie mit der großen Überschrift. Klicken Sie darauf und schreiben Sie Ihren Text direkt dort.",
+     "label": "Auf der Seite schreiben"
+    },
+    {
+     "text": "Darunter stehen kurze Notizen. Klicken Sie auf eine. Rechts sehen Sie Symbol, Titel und Text.",
+     "label": "Eine Notiz"
+    },
+    {
+     "text": "Lieber ein Bild statt des Symbols? Klicken Sie auf „Hochladen“ und wählen Sie die Datei. Das Bild ist sofort auf der Seite.",
+     "label": "Ein Bild hochladen"
+    },
+    {
+     "text": "Das große Foto ändern Sie genauso. Klicken Sie auf den Seitenanfang, und rechts finden Sie das Banner und das Hintergrundbild.",
+     "label": "Banner und Hintergrund"
+    },
+    {
+     "text": "Nun ein neuer Abschnitt. Klicken Sie auf „Abschnitt hinzufügen“, und auf der Seite erscheint ein leerer.",
+     "label": "Abschnitt hinzufügen"
+    },
+    {
+     "text": "Geben Sie ihm eine Überschrift, eine Beschreibung und Notizen. Rechts wählen Sie die Farben und die Anordnung der Notizen.",
+     "label": "Den Abschnitt füllen"
+    },
+    {
+     "text": "Mit den Schaltflächen in der Ecke schieben Sie den Abschnitt nach oben oder unten, fügen eine Notiz hinzu oder löschen ihn.",
+     "label": "Verschieben, hinzufügen, löschen"
+    },
+    {
+     "text": "Etwas ging schief? Die zwei Pfeile oben nehmen die letzte Änderung zurück und stellen sie wieder her.",
+     "label": "Rückgängig und Wiederholen"
+    },
+    {
+     "text": "Die Seiten „Über uns“ und „Kontakt“ ändern Sie genauso. Jede hat ihre eigene Registerkarte.",
+     "label": "Andere Seiten"
+    },
+    {
+     "text": "„Smartphone“ zeigt, wie es auf dem Smartphone aussieht. Und die Pfeile in der Ecke öffnen den Designer im Vollbild.",
+     "label": "Auf dem Smartphone"
+    },
+    {
+     "text": "Bis jetzt sehen Besucher die alte Website. Klicken Sie auf „Speichern“, und sie sehen die neue. Danach werden die Texte in die Sprachen Ihrer Website übersetzt.",
+     "label": "Speichern"
+    },
+    {
+     "text": "Und hier ist Ihre Website, mit neuer Überschrift und neuem Bild.",
+     "label": "Das Ergebnis"
+    },
+    {
+     "text": "Und weiter unten der neue Abschnitt.",
+     "label": "Der neue Abschnitt"
     }
    ]
   }

@@ -12,7 +12,20 @@
   "n2": "Auto nuove",
   "n2t": "Tutte le auto sono del 2024 o più recenti",
   "n3": "Rispondiamo",
-  "n3t": "Al telefono, ogni giorno"
+  "n3t": "Al telefono, ogni giorno",
+  "newTitle": "Noleggia un'auto a Newark oggi",
+  "s1": "Buono a sapersi",
+  "s1t": "Tutto per il tuo viaggio",
+  "s1a": "Accoglienza in aeroporto",
+  "s1at": "Ti aspettiamo al terminal",
+  "s1b": "Seggiolino per bambini",
+  "s1bt": "Indicaci l'età del bambino",
+  "s1c": "Secondo conducente",
+  "s1ct": "Aggiungilo quando prenoti",
+  "s2": "Domande?",
+  "s2t": "Chiamaci, ti aiutiamo volentieri",
+  "aboutTitle": "Un'azienda di famiglia",
+  "aboutText": "Noleggiamo auto a Newark e ci prendiamo cura di ognuna personalmente."
  },
  "films": {
   "67": {
@@ -294,6 +307,80 @@
     {
      "text": "Il Suo modello è in fondo all'elenco, con la scritta Mio. Lo vede solo Lei. Prema Usa ogni volta che vuole questo look.",
      "label": "Il Suo modello"
+    }
+   ]
+  },
+  "72": {
+   "title": "Editor visivo: modificare il sito direttamente sulla pagina",
+   "sub": "Clicchi, scriva, carichi un'immagine e salvi",
+   "lines": [
+    {
+     "text": "Può modificare il Suo sito direttamente sulla pagina: clicchi su ciò che vuole cambiare, scriva e veda subito il risultato.",
+     "label": "Modificare sulla pagina stessa"
+    },
+    {
+     "text": "Nel portale apra Azienda, poi Design della vetrina.",
+     "label": "Azienda · Design della vetrina"
+    },
+    {
+     "text": "Apra la scheda Home.",
+     "label": "La scheda Home"
+    },
+    {
+     "text": "Il Suo sito si apre proprio qui. A destra c'è un pannello. Mostra le impostazioni di ciò su cui clicca.",
+     "label": "Il Suo sito e il pannello"
+    },
+    {
+     "text": "Cominci dal titolo grande. Ci clicchi sopra e scriva il Suo testo proprio lì.",
+     "label": "Scrivere sulla pagina"
+    },
+    {
+     "text": "Sotto ci sono brevi note. Clicchi su una. Nel pannello vede la sua icona, il titolo e il testo.",
+     "label": "Una nota"
+    },
+    {
+     "text": "Vuole un'immagine al posto dell'icona? Prema Carica e scelga il file. L'immagine appare subito sulla pagina.",
+     "label": "Caricare un'immagine"
+    },
+    {
+     "text": "La foto grande si cambia allo stesso modo. Clicchi sulla parte superiore della pagina: nel pannello ci sono il banner e l'immagine di sfondo.",
+     "label": "Banner e sfondo"
+    },
+    {
+     "text": "Ora una nuova sezione. Prema Aggiungi sezione, e sulla pagina ne appare una vuota.",
+     "label": "Aggiungi sezione"
+    },
+    {
+     "text": "Le dia un titolo, una descrizione e delle note. Nel pannello sceglie i colori e la disposizione delle note.",
+     "label": "Compilare la sezione"
+    },
+    {
+     "text": "Con i pulsanti nell'angolo sposta la sezione su o giù, aggiunge una nota o la elimina.",
+     "label": "Spostare, aggiungere, eliminare"
+    },
+    {
+     "text": "Qualcosa è andato storto? Le due frecce in alto annullano l'ultima modifica e la ripristinano.",
+     "label": "Annulla e ripristina"
+    },
+    {
+     "text": "Le pagine Chi siamo e Contatti si modificano allo stesso modo. Ognuna ha la propria scheda.",
+     "label": "Le altre pagine"
+    },
+    {
+     "text": "Prema Telefono per vedere come appare su un telefono. E le frecce nell'angolo aprono l'editor a schermo intero.",
+     "label": "Su un telefono"
+    },
+    {
+     "text": "Finora i visitatori vedono il vecchio sito. Prema Salva, e vedranno quello nuovo. Poi i testi vengono tradotti nelle lingue del Suo sito.",
+     "label": "Salva"
+    },
+    {
+     "text": "Ed ecco il Suo sito, con il nuovo titolo e la nuova immagine.",
+     "label": "Il risultato"
+    },
+    {
+     "text": "E più in basso, la nuova sezione.",
+     "label": "La nuova sezione"
     }
    ]
   }

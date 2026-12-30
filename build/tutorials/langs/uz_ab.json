@@ -296,6 +296,80 @@
      "label": "O'z shabloningiz"
     }
    ]
+  },
+  "72": {
+   "title": "Vizual dizayner: saytni bevosita sahifada o'zgartiring",
+   "sub": "Bosing, yozing, rasm yuklang va saqlang",
+   "lines": [
+    {
+     "text": "Saytingizni bevosita sahifada o'zgartirish mumkin: o'zgartirmoqchi bo'lgan joyni bosing, yozing va natijani darhol ko'ring.",
+     "label": "Bevosita sahifada"
+    },
+    {
+     "text": "Portalda «Kompaniya», keyin «Do'kon dizayni» bo'limini oching.",
+     "label": "Kompaniya · Do'kon dizayni"
+    },
+    {
+     "text": "«Bosh sahifa» yorlig'ini oching.",
+     "label": "«Bosh sahifa» yorlig'i"
+    },
+    {
+     "text": "O'z saytingiz shu yerning o'zida ochiladi. O'ng tomonda panel bor. U siz bosgan narsaning sozlamalarini ko'rsatadi.",
+     "label": "Saytingiz va panel"
+    },
+    {
+     "text": "Katta sarlavhadan boshlang. Uni bosing va o'z matningizni shu yerning o'zida yozing.",
+     "label": "Sahifada yozing"
+    },
+    {
+     "text": "Uning ostida qisqa eslatmalar bor. Bittasini bosing. Panelda uning belgisi, sarlavhasi va matni ko'rinadi.",
+     "label": "Eslatma"
+    },
+    {
+     "text": "Belgi o'rniga rasm xohlaysizmi? «Yuklash» tugmasini bosing va faylni tanlang. Rasm darhol sahifada paydo bo'ladi.",
+     "label": "Rasm yuklash"
+    },
+    {
+     "text": "Katta surat ham xuddi shunday o'zgaradi. Sahifaning yuqori qismini bosing, panelda banner va fon tasviri bo'ladi.",
+     "label": "Banner va fon"
+    },
+    {
+     "text": "Endi yangi bo'lim. «Bo'lim qo'shish» tugmasini bosing, sahifada bo'sh bo'lim paydo bo'ladi.",
+     "label": "Bo'lim qo'shish"
+    },
+    {
+     "text": "Unga sarlavha, tavsif va eslatmalar bering. Panelda ranglarini va eslatmalar joylashuvini tanlaysiz.",
+     "label": "Bo'limni to'ldiring"
+    },
+    {
+     "text": "Burchakdagi tugmalar bilan bo'limni yuqoriga yoki pastga ko'chirasiz, eslatma qo'shasiz yoki uni o'chirasiz.",
+     "label": "Ko'chirish, qo'shish, o'chirish"
+    },
+    {
+     "text": "Biror narsa noto'g'ri chiqdimi? Yuqoridagi ikki strelka oxirgi o'zgarishni bekor qiladi va qaytaradi.",
+     "label": "Bekor qilish va qaytarish"
+    },
+    {
+     "text": "«Biz haqimizda» va «Aloqa» sahifalari ham shunday o'zgaradi. Har birining o'z yorlig'i bor.",
+     "label": "Boshqa sahifalar"
+    },
+    {
+     "text": "Telefonda qanday ko'rinishini bilish uchun «Telefon» tugmasini bosing. Burchakdagi strelkalar esa dizaynerni butun ekranda ochadi.",
+     "label": "Telefonda"
+    },
+    {
+     "text": "Hozirgacha tashrif buyuruvchilar eski saytni ko'radi. «Saqlash» tugmasini bosing, ular yangisini ko'radi. Keyin matnlar saytingiz tillariga tarjima qilinadi.",
+     "label": "Saqlash"
+    },
+    {
+     "text": "Mana saytingiz: yangi sarlavha va yangi rasm bilan.",
+     "label": "Natija"
+    },
+    {
+     "text": "Pastroqda esa yangi bo'lim.",
+     "label": "Yangi bo'lim"
+    }
+   ]
   }
  }
 }

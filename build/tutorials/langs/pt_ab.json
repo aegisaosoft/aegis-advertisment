@@ -12,7 +12,20 @@
   "n2": "Carros novos",
   "n2t": "Todos os carros são de 2024 ou mais novos",
   "n3": "Nós atendemos",
-  "n3t": "Por telefone, todos os dias"
+  "n3t": "Por telefone, todos os dias",
+  "newTitle": "Alugue um carro em Newark hoje",
+  "s1": "Bom saber",
+  "s1t": "Tudo para a sua viagem",
+  "s1a": "Recepção no aeroporto",
+  "s1at": "Esperamos você no terminal",
+  "s1b": "Cadeirinha infantil",
+  "s1bt": "Diga-nos a idade da criança",
+  "s1c": "Segundo motorista",
+  "s1ct": "Adicione ao reservar",
+  "s2": "Dúvidas?",
+  "s2t": "Ligue para nós, ajudamos com prazer",
+  "aboutTitle": "Uma empresa familiar",
+  "aboutText": "Alugamos carros em Newark e cuidamos pessoalmente de cada um."
  },
  "films": {
   "67": {
@@ -295,6 +308,80 @@
     {
      "text": "Seu modelo está no fim da lista, marcado como Meu. Só você o vê. Clique em Usar sempre que quiser este visual.",
      "label": "Seu próprio modelo"
+    }
+   ]
+  },
+  "72": {
+   "title": "Designer visual: mude o seu site direto na página",
+   "sub": "Clique, digite, envie uma imagem e salve",
+   "lines": [
+    {
+     "text": "Você pode mudar o seu site direto na página: clique no que quer mudar, digite e veja o resultado na hora.",
+     "label": "Mudar direto na página"
+    },
+    {
+     "text": "No portal, abra Empresa e depois Design da Vitrine.",
+     "label": "Empresa · Design da Vitrine"
+    },
+    {
+     "text": "Abra a aba Início.",
+     "label": "A aba Início"
+    },
+    {
+     "text": "O seu próprio site abre aqui mesmo. À direita há um painel. Ele mostra as configurações do que você clicar.",
+     "label": "O seu site e o painel"
+    },
+    {
+     "text": "Comece pelo título grande. Clique nele e digite o seu texto ali mesmo.",
+     "label": "Digite na página"
+    },
+    {
+     "text": "Embaixo há notas curtas. Clique em uma. No painel você vê o ícone, o título e o texto dela.",
+     "label": "Uma nota"
+    },
+    {
+     "text": "Quer uma imagem no lugar do ícone? Clique em Enviar e escolha o arquivo. A imagem aparece na página na hora.",
+     "label": "Enviar uma imagem"
+    },
+    {
+     "text": "A foto grande muda do mesmo jeito. Clique no topo da página, e no painel estarão o banner e a imagem de fundo.",
+     "label": "Banner e fundo"
+    },
+    {
+     "text": "Agora, uma nova seção. Clique em Adicionar seção, e uma vazia aparece na página.",
+     "label": "Adicionar seção"
+    },
+    {
+     "text": "Dê a ela um título, uma descrição e notas. No painel você escolhe as cores e a disposição das notas.",
+     "label": "Preencha a seção"
+    },
+    {
+     "text": "Com os botões no canto, você move a seção para cima ou para baixo, adiciona uma nota ou a exclui.",
+     "label": "Mover, adicionar, excluir"
+    },
+    {
+     "text": "Algo deu errado? As duas setas no alto desfazem a última mudança e a trazem de volta.",
+     "label": "Desfazer e refazer"
+    },
+    {
+     "text": "As páginas Sobre e Contato mudam do mesmo jeito. Cada uma tem a sua própria aba.",
+     "label": "Outras páginas"
+    },
+    {
+     "text": "Clique em Celular para ver como fica no celular. E as setas no canto abrem o designer em tela cheia.",
+     "label": "No celular"
+    },
+    {
+     "text": "Até agora, os visitantes veem o site antigo. Clique em Salvar, e eles verão o novo. Depois, os textos são traduzidos para os idiomas do seu site.",
+     "label": "Salvar"
+    },
+    {
+     "text": "E aqui está o seu site, com o título novo e a imagem nova.",
+     "label": "O resultado"
+    },
+    {
+     "text": "E mais abaixo, a nova seção.",
+     "label": "A nova seção"
     }
    ]
   }
