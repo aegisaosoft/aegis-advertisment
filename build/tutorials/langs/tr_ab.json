@@ -297,6 +297,80 @@
      "label": "Kendi şablonunuz"
     }
    ]
+  },
+  "72": {
+   "title": "Görsel tasarımcı: sitenizi doğrudan sayfada değiştirin",
+   "sub": "Tıklayın, yazın, görsel yükleyin ve kaydedin",
+   "lines": [
+    {
+     "text": "Sitenizi doğrudan sayfada değiştirebilirsiniz: değiştirmek istediğiniz yere tıklayın, yazın ve sonucu hemen görün.",
+     "label": "Doğrudan sayfada değiştirin"
+    },
+    {
+     "text": "Portalda önce Şirket'i, sonra Vitrin Tasarımı'nı açın.",
+     "label": "Şirket · Vitrin Tasarımı"
+    },
+    {
+     "text": "Ana sayfa sekmesini açın.",
+     "label": "Ana sayfa sekmesi"
+    },
+    {
+     "text": "Kendi siteniz hemen burada açılır. Sağda bir panel var. Tıkladığınız şeyin ayarlarını gösterir.",
+     "label": "Siteniz ve panel"
+    },
+    {
+     "text": "Büyük başlıkla başlayın. Ona tıklayın ve kendi metninizi doğrudan oraya yazın.",
+     "label": "Sayfada yazın"
+    },
+    {
+     "text": "Altında kısa notlar var. Birine tıklayın. Panelde simgesini, başlığını ve metnini görürsünüz.",
+     "label": "Bir not"
+    },
+    {
+     "text": "Simge yerine görsel mi istiyorsunuz? Yükle'ye basın ve dosyayı seçin. Görsel hemen sayfada görünür.",
+     "label": "Görsel yükleme"
+    },
+    {
+     "text": "Büyük fotoğraf da aynı şekilde değişir. Sayfanın üst kısmına tıklayın; panelde banner ve arka plan görselini bulursunuz.",
+     "label": "Banner ve arka plan"
+    },
+    {
+     "text": "Şimdi yeni bir bölüm. Bölüm Ekle'ye basın, sayfada boş bir bölüm belirir.",
+     "label": "Bölüm Ekle"
+    },
+    {
+     "text": "Ona bir başlık, açıklama ve notlar verin. Panelde renklerini ve notların dizilişini seçersiniz.",
+     "label": "Bölümü doldurun"
+    },
+    {
+     "text": "Köşesindeki düğmelerle bölümü yukarı veya aşağı taşır, not ekler ya da bölümü silersiniz.",
+     "label": "Taşı, ekle, sil"
+    },
+    {
+     "text": "Bir şey mi ters gitti? Üstteki iki ok son değişikliği geri alır ve yeniden getirir.",
+     "label": "Geri al ve yinele"
+    },
+    {
+     "text": "Hakkında ve İletişim sayfaları da aynı şekilde değişir. Her birinin kendi sekmesi var.",
+     "label": "Diğer sayfalar"
+    },
+    {
+     "text": "Telefonda nasıl göründüğüne bakmak için Telefon'a basın. Köşedeki oklar da tasarımcıyı tam ekranda açar.",
+     "label": "Telefonda"
+    },
+    {
+     "text": "Şu ana kadar ziyaretçiler eski siteyi görüyor. Kaydet'e basın, yenisini görürler. Ardından metinler sitenizin dillerine çevrilir.",
+     "label": "Kaydet"
+    },
+    {
+     "text": "İşte siteniz: yeni başlık ve yeni görselle.",
+     "label": "Sonuç"
+    },
+    {
+     "text": "Daha aşağıda da yeni bölüm.",
+     "label": "Yeni bölüm"
+    }
+   ]
   }
  }
 }

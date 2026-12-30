@@ -12,7 +12,20 @@
   "n2": "Voitures récentes",
   "n2t": "Toutes les voitures sont de 2024 ou plus récentes",
   "n3": "Nous répondons",
-  "n3t": "Par téléphone, tous les jours"
+  "n3t": "Par téléphone, tous les jours",
+  "newTitle": "Louez une voiture à Newark dès aujourd'hui",
+  "s1": "Bon à savoir",
+  "s1t": "Tout pour votre voyage",
+  "s1a": "Accueil à l'aéroport",
+  "s1at": "Nous vous attendons au terminal",
+  "s1b": "Siège enfant",
+  "s1bt": "Indiquez-nous l'âge de l'enfant",
+  "s1c": "Deuxième conducteur",
+  "s1ct": "Ajoutez-le lors de la réservation",
+  "s2": "Des questions ?",
+  "s2t": "Appelez-nous, nous vous aiderons avec plaisir",
+  "aboutTitle": "Une entreprise familiale",
+  "aboutText": "Nous louons des voitures à Newark et prenons soin de chacune nous-mêmes."
  },
  "films": {
   "67": {
@@ -295,6 +308,80 @@
     {
      "text": "Votre modèle est à la fin de la liste, marqué Personnel. Il n'est visible que par vous. Cliquez sur Utiliser quand vous voulez ce look.",
      "label": "Votre propre modèle"
+    }
+   ]
+  },
+  "72": {
+   "title": "Éditeur visuel : modifiez votre site directement sur la page",
+   "sub": "Cliquez, écrivez, ajoutez une image et enregistrez",
+   "lines": [
+    {
+     "text": "Vous pouvez modifier votre site directement sur la page : cliquez sur ce que vous voulez changer, écrivez, et voyez aussitôt le résultat.",
+     "label": "Modifier sur la page même"
+    },
+    {
+     "text": "Dans le portail, ouvrez Entreprise, puis Conception de la vitrine.",
+     "label": "Entreprise · Conception de la vitrine"
+    },
+    {
+     "text": "Ouvrez l'onglet Accueil.",
+     "label": "L'onglet Accueil"
+    },
+    {
+     "text": "Votre propre site s'ouvre ici même. À droite, un panneau montre les réglages de ce que vous avez cliqué.",
+     "label": "Votre site et le panneau"
+    },
+    {
+     "text": "Commencez par le grand titre. Cliquez dessus et écrivez votre texte, là, sur place.",
+     "label": "Écrire sur la page"
+    },
+    {
+     "text": "En dessous, il y a de courtes notes. Cliquez sur l'une d'elles. Le panneau montre son icône, son titre et son texte.",
+     "label": "Une note"
+    },
+    {
+     "text": "Vous préférez une image à l'icône ? Cliquez sur Téléverser et choisissez le fichier. L'image apparaît aussitôt sur la page.",
+     "label": "Téléverser une image"
+    },
+    {
+     "text": "La grande photo se change de la même façon. Cliquez sur le haut de la page : le panneau contient la bannière et l'image d'arrière-plan.",
+     "label": "Bannière et arrière-plan"
+    },
+    {
+     "text": "Maintenant, une nouvelle section. Cliquez sur Ajouter une section : une section vide apparaît sur la page.",
+     "label": "Ajouter une section"
+    },
+    {
+     "text": "Donnez-lui un titre, une description et des notes. Dans le panneau, choisissez ses couleurs et la disposition des notes.",
+     "label": "Remplir la section"
+    },
+    {
+     "text": "Avec les boutons dans son coin, vous montez ou descendez la section, ajoutez une note ou la supprimez.",
+     "label": "Déplacer, ajouter, supprimer"
+    },
+    {
+     "text": "Une erreur ? Les deux flèches en haut annulent le dernier changement et le rétablissent.",
+     "label": "Annuler et rétablir"
+    },
+    {
+     "text": "Les pages À propos et Contact se modifient de la même façon. Chacune a son propre onglet.",
+     "label": "Les autres pages"
+    },
+    {
+     "text": "Cliquez sur Téléphone pour voir le site sur un téléphone. Et les flèches dans le coin ouvrent l'éditeur en plein écran.",
+     "label": "Sur un téléphone"
+    },
+    {
+     "text": "Jusqu'ici, les visiteurs voient l'ancien site. Cliquez sur Enregistrer, et ils verront le nouveau. Les textes sont ensuite traduits dans les langues de votre site.",
+     "label": "Enregistrer"
+    },
+    {
+     "text": "Et voici votre site, avec le nouveau titre et la nouvelle image.",
+     "label": "Le résultat"
+    },
+    {
+     "text": "Et plus bas, la nouvelle section.",
+     "label": "La nouvelle section"
     }
    ]
   }

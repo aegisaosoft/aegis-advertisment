@@ -235,7 +235,7 @@ def order():
 
 
 def goes_first(entry):
-    return 67 <= entry['num'] <= 71 and entry['lang'] in ('en', 'es', 'ru')
+    return 67 <= entry['num'] <= 72 and entry['lang'] in ('en', 'es', 'ru')
 
 
 # ---------------------------------------------------------------- auth

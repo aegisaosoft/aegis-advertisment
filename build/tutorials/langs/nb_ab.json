@@ -296,6 +296,80 @@
      "label": "Din egen mal"
     }
    ]
+  },
+  "72": {
+   "title": "Visuell designer: endre nettstedet rett på siden",
+   "sub": "Klikk, skriv, last opp et bilde og lagre",
+   "lines": [
+    {
+     "text": "Du kan endre nettstedet ditt rett på siden: klikk på det du vil endre, skriv, og se resultatet med en gang.",
+     "label": "Endre rett på siden"
+    },
+    {
+     "text": "Åpne «Selskap» i portalen, og så «Design av nettbutikk».",
+     "label": "Selskap · Design av nettbutikk"
+    },
+    {
+     "text": "Åpne fanen «Hjem».",
+     "label": "Fanen «Hjem»"
+    },
+    {
+     "text": "Ditt eget nettsted åpnes rett her. Til høyre er et panel. Det viser innstillingene for det du klikker på.",
+     "label": "Nettstedet og panelet"
+    },
+    {
+     "text": "Begynn med den store overskriften. Klikk på den, og skriv din egen tekst rett der.",
+     "label": "Skriv på siden"
+    },
+    {
+     "text": "Under den er det korte notater. Klikk på ett. I panelet ser du ikonet, tittelen og teksten.",
+     "label": "Et notat"
+    },
+    {
+     "text": "Vil du ha et bilde i stedet for ikonet? Trykk på «Last opp» og velg filen. Bildet er på siden med en gang.",
+     "label": "Last opp et bilde"
+    },
+    {
+     "text": "Det store bildet endres på samme måte. Klikk på toppen av siden, så finner du banneret og bakgrunnsbildet i panelet.",
+     "label": "Banner og bakgrunn"
+    },
+    {
+     "text": "Nå en ny seksjon. Trykk på «Legg til seksjon», så dukker det opp en tom på siden.",
+     "label": "Legg til seksjon"
+    },
+    {
+     "text": "Gi den en overskrift, en beskrivelse og notater. I panelet velger du farger og hvordan notatene plasseres.",
+     "label": "Fyll ut seksjonen"
+    },
+    {
+     "text": "Med knappene i hjørnet flytter du seksjonen opp eller ned, legger til et notat eller sletter den.",
+     "label": "Flytt, legg til, slett"
+    },
+    {
+     "text": "Gikk noe galt? De to pilene øverst angrer den siste endringen og henter den tilbake.",
+     "label": "Angre og gjør om"
+    },
+    {
+     "text": "Sidene «Om» og «Kontakt» endres på samme måte. Hver av dem har sin egen fane.",
+     "label": "Andre sider"
+    },
+    {
+     "text": "Trykk på «Telefon» for å se hvordan det blir på en telefon. Og pilene i hjørnet åpner designeren i fullskjerm.",
+     "label": "På en telefon"
+    },
+    {
+     "text": "Hittil ser besøkende det gamle nettstedet. Trykk på «Lagre», så ser de det nye. Deretter oversettes tekstene til språkene på nettstedet ditt.",
+     "label": "Lagre"
+    },
+    {
+     "text": "Og her er nettstedet ditt, med ny overskrift og nytt bilde.",
+     "label": "Resultatet"
+    },
+    {
+     "text": "Og lenger ned, den nye seksjonen.",
+     "label": "Den nye seksjonen"
+    }
+   ]
   }
  }
 }
