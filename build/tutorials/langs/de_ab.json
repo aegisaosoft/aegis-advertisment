@@ -1,0 +1,301 @@
+{
+ "demo": {
+  "carDescription": "Bequeme Mittelklasse-Limousine",
+  "templateName": "Unser Sommer",
+  "sedan": "Limousine",
+  "suv": "SUV",
+  "sports": "Sportwagen",
+  "heroTitle": "Ihr Auto in Newark",
+  "heroText": "In wenigen Minuten online buchen",
+  "n1": "Kostenlose Lieferung",
+  "n1t": "Zum Flughafen und zu Ihrem Hotel",
+  "n2": "Neue Autos",
+  "n2t": "Jedes Auto ist Baujahr 2024 oder neuer",
+  "n3": "Wir sind erreichbar",
+  "n3t": "Telefonisch, jeden Tag"
+ },
+ "films": {
+  "67": {
+   "title": "Ihre eigene Seite auf dem Marktplatz My E-Z Wheels",
+   "sub": "Adresse wählen, einen Knopf drücken, und die Website ist offen",
+   "lines": [
+    {
+     "text": "My E-Z Wheels ist ein Marktplatz für Mietwagen. Sie haben dort Ihre eigene Seite mit eigener Adresse, auf der Kunden Ihre Autos sehen und buchen.",
+     "label": "Ein Marktplatz und Ihre Seite darauf"
+    },
+    {
+     "text": "Öffnen Sie im Portal „Unternehmen“, dann „Einstellungen“.",
+     "label": "Unternehmen · Einstellungen"
+    },
+    {
+     "text": "Suchen Sie „Firma und Domain“. Geben Sie Ihren Firmennamen so ein, wie Kunden ihn sehen sollen.",
+     "label": "Firma & Domain"
+    },
+    {
+     "text": "Dann die Adresse der Website: kleine Buchstaben, Ziffern und Bindestriche. Wählen Sie mit Bedacht. Ist die Website erstellt, sind Name und Adresse gesperrt.",
+     "label": "Die Adresse"
+    },
+    {
+     "text": "Klicken Sie auf „Domain erstellen“."
+    },
+    {
+     "text": "Die Schritte erscheinen nacheinander. Warten Sie, bis alle fertig sind. Der letzte, das Sicherheitszertifikat, kann etwa zwei Minuten dauern.",
+     "label": "Auf die Schritte warten"
+    },
+    {
+     "text": "Wenn Sie „Aktiv“ sehen, ist die Website offen. Klicken Sie auf den Link, um sie anzusehen.",
+     "label": "Die Website ist offen"
+    },
+    {
+     "text": "So sieht sie am ersten Tag aus: schwarz und gelb, mit den Standardtexten.",
+     "label": "Der erste Tag"
+    },
+    {
+     "text": "Was kostet das? Mit Ihrem eigenen Buchungssystem ist My E-Z Wheels kostenlos, und die Buchungen gehen in Ihr System. Wenn Sie unser Buchungssystem nutzen, zahlen Sie uns einen kleinen vereinbarten Prozentsatz jeder Buchung.",
+     "label": "Was es kostet"
+    },
+    {
+     "text": "Eine neue Website hat noch keine Autos. Sie entscheiden, welche dort erscheinen. Das zeigt die nächste Folge.",
+     "label": "Als Nächstes: Ihre Autos"
+    }
+   ]
+  },
+  "68": {
+   "title": "Ein Auto auf Ihre Website stellen oder herunternehmen",
+   "sub": "Ein Klick auf die Weltkugel: Grün ist auf der Website, Grau nicht",
+   "lines": [
+    {
+     "text": "Ein Auto erscheint nur auf Ihrer Website, wenn Sie es wollen. Öffnen Sie „Alle Fahrzeuge“: In jeder Zeile steht eine Weltkugel.",
+     "label": "Alle Fahrzeuge"
+    },
+    {
+     "text": "Grün: Das Auto ist auf der Website, und Kunden können es buchen.",
+     "label": "Grün: auf der Website"
+    },
+    {
+     "text": "Grau: Das Auto ist nicht auf der Website.",
+     "label": "Grau: nicht auf der Website"
+    },
+    {
+     "text": "Orange: Es ist eingeschaltet, aber Kunden sehen es noch nicht. Es hat keinen Preis oder ist nicht veröffentlicht. Halten Sie die Maus darüber, dann sehen Sie, was fehlt.",
+     "label": "Orange: Es fehlt etwas"
+    },
+    {
+     "text": "Soll ein Auto auf die Website, klicken Sie auf die graue oder orange Weltkugel. Das ist alles.",
+     "label": "Auf die Website stellen"
+    },
+    {
+     "text": "Hat das Auto keinen Preis, geben Sie den Tagespreis ein, nach dem Sie gefragt werden, und klicken auf „Preis festlegen und veröffentlichen“.",
+     "label": "Ein Preis fehlt"
+    },
+    {
+     "text": "Soll es wieder herunter, klicken Sie auf die grüne Weltkugel.",
+     "label": "Von der Website nehmen"
+    },
+    {
+     "text": "Sie wird grau, und Kunden sehen das Auto nicht mehr. Das Auto selbst bleibt in Ihrer Liste, mit seinen Buchungen und Mautgebühren."
+    },
+    {
+     "text": "Das geht auch im Menü der Zeile: Rechtsklick, dann „Von My E-Z Wheels ausblenden“.",
+     "label": "Das Zeilenmenü"
+    },
+    {
+     "text": "Und in der Karte des Autos. Zwei Häkchen müssen gesetzt sein: „Anzeige veröffentlichen“ und „Auf My E-Z Wheels anzeigen“. Soll das Auto herunter, entfernen Sie das zweite. Dann „Fahrzeug speichern“.",
+     "label": "In der Karte des Autos"
+    },
+    {
+     "text": "Preise stehen im Tab „Preise“: pro Tag, Woche und Monat. Mindestens einer ist nötig.",
+     "label": "Preise"
+    },
+    {
+     "text": "Und das sehen die Kunden: das Bild, das Baujahr, die Stadt, die Preise und den Knopf „Buchen“.",
+     "label": "Auf der Website"
+    },
+    {
+     "text": "Wenn Sie gar keine Weltkugeln sehen, ist Ihre Website noch nicht erstellt. Folge siebenundsechzig zeigt, wie es geht.",
+     "label": "Keine Weltkugeln?"
+    }
+   ]
+  },
+  "69": {
+   "title": "So bucht ein Kunde ein Auto auf Ihrer Website",
+   "sub": "Von der Suche bis zum unterschriebenen Vertrag, und was Sie im Portal sehen",
+   "lines": [
+    {
+     "text": "Buchen wir ein Auto so, wie Ihr Kunde es tut. Er öffnet Ihre Website und wählt Datum, Kategorie und Stadt.",
+     "label": "Ein Auto finden"
+    },
+    {
+     "text": "Darunter stehen Ihre Autos mit Preisen. Der Kunde klickt auf „Buchen“.",
+     "label": "Ihre Autos"
+    },
+    {
+     "text": "Der Kalender zeigt die freien Tage. Tage, an denen das Auto schon gebucht ist, sind blass und nicht wählbar.",
+     "label": "Das Datum"
+    },
+    {
+     "text": "Dann die Extras, die Sie anbieten, etwa ein Kindersitz oder die Lieferung zum Flughafen. Der Gesamtpreis ändert sich sofort.",
+     "label": "Extras und Gesamtpreis"
+    },
+    {
+     "text": "„Buchung abschließen“."
+    },
+    {
+     "text": "Die Website fragt nach der E-Mail-Adresse. Wer ein Konto hat, meldet sich an. Neue Kunden registrieren sich, hinterlegen eine Karte und unterschreiben Ihren Vertrag, alles auf derselben Website.",
+     "label": "Wer bucht"
+    },
+    {
+     "text": "Hört er mittendrin auf, bekommt er einen Link per E-Mail und kann später weitermachen.",
+     "label": "Später fertig machen"
+    },
+    {
+     "text": "Für den Kunden steht alles unter „Meine Buchungen“. Dort kann er das Rückgabedatum ändern oder stornieren.",
+     "label": "Meine Buchungen"
+    },
+    {
+     "text": "Und Sie sehen die Buchung im Portal unter „Buchungen“, neben allen anderen.",
+     "label": "In Ihrem Portal"
+    },
+    {
+     "text": "Wenn Ihr Buchungssystem mit dem Portal verbunden ist, geht die Buchung dorthin.",
+     "label": "Ihr Buchungssystem"
+    }
+   ]
+  },
+  "70": {
+   "title": "Das Aussehen Ihrer Website ändern: Farben, Logo, Foto und Texte",
+   "sub": "Alles auf einer Seite des Portals: „Storefront-Design“",
+   "lines": [
+    {
+     "text": "Das ist eine neue Website. Geben wir ihr das Logo, die Farben und das Foto der Firma.",
+     "label": "Vorher"
+    },
+    {
+     "text": "Öffnen Sie im Portal „Unternehmen“, dann „Storefront-Design“.",
+     "label": "Unternehmen · Storefront-Design"
+    },
+    {
+     "text": "Im ersten Tab wählen Sie, wie die Autos gezeigt werden: nach Modellen, nach Fahrzeugen oder beides, dann schaltet der Besucher um.",
+     "label": "So werden Ihre Autos gezeigt"
+    },
+    {
+     "text": "Öffnen Sie den Tab „Design“. Oben stehen vier Farben. Die Hauptfarbe ist für die Knöpfe und die Preise. Die letzte ist der Hintergrund der Seite.",
+     "label": "Vier Farben"
+    },
+    {
+     "text": "Klicken Sie auf ein Quadrat und wählen Sie eine Farbe, oder geben Sie den Code ein. Schwer lesbaren Text auf Ihrem Hintergrund macht die Website selbst schwarz oder weiß."
+    },
+    {
+     "text": "Nun die Bilder. Klicken Sie neben „Logo“ auf „Hochladen“ und wählen Sie die Datei.",
+     "label": "Logo"
+    },
+    {
+     "text": "Das Banner ist das große Foto oben auf der Startseite. Das Hintergrundbild sieht man hinter den anderen Seiten.",
+     "label": "Banner und Hintergrund"
+    },
+    {
+     "text": "Weiter unten tragen Sie E-Mail-Adresse, Telefon und Anschrift ein. Kunden sehen sie auf der Seite „Kontakt“.",
+     "label": "Kontakt"
+    },
+    {
+     "text": "Der Tab „Inhalt“ ist die große Überschrift der Startseite mit den kurzen Hinweisen darunter. „Über uns“ ist die Seite über Ihre Firma.",
+     "label": "Ihre Texte"
+    },
+    {
+     "text": "„AGB“ ist für Ihre Mietbedingungen.",
+     "label": "AGB"
+    },
+    {
+     "text": "Unter „Sprachen“ fügen Sie Sprachen der Website hinzu. Schreiben Sie in einer Sprache: Der Rest wird beim Speichern übersetzt.",
+     "label": "Sprachen"
+    },
+    {
+     "text": "Klicken Sie vor dem Speichern auf „Vorschau“. Sie sehen Ihre eigene Website im neuen Design, am Computer oder am Smartphone. Besucher sehen es noch nicht.",
+     "label": "Vorschau"
+    },
+    {
+     "text": "Der letzte Schritt ist „Speichern“. Bis dahin ändert sich auf der Website nichts.",
+     "label": "Speichern"
+    },
+    {
+     "text": "Und hier ist das Ergebnis.",
+     "label": "Nachher"
+    },
+    {
+     "text": "Keine Zeit, Farben auszusuchen? Nehmen Sie eine fertige Vorlage: Das zeigt die nächste Folge.",
+     "label": "Als Nächstes: Vorlagen"
+    }
+   ]
+  },
+  "71": {
+   "title": "Designvorlagen: ein neuer Look für Ihre Website in einer Minute",
+   "sub": "Stadt oder Auto wählen, Vorschau ansehen, „Verwenden“ und „Speichern“ klicken",
+   "lines": [
+    {
+     "text": "Sie müssen die Farben nicht selbst aussuchen. Öffnen Sie im „Storefront-Design“ den Tab „Vorlagen“.",
+     "label": "Der Tab „Vorlagen“"
+    },
+    {
+     "text": "Eine Vorlage ist ein Foto mit passenden Farben. Es gibt Städte in den USA und Großbritannien, Norwegen mit seinen Fjorden, Straßen und Autos.",
+     "label": "Städte, Straßen und Autos"
+    },
+    {
+     "text": "Mit den Knöpfen oben sehen Sie nur ein Land. Hier Großbritannien.",
+     "label": "Nach Land"
+    },
+    {
+     "text": "Unter jeder stehen drei Knöpfe: „Verwenden“, „Vorschau“ und „Bearbeiten“.",
+     "label": "Drei Knöpfe"
+    },
+    {
+     "text": "„Vorschau“ zeigt Ihre eigene Website, mit Ihren Autos und Texten, in diesem Design. Besucher sehen es nicht.",
+     "label": "Vorschau"
+    },
+    {
+     "text": "„Smartphone“ zeigt, wie es auf dem Smartphone aussieht.",
+     "label": "Auf dem Smartphone"
+    },
+    {
+     "text": "Gefällt es Ihnen? Klicken Sie auf „Verwenden“. Ist Ihr aktuelles Design nicht unter den Vorlagen, werden Sie erst gefragt: Farben, Banner und Hintergrund werden ersetzt.",
+     "label": "Verwenden"
+    },
+    {
+     "text": "Um das alte zu behalten, klicken Sie auf „Abbrechen“, dann auf „Aktuelles Design als Vorlage speichern“.",
+     "label": "Das alte Design behalten"
+    },
+    {
+     "text": "An der Vorlage steht jetzt „Ausgewählt“. Klicken Sie auf „Speichern“. Erst dann ändert sich die Website.",
+     "label": "Speichern"
+    },
+    {
+     "text": "Die Website hat neue Farben. Ihr Logo, Ihre Texte, Ihre Kontaktdaten und Ihre Autos sind dieselben wie vorher.",
+     "label": "Der neue Look"
+    },
+    {
+     "text": "Das ist dieselbe Website mit der Vorlage London.",
+     "label": "London"
+    },
+    {
+     "text": "Und mit dem norwegischen Fjord.",
+     "label": "Norwegischer Fjord"
+    },
+    {
+     "text": "Sie können eine Vorlage ändern. Klicken Sie auf „Bearbeiten“. Das Bild oben zeigt jede Änderung sofort.",
+     "label": "Eine Vorlage bearbeiten"
+    },
+    {
+     "text": "Unter „Farbschema“ übernehmen Sie die Farben einer anderen Vorlage. Das Foto bleibt. Hier Miami in den Farben von San Francisco.",
+     "label": "Farbschema"
+    },
+    {
+     "text": "Geben Sie ihr einen Namen und klicken Sie auf „Als neue Vorlage speichern“. „Vorlage speichern“ würde stattdessen diese ändern, nur für Sie.",
+     "label": "Als neue Vorlage speichern"
+    },
+    {
+     "text": "Ihre Vorlage steht am Ende der Liste, markiert mit „Eigene“. Nur Sie sehen sie. Klicken Sie auf „Verwenden“, wenn Sie diesen Look möchten.",
+     "label": "Ihre eigene Vorlage"
+    }
+   ]
+  }
+ }
+}

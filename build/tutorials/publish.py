@@ -226,9 +226,16 @@ def order():
 
     Both playlists are sorted by publication date, so uploading in episode order is what
     puts the series in the right order without anyone dragging rows.
+
+    One exception (the user's decision, 30.12.2026): My E-Z Wheels in English, Spanish and Russian goes before
+    everything else that waits. keep_order() puts the playlists right afterwards.
     """
     q = load(QUEUE, {})
-    return sorted(q, key=lambda k: (q[k]['num'], q[k]['lang'] != 'en'))
+    return sorted(q, key=lambda k: (not goes_first(q[k]), q[k]['num'], q[k]['lang'] != 'en'))
+
+
+def goes_first(entry):
+    return 67 <= entry['num'] <= 71 and entry['lang'] in ('en', 'es', 'ru')
 
 
 # ---------------------------------------------------------------- auth
@@ -561,34 +568,65 @@ def status(queue, state):
 
 
 def run(yt, queue, state, limit):
+    """Every video first, the subtitles after them.
+
+    A caption track costs 400 units of the 10,000 a day, more than the video and its playlist together, so one by one
+    it was the subtitles that decided how many videos went up. YouTube's own limit on uploads is another matter: when
+    that one is reached, the units left over go into subtitles.
+    """
     done = 0
-    for key in order():
-        if limit is not None and done >= limit:
-            break
-        if key not in queue:      # --only: a narrowed queue
-            continue
-        entry = queue[key]
-        st = state.setdefault(key, {})
+    keys = [k for k in order() if k in queue]      # --only: a narrowed queue
+    try:
         try:
-            if not st.get('videoId'):
-                print('  %s  (%.1f MB)' % (key, os.path.getsize(entry['file']) / 1048576))
-                st['videoId'] = upload_video(yt, entry, key)
-                save_state(state)
-                print('      video %s' % st['videoId'])
-                done += 1
-            if not st.get('caption'):
-                st['caption'] = upload_caption(yt, st['videoId'], key, entry['lang'])
-                save_state(state)
-            if not st.get('playlist'):
-                add_to_series(yt, st, entry)
-                save_state(state)
-            add_to_groups(yt, key, entry, st, state)
+            for key in keys:
+                entry = queue[key]
+                st = state.setdefault(key, {})
+                if not st.get('videoId'):
+                    if limit is not None and done >= limit:
+                        continue
+                    print('  %s  (%.1f MB)' % (key, os.path.getsize(entry['file']) / 1048576))
+                    st['videoId'] = upload_video(yt, entry, key)
+                    save_state(state)
+                    print('      video %s' % st['videoId'], flush=True)
+                    done += 1
+                if not st.get('playlist'):
+                    add_to_series(yt, st, entry)
+                    save_state(state)
+                add_to_groups(yt, key, entry, st, state)
         except QuotaOut as e:
+            if 'uploadLimitExceeded' not in str(e):
+                raise
             save_state(state)
-            print('\nDaily quota reached — stopping cleanly. %s' % str(e)[:160])
-            print('Run this again tomorrow; everything finished so far is recorded.')
-            return
+            print('\nYouTube takes no more videos today; subtitles go on.')
+        for key in keys:
+            st = state.get(key) or {}
+            if st.get('videoId') and not st.get('caption'):
+                st['caption'] = upload_caption(yt, st['videoId'], key, queue[key]['lang'])
+                save_state(state)
+                if st['caption']:
+                    print('  subtitles: %s' % key, flush=True)
+    except QuotaOut as e:
+        save_state(state)
+        print('\nDaily quota reached — stopping cleanly. %s' % str(e)[:160])
+        print('Run this again tomorrow; everything finished so far is recorded. %d video(s) this run.' % done)
+        return
     print('\nnothing left to do' if not done else '\n%d video(s) published this run' % done)
+
+
+LOCK = os.path.join(HERE, 'mp4', '.publish.lock')
+
+
+def only_one():
+    """Hold a lock for as long as this process lives: two runs at once would upload the same videos twice."""
+    import msvcrt
+    f = open(LOCK, 'a+')
+    try:
+        f.seek(0)
+        msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+    except OSError:
+        f.close()
+        sys.exit('Another publish.py is uploading right now; this one does nothing.')
+    return f
 
 
 def retired_ids(state):
@@ -913,6 +951,7 @@ def main(argv):
     if '--status' in argv and '--auth' not in argv and '--adopt' not in argv:
         return status(queue, state)
 
+    lock = only_one()                      # noqa: F841 - held until the process ends
     yt = service()
     if '--auth' in argv:
         me = call(yt.channels().list(part='snippet', mine=True))

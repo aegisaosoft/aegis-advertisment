@@ -1,0 +1,301 @@
+{
+ "demo": {
+  "carDescription": "Komfortabel sedan i mellomklassen",
+  "templateName": "Sommeren vår",
+  "sedan": "Sedan",
+  "suv": "SUV",
+  "sports": "Sportsbil",
+  "heroTitle": "Bilen din i Newark",
+  "heroText": "Book på nett på få minutter",
+  "n1": "Gratis levering",
+  "n1t": "Til flyplassen og til hotellet ditt",
+  "n2": "Nye biler",
+  "n2t": "Alle biler er fra 2024 eller nyere",
+  "n3": "Vi svarer",
+  "n3t": "På telefon, hver dag"
+ },
+ "films": {
+  "67": {
+   "title": "Din egen side på markedsplassen My E-Z Wheels",
+   "sub": "Velg adressen, trykk på én knapp, og nettstedet er åpent",
+   "lines": [
+    {
+     "text": "My E-Z Wheels er en markedsplass for bilutleie. Der får du din egen side, på din egen adresse, der kundene ser bilene dine og booker dem.",
+     "label": "En markedsplass, og din side på den"
+    },
+    {
+     "text": "I portalen åpner du «Selskap», og så «Innstillinger».",
+     "label": "Selskap · Innstillinger"
+    },
+    {
+     "text": "Finn «Selskap og domene». Skriv inn firmanavnet slik kundene skal se det.",
+     "label": "Selskap og domene"
+    },
+    {
+     "text": "Skriv så adressen til nettstedet: små bokstaver, tall og bindestreker. Velg med omhu. Når nettstedet er opprettet, er navnet og adressen låst.",
+     "label": "Adressen"
+    },
+    {
+     "text": "Trykk på «Opprett domene»."
+    },
+    {
+     "text": "Trinnene vises ett etter ett. Vent til de er ferdige. Det siste, sikkerhetssertifikatet, kan ta rundt to minutter.",
+     "label": "Vent på trinnene"
+    },
+    {
+     "text": "Når du ser «Aktiv», er nettstedet åpent. Klikk på lenken for å se på det.",
+     "label": "Nettstedet er åpent"
+    },
+    {
+     "text": "Slik ser det ut den første dagen: svart og gult, med standardtekstene.",
+     "label": "Den første dagen"
+    },
+    {
+     "text": "Hva koster det? Har du ditt eget bookingsystem, er My E-Z Wheels gratis, og bookingene går til systemet ditt. Bruker du vårt bookingsystem, betaler du oss en liten avtalt prosent av hver booking.",
+     "label": "Hva det koster"
+    },
+    {
+     "text": "Et nytt nettsted har ingen biler ennå. Du bestemmer hvilke som skal vises. Det ser vi på i neste episode.",
+     "label": "Neste: bilene dine"
+    }
+   ]
+  },
+  "68": {
+   "title": "Legg en bil ut på nettstedet ditt, eller ta den bort",
+   "sub": "Ett klikk på globusen: grønn er på nettstedet, grå er ikke",
+   "lines": [
+    {
+     "text": "En bil vises på nettstedet ditt bare når du vil det. Åpne «Alle kjøretøy», og se på globusen i hver rad.",
+     "label": "Alle kjøretøy"
+    },
+    {
+     "text": "Grønn: Bilen er på nettstedet, og kundene kan booke den.",
+     "label": "Grønn: på nettstedet"
+    },
+    {
+     "text": "Grå: Bilen er ikke på nettstedet.",
+     "label": "Grå: ikke på nettstedet"
+    },
+    {
+     "text": "Oransje: Den er slått på, men kundene ser den ikke ennå. Den mangler pris, eller den er ikke publisert. Hold musen over globusen, så ser du hva det er.",
+     "label": "Oransje: noe mangler"
+    },
+    {
+     "text": "For å legge en bil ut på nettstedet klikker du på den grå eller oransje globusen. Det er alt.",
+     "label": "Legg den ut"
+    },
+    {
+     "text": "Hvis bilen ikke har noen pris, blir du spurt om en dagspris. Skriv den inn, og trykk på «Angi pris og publiser».",
+     "label": "Det trengs en pris"
+    },
+    {
+     "text": "For å ta en bil bort fra nettstedet klikker du på den grønne globusen.",
+     "label": "Ta den bort"
+    },
+    {
+     "text": "Den blir grå, og kundene ser ikke bilen lenger. Selve bilen blir værende i listen din, med bookinger og bompenger."
+    },
+    {
+     "text": "Det samme finnes i menyen til raden: Høyreklikk, og velg «Skjul fra My E-Z Wheels».",
+     "label": "Radmenyen"
+    },
+    {
+     "text": "Og på kortet til bilen. To bokser må være krysset av: «Publiser annonse» og «Vis på My E-Z Wheels». Fjern krysset i den andre for å ta bilen bort. Trykk så på «Lagre kjøretøy».",
+     "label": "På kortet til bilen"
+    },
+    {
+     "text": "Prisene ligger på fanen «Priser»: per dag, uke og måned. Fyll ut minst én.",
+     "label": "Priser"
+    },
+    {
+     "text": "Og dette ser kundene: bildet, årsmodellen, byen, prisene og knappen «Book».",
+     "label": "På nettstedet"
+    },
+    {
+     "text": "Ser du ingen globuser i det hele tatt, er nettstedet ditt ikke opprettet ennå. Episode sekstisju viser hvordan.",
+     "label": "Ingen globuser?"
+    }
+   ]
+  },
+  "69": {
+   "title": "Slik booker en kunde en bil på nettstedet ditt",
+   "sub": "Fra søket til den signerte avtalen, og hva du ser i portalen",
+   "lines": [
+    {
+     "text": "La oss booke en bil slik kunden din gjør det. Kunden åpner nettstedet ditt og velger datoer, kategori og by.",
+     "label": "Finn en bil"
+    },
+    {
+     "text": "Under ligger bilene dine, med priser. Kunden trykker på «Book».",
+     "label": "Bilene dine"
+    },
+    {
+     "text": "Kalenderen viser de ledige dagene. Dager da bilen allerede er booket, er bleke og kan ikke velges.",
+     "label": "Datoene"
+    },
+    {
+     "text": "Så kommer tilleggene du tilbyr, for eksempel barnesete eller levering til flyplassen. Totalen endres med en gang.",
+     "label": "Tillegg og total"
+    },
+    {
+     "text": "«Complete booking»."
+    },
+    {
+     "text": "Nettstedet ber om en e-postadresse. En kunde som har konto, logger inn. En ny kunde registrerer seg, legger inn et kort og signerer avtalen din, alt på samme nettsted.",
+     "label": "Hvem som booker"
+    },
+    {
+     "text": "Stopper kunden halvveis, kommer det en lenke på e-post, og resten kan gjøres senere.",
+     "label": "Kan gjøres ferdig senere"
+    },
+    {
+     "text": "For kunden ligger alt under «My bookings». Der kan kunden endre returdatoen eller avbestille.",
+     "label": "My bookings"
+    },
+    {
+     "text": "Og du ser bookingen i portalen, under «Bookinger», sammen med alle de andre.",
+     "label": "I portalen din"
+    },
+    {
+     "text": "Har du et bookingsystem som er koblet til portalen, går bookingen dit.",
+     "label": "Bookingsystemet ditt"
+    }
+   ]
+  },
+  "70": {
+   "title": "Endre utseendet på nettstedet: farger, logo, bilde og tekster",
+   "sub": "Alt er på én side i portalen: «Design av nettbutikk»",
+   "lines": [
+    {
+     "text": "Dette er et nytt nettsted. La oss gi det firmaets egen logo, farger og bilde.",
+     "label": "Før"
+    },
+    {
+     "text": "I portalen åpner du «Selskap», og så «Design av nettbutikk».",
+     "label": "Selskap · Design av nettbutikk"
+    },
+    {
+     "text": "På den første fanen velger du hvordan bilene vises: etter modeller, etter biler, eller begge deler, og da bytter den besøkende selv.",
+     "label": "Slik vises bilene dine"
+    },
+    {
+     "text": "Åpne fanen «Design». Øverst er det fire farger. Hovedfargen er for knappene og prisene. Den siste er bakgrunnen på siden.",
+     "label": "Fire farger"
+    },
+    {
+     "text": "Klikk på en rute for å velge farge, eller skriv inn fargekoden. Hvis en tekst ville blitt vanskelig å lese på bakgrunnen din, gjør nettstedet den svart eller hvit av seg selv."
+    },
+    {
+     "text": "Så bildene. Trykk på «Last opp» ved siden av «Logo», og velg filen.",
+     "label": "Logo"
+    },
+    {
+     "text": "Banneret er det store bildet øverst på forsiden. Bakgrunnsbildet vises bak de andre sidene.",
+     "label": "Banner og bakgrunn"
+    },
+    {
+     "text": "Lenger ned fyller du ut e-post, telefon og adresse for kontakt. Kundene ser dem på siden «Contact».",
+     "label": "Kontakt"
+    },
+    {
+     "text": "Fanen «Innhold» er den store overskriften på forsiden og de korte tekstene under den. «Om» er siden om firmaet ditt.",
+     "label": "Tekstene dine"
+    },
+    {
+     "text": "«Vilkår» er for utleiereglene dine.",
+     "label": "Vilkår"
+    },
+    {
+     "text": "Og under «Språk» legger du til språkene på nettstedet. Skriv på ett språk: Resten oversettes når du lagrer.",
+     "label": "Språk"
+    },
+    {
+     "text": "Før du lagrer, trykker du på «Forhåndsvisning». Du ser ditt eget nettsted med det nye designet, på datamaskin eller telefon. Besøkende ser det ikke ennå.",
+     "label": "Forhåndsvisning"
+    },
+    {
+     "text": "Det siste trinnet er «Lagre». Før du trykker på den, endres ingenting på nettstedet.",
+     "label": "Lagre"
+    },
+    {
+     "text": "Og her er resultatet.",
+     "label": "Etter"
+    },
+    {
+     "text": "Ikke tid til å velge farger? Ta en ferdig mal: Det ser vi på i neste episode.",
+     "label": "Neste: maler"
+    }
+   ]
+  },
+  "71": {
+   "title": "Designmaler: nytt utseende på nettstedet ditt på ett minutt",
+   "sub": "Velg en by eller en bil, se forhåndsvisningen, trykk på «Bruk» og «Lagre»",
+   "lines": [
+    {
+     "text": "Du trenger ikke å velge farger selv. Under «Design av nettbutikk» åpner du fanen «Maler».",
+     "label": "Fanen «Maler»"
+    },
+    {
+     "text": "En mal er et bilde med farger som passer til. Det finnes byer i USA og Storbritannia, Norge med fjordene, veier og biler.",
+     "label": "Byer, veier og biler"
+    },
+    {
+     "text": "Med knappene øverst ser du bare ett land. Her er det Storbritannia.",
+     "label": "Etter land"
+    },
+    {
+     "text": "Under hver mal er det tre knapper: «Bruk», «Forhåndsvisning» og «Rediger».",
+     "label": "Tre knapper"
+    },
+    {
+     "text": "«Forhåndsvisning» viser ditt eget nettsted, med dine biler og dine tekster, i dette designet. Besøkende ser det ikke.",
+     "label": "Forhåndsvisning"
+    },
+    {
+     "text": "Trykk på «Telefon» for å se hvordan det blir på en telefon.",
+     "label": "På telefon"
+    },
+    {
+     "text": "Liker du det? Trykk på «Bruk». Hvis designet du har nå, ikke er blant malene, blir du spurt først: Fargene, banneret og bakgrunnen blir byttet ut.",
+     "label": "Bruk"
+    },
+    {
+     "text": "Vil du beholde det gamle designet, trykker du på «Avbryt», og så «Lagre gjeldende design som mal».",
+     "label": "Behold det gamle designet"
+    },
+    {
+     "text": "Malen er nå merket «Valgt». Trykk på «Lagre». Først da endres nettstedet ditt.",
+     "label": "Lagre"
+    },
+    {
+     "text": "Nettstedet har fått nye farger. Logoen, tekstene, kontaktinformasjonen og bilene er de samme som før.",
+     "label": "Det nye utseendet"
+    },
+    {
+     "text": "Dette er det samme nettstedet med malen London.",
+     "label": "London"
+    },
+    {
+     "text": "Og med den norske fjorden.",
+     "label": "Norsk fjord"
+    },
+    {
+     "text": "Du kan endre en mal. Trykk på «Rediger». Bildet øverst viser hver endring med en gang.",
+     "label": "Rediger en mal"
+    },
+    {
+     "text": "Under «Fargevalg» henter du fargene fra en hvilken som helst annen mal. Bildet blir værende. Her er Miami i fargene til San Francisco.",
+     "label": "Fargevalg"
+    },
+    {
+     "text": "Gi den ditt eget navn, og trykk på «Lagre som ny mal». «Lagre mal» ville i stedet endret denne, og bare for deg.",
+     "label": "Lagre som ny mal"
+    },
+    {
+     "text": "Malen din ligger sist i listen, merket «Min». Bare du ser den. Trykk på «Bruk» når du vil ha dette utseendet.",
+     "label": "Din egen mal"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "demo": {
+  "carDescription": "Qulay o'rta toifadagi sedan",
+  "templateName": "Bizning yoz",
+  "sedan": "Sedan",
+  "suv": "SUV",
+  "sports": "Sport",
+  "heroTitle": "Nyuarkdagi mashinangiz",
+  "heroText": "Bir necha daqiqada onlayn bron qiling",
+  "n1": "Bepul yetkazib berish",
+  "n1t": "Aeroportga va mehmonxonangizga",
+  "n2": "Yangi mashinalar",
+  "n2t": "Har bir mashina 2024-yilgi yoki undan yangi",
+  "n3": "Javob beramiz",
+  "n3t": "Telefon orqali, har kuni"
+ },
+ "films": {
+  "67": {
+   "title": "My E-Z Wheels marketpleysida o'z sahifangiz",
+   "sub": "Manzilni tanlang, bitta tugmani bosing, sayt ochiladi",
+   "lines": [
+    {
+     "text": "My E-Z Wheels — bu mashina ijarasi uchun marketpleys. U yerda o'z manzilingizda o'z sahifangiz bo'ladi. Mijozlar unda mashinalaringizni ko'radi va bron qiladi.",
+     "label": "Marketpleys va undagi sahifangiz"
+    },
+    {
+     "text": "Portalda «Kompaniya», keyin «Sozlamalar» bo'limini oching.",
+     "label": "Kompaniya · Sozlamalar"
+    },
+    {
+     "text": "«Kompaniya va domen» bo'limini toping. Kompaniyangiz nomini mijozlar qanday ko'rishi kerak bo'lsa, shunday yozing.",
+     "label": "Kompaniya va domen"
+    },
+    {
+     "text": "Keyin sayt manzilini yozing: kichik lotin harflari, raqamlar va chiziqcha. Uni o'ylab tanlang. Sayt yaratilgach, nom va manzilni o'zgartirib bo'lmaydi.",
+     "label": "Manzil"
+    },
+    {
+     "text": "«Domen yaratish» tugmasini bosing."
+    },
+    {
+     "text": "Bosqichlar birin-ketin ko'rsatiladi. Ular tugashini kuting. Oxirgisi, xavfsizlik sertifikati, ikki daqiqacha vaqt olishi mumkin.",
+     "label": "Bosqichlar tugashini kuting"
+    },
+    {
+     "text": "«Faol» yozuvi chiqdimi, demak sayt ochiq. Havolani bosib, uni ko'ring.",
+     "label": "Sayt ochiq"
+    },
+    {
+     "text": "Birinchi kuni u shunday ko'rinadi: qora va sariq, matnlari standart.",
+     "label": "Birinchi kun"
+    },
+    {
+     "text": "Bu qancha turadi? O'z bron tizimingiz bilan ishlasangiz, My E-Z Wheels bepul, bronlar esa sizning tizimingizga tushadi. Agar bizning bron tizimimizdan foydalansangiz, har bir brondan kelishilgan kichik foizni bizga to'laysiz.",
+     "label": "Bu qancha turadi"
+    },
+    {
+     "text": "Yangi saytda hali mashinalar yo'q. Unda qaysi mashinalar turishini o'zingiz hal qilasiz. Bu haqda keyingi qismda.",
+     "label": "Keyingisi: mashinalaringiz"
+    }
+   ]
+  },
+  "68": {
+   "title": "Mashinani saytingizga qo'yish yoki olib tashlash",
+   "sub": "Globusni bir marta bosing: yashil — saytda, kulrang — saytda emas",
+   "lines": [
+    {
+     "text": "Mashina saytingizda faqat siz xohlasangiz paydo bo'ladi. «Barcha avtomobillar» sahifasini oching va har bir qatordagi globus belgisiga qarang.",
+     "label": "Barcha avtomobillar"
+    },
+    {
+     "text": "Yashil: mashina saytda, mijozlar uni bron qila oladi.",
+     "label": "Yashil: saytda"
+    },
+    {
+     "text": "Kulrang: mashina saytda emas.",
+     "label": "Kulrang: saytda emas"
+    },
+    {
+     "text": "To'q sariq: mashina yoqilgan, lekin mijozlar uni hali ko'rmaydi. Yo narxi yo'q, yo e'lon qilinmagan. Sichqonchani globus ustiga olib boring, qaysi biri ekani yoziladi.",
+     "label": "To'q sariq: nimadir yetishmayapti"
+    },
+    {
+     "text": "Mashinani saytga qo'yish uchun uning kulrang yoki to'q sariq globusini bosing. Bo'ldi.",
+     "label": "Saytga qo'yish"
+    },
+    {
+     "text": "Agar mashinaning narxi bo'lmasa, sizdan kunlik narx so'raladi. Uni yozing va «Narx belgilash va e'lon qilish» tugmasini bosing.",
+     "label": "Narx kerak"
+    },
+    {
+     "text": "Mashinani saytdan olib tashlash uchun yashil globusni bosing.",
+     "label": "Saytdan olib tashlash"
+    },
+    {
+     "text": "U kulrang bo'ladi, mijozlar mashinani boshqa ko'rmaydi. Mashinaning o'zi esa bronlari va yo'l to'lovlari bilan ro'yxatingizda qoladi."
+    },
+    {
+     "text": "Xuddi shu amal qator menyusida ham bor: sichqonchaning o'ng tugmasini bosing va «My E-Z Wheels’dan yashirish» bandini tanlang.",
+     "label": "Qator menyusi"
+    },
+    {
+     "text": "Mashinaning o'z sahifasida ham bor. Ikkita katakcha belgilangan bo'lishi kerak: «E'lonni nashr etish» va «My E-Z Wheels’da ko‘rsatish». Mashinani olib tashlash uchun ikkinchisidan belgini oling. Keyin «Transportni saqlash» tugmasini bosing.",
+     "label": "Mashina sahifasida"
+    },
+    {
+     "text": "Narxlar «Narxlash» yorlig'ida: kunlik, haftalik va oylik. Kamida bittasini to'ldiring.",
+     "label": "Narxlash"
+    },
+    {
+     "text": "Mijozlar esa mana buni ko'radi: surat, yili, shahar, narxlar va «Book» tugmasi.",
+     "label": "Saytda"
+    },
+    {
+     "text": "Agar globuslar umuman ko'rinmasa, demak saytingiz hali yaratilmagan. Buni oltmish yettinchi qism ko'rsatadi.",
+     "label": "Globuslar yo'qmi?"
+    }
+   ]
+  },
+  "69": {
+   "title": "Mijoz saytingizda mashinani qanday bron qiladi",
+   "sub": "Qidiruvdan imzolangan shartnomagacha va portalda nimani ko'rasiz",
+   "lines": [
+    {
+     "text": "Keling, mashinani mijozingiz kabi bron qilib ko'ramiz. U saytingizni ochadi va sanalar, toifa va shaharni tanlaydi.",
+     "label": "Mashina topish"
+    },
+    {
+     "text": "Pastda mashinalaringiz narxlari bilan turadi. Mijoz «Book» tugmasini bosadi.",
+     "label": "Mashinalaringiz"
+    },
+    {
+     "text": "Taqvimda bo'sh kunlar ko'rinadi. Mashina allaqachon bron qilingan kunlar xira turadi, ularni tanlab bo'lmaydi.",
+     "label": "Sanalar"
+    },
+    {
+     "text": "Keyin siz taklif qiladigan qo'shimchalar, masalan bolalar o'rindig'i yoki aeroportga yetkazib berish. Umumiy summa darhol o'zgaradi.",
+     "label": "Qo'shimchalar va umumiy summa"
+    },
+    {
+     "text": "«Complete booking» tugmasi bosiladi."
+    },
+    {
+     "text": "Sayt email so'raydi. Hisobi bor mijoz tizimga kiradi. Yangi mijoz ro'yxatdan o'tadi, karta qo'shadi va shartnomangizni imzolaydi. Hammasi shu saytning o'zida.",
+     "label": "Kim bron qilyapti"
+    },
+    {
+     "text": "Agar yarim yo'lda to'xtab qolsa, emailiga havola keladi va keyinroq tugatishi mumkin.",
+     "label": "Keyinroq tugatish mumkin"
+    },
+    {
+     "text": "Mijoz uchun hamma narsa «My bookings» sahifasida. U yerda qaytarish sanasini o'zgartirishi yoki bronni bekor qilishi mumkin.",
+     "label": "My bookings"
+    },
+    {
+     "text": "Siz esa bronni portalda, «Bronlar» bo'limida, boshqa bronlar yonida ko'rasiz.",
+     "label": "Portalingizda"
+    },
+    {
+     "text": "Agar portalga ulangan bron tizimi bilan ishlasangiz, bron o'sha yerga tushadi.",
+     "label": "Bron tizimingiz"
+    }
+   ]
+  },
+  "70": {
+   "title": "Saytingiz ko'rinishi: ranglar, logotip, surat va matnlar",
+   "sub": "Hammasi portalning bitta sahifasida: «Do'kon dizayni»",
+   "lines": [
+    {
+     "text": "Bu yangi sayt. Keling, unga kompaniyaning o'z logotipi, ranglari va suratini qo'yamiz.",
+     "label": "Avval"
+    },
+    {
+     "text": "Portalda «Kompaniya», keyin «Do'kon dizayni» bo'limini oching.",
+     "label": "Kompaniya · Do'kon dizayni"
+    },
+    {
+     "text": "Birinchi yorliqda mashinalar qanday chiqishini tanlaysiz: modellar bo'yicha, avtomobillar bo'yicha yoki ikkalasi. Ikkalasi bo'lsa, tashrif buyuruvchi o'zi almashtiradi.",
+     "label": "Mashinalarni qanday ko'rsatish"
+    },
+    {
+     "text": "«Dizayn» yorlig'ini oching. Yuqorida to'rtta rang bor. Asosiy rang tugmalar va narxlar uchun. Oxirgisi — sahifa foni.",
+     "label": "To'rtta rang"
+    },
+    {
+     "text": "Rang tanlash uchun kvadratchani bosing yoki rang kodini yozing. Agar matn foningizda qiyin o'qiladigan bo'lsa, sayt uni o'zi qora yoki oq qiladi."
+    },
+    {
+     "text": "Endi rasmlar. «Logotip» yonidagi «Yuklash» tugmasini bosing va faylni tanlang.",
+     "label": "Logotip"
+    },
+    {
+     "text": "Banner — bosh sahifaning yuqorisidagi katta surat. Fon tasviri boshqa sahifalar ortida ko'rinadi.",
+     "label": "Banner va fon"
+    },
+    {
+     "text": "Pastroqda aloqa uchun email, telefon va manzilni to'ldiring. Mijozlar ularni «Contact» sahifasida ko'radi.",
+     "label": "Aloqa"
+    },
+    {
+     "text": "«Kontent» yorlig'ida bosh sahifadagi katta sarlavha va uning ostidagi qisqa yozuvlar turadi. «Biz haqimizda» — kompaniyangiz haqidagi sahifa.",
+     "label": "Matnlaringiz"
+    },
+    {
+     "text": "«Shartlar» — ijara qoidalaringiz uchun.",
+     "label": "Shartlar"
+    },
+    {
+     "text": "«Tillar» yorlig'ida esa sayt tillarini qo'shasiz. Bitta tilda yozing: qolganlari saqlaganingizda tarjima qilinadi.",
+     "label": "Tillar"
+    },
+    {
+     "text": "Saqlashdan oldin «Oldindan ko'rish» tugmasini bosing. O'z saytingizni yangi dizaynda, kompyuterda yoki telefonda qanday bo'lsa, shunday ko'rasiz. Tashrif buyuruvchilar buni hali ko'rmaydi.",
+     "label": "Oldindan ko'rish"
+    },
+    {
+     "text": "Oxirgi qadam — «Saqlash». Uni bosmaguningizcha saytda hech narsa o'zgarmaydi.",
+     "label": "Saqlash"
+    },
+    {
+     "text": "Mana natija.",
+     "label": "Keyin"
+    },
+    {
+     "text": "Rang tanlashga vaqt yo'qmi? Tayyor shablonni oling: bu haqda keyingi qismda.",
+     "label": "Keyingisi: shablonlar"
+    }
+   ]
+  },
+  "71": {
+   "title": "Dizayn shablonlari: bir daqiqada saytga yangi ko'rinish",
+   "sub": "Shahar yoki mashinani tanlang, ko'rib chiqing, «Qo'llash» va «Saqlash»ni bosing",
+   "lines": [
+    {
+     "text": "Ranglarni o'zingiz tanlashingiz shart emas. «Do'kon dizayni» bo'limida «Shablonlar» yorlig'ini oching.",
+     "label": "«Shablonlar» yorlig'i"
+    },
+    {
+     "text": "Shablon — bu surat va unga yaxshi mos keladigan ranglar. Amerika Qo'shma Shtatlari va Britaniya shaharlari, fyordlari bilan Norvegiya, yo'llar va mashinalar bor.",
+     "label": "Shaharlar, yo'llar va mashinalar"
+    },
+    {
+     "text": "Yuqoridagi tugmalar bilan faqat bitta mamlakatni ko'rasiz. Bu yerda Britaniya.",
+     "label": "Mamlakat bo‘yicha"
+    },
+    {
+     "text": "Har birining ostida uchta tugma bor: «Qo'llash», «Oldindan ko'rish» va «Tahrirlash».",
+     "label": "Uchta tugma"
+    },
+    {
+     "text": "«Oldindan ko'rish» o'z saytingizni, mashinalaringiz va matnlaringiz bilan, shu dizaynda ko'rsatadi. Tashrif buyuruvchilar buni ko'rmaydi.",
+     "label": "Oldindan ko'rish"
+    },
+    {
+     "text": "Telefonda qanday ko'rinishini bilish uchun «Telefon» tugmasini bosing.",
+     "label": "Telefonda"
+    },
+    {
+     "text": "Yoqdimi? «Qo'llash» tugmasini bosing. Agar hozirgi dizayningiz shablonlar orasida bo'lmasa, avval sizdan so'raladi: ranglar, banner va fon almashtiriladi.",
+     "label": "Qo'llash"
+    },
+    {
+     "text": "Eski dizaynni saqlab qolish uchun «Bekor qilish», keyin «Joriy dizaynni shablon sifatida saqlash» tugmasini bosing.",
+     "label": "Eski dizaynni saqlab qolish"
+    },
+    {
+     "text": "Endi shablonda «Tanlangan» belgisi bor. «Saqlash» tugmasini bosing. Saytingiz faqat shundan keyin o'zgaradi.",
+     "label": "Saqlash"
+    },
+    {
+     "text": "Sayt yangi ranglarda. Logotipingiz, matnlaringiz, aloqa ma'lumotlaringiz va mashinalaringiz avvalgidek.",
+     "label": "Yangi ko'rinish"
+    },
+    {
+     "text": "Bu o'sha saytning o'zi, London shabloni bilan.",
+     "label": "London"
+    },
+    {
+     "text": "Bu esa Norvegiya fyordi bilan.",
+     "label": "Norvegiya fyordi"
+    },
+    {
+     "text": "Shablonni o'zgartirish mumkin. «Tahrirlash» tugmasini bosing. Yuqoridagi rasm har bir o'zgarishni darhol ko'rsatadi.",
+     "label": "Shablonni tahrirlash"
+    },
+    {
+     "text": "«Ranglar gammasi» bo'limida istalgan boshqa shablonning ranglarini oling. Surat o'zgarmaydi. Mana, Mayami San-Fransisko ranglarida.",
+     "label": "Ranglar gammasi"
+    },
+    {
+     "text": "Unga o'zingiz nom bering va «Yangi shablon sifatida saqlash» tugmasini bosing. «Shablonni saqlash» esa shu shablonning o'zini o'zgartiradi, faqat siz uchun.",
+     "label": "Yangi shablon sifatida saqlash"
+    },
+    {
+     "text": "Shabloningiz ro'yxat oxirida, «Meniki» belgisi bilan turadi. Uni faqat siz ko'rasiz. Shu ko'rinish kerak bo'lganda «Qo'llash» tugmasini bosing.",
+     "label": "O'z shabloningiz"
+    }
+   ]
+  }
+ }
+}
