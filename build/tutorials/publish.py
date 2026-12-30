@@ -266,6 +266,13 @@ class QuotaOut(Exception):
     """The daily allowance is gone. Not an error in the work — just a full day."""
 
 
+def out_of_quota(body):
+    """A daily counter is spent. The one for uploads answers 429 rateLimitExceeded, like a mere hurry, and is told
+    apart by its text: "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day'"."""
+    return any(x in body for x in ('quotaExceeded', 'uploadLimitExceeded')) or (
+        'Quota exceeded for quota metric' in body and 'per day' in body)
+
+
 def call(request):
     """Run a request, retrying the transient failures and naming the terminal ones."""
     from googleapiclient.errors import HttpError
@@ -274,7 +281,7 @@ def call(request):
             return request.execute()
         except HttpError as e:
             body = (e.content or b'').decode('utf-8', 'replace')
-            if 'quotaExceeded' in body or 'uploadLimitExceeded' in body:
+            if out_of_quota(body):
                 raise QuotaOut(body[:300])
             # 5xx and rate limits are worth waiting out; everything else is a real fault.
             if e.resp.status in (500, 502, 503, 504) or 'rateLimitExceeded' in body:
@@ -357,7 +364,7 @@ def upload_video(yt, entry, key):
             status, response = request.next_chunk()
         except Exception as e:
             body_text = str(getattr(e, 'content', b'') or b'')
-            if 'quotaExceeded' in body_text or 'uploadLimitExceeded' in body_text:
+            if out_of_quota(body_text):
                 raise QuotaOut(body_text[:300])
             raise
         if status and int(status.progress() * 100) >= last + 25:
@@ -570,9 +577,10 @@ def status(queue, state):
 def run(yt, queue, state, limit):
     """Every video first, the subtitles after them.
 
-    A caption track costs 400 units of the 10,000 a day, more than the video and its playlist together, so one by one
-    it was the subtitles that decided how many videos went up. YouTube's own limit on uploads is another matter: when
-    that one is reached, the units left over go into subtitles.
+    Uploads have a counter of their own, 100 videos a day, and take nothing from the 10,000 units; a playlist entry
+    takes 50 of those and a caption track 400 (Google Cloud console, project aegis-rental, 30.12.2026). One by one it
+    was the subtitles that decided how many videos went up. Whichever counter runs out first, the subtitles are still
+    tried: with no units left the first of them stops the run.
     """
     done = 0
     keys = [k for k in order() if k in queue]      # --only: a narrowed queue
@@ -594,10 +602,8 @@ def run(yt, queue, state, limit):
                     save_state(state)
                 add_to_groups(yt, key, entry, st, state)
         except QuotaOut as e:
-            if 'uploadLimitExceeded' not in str(e):
-                raise
             save_state(state)
-            print('\nYouTube takes no more videos today; subtitles go on.')
+            print('\nNo more videos today, trying the subtitles. %s' % str(e)[:160])
         for key in keys:
             st = state.get(key) or {}
             if st.get('videoId') and not st.get('caption'):

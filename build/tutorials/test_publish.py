@@ -428,7 +428,7 @@ def test_subtitles_go_on_when_youtube_takes_no_more_videos(monkeypatch):
 
     def upload(log, k):
         if k == 'b':
-            raise publish.QuotaOut('uploadLimitExceeded')
+            raise publish.QuotaOut('quotaExceeded: Video Uploads per day')
         log.append('v' + k)
         return 'id' + k
     log, state = _run_with(monkeypatch, upload, lambda log, k: log.append('s' + k) or True)
@@ -443,7 +443,10 @@ def test_everything_stops_when_the_units_are_spent(monkeypatch):
             raise publish.QuotaOut('quotaExceeded')
         log.append('v' + k)
         return 'id' + k
-    log, state = _run_with(monkeypatch, upload, lambda log, k: log.append('s' + k) or True)
+
+    def caption(log, k):
+        raise publish.QuotaOut('quotaExceeded')
+    log, state = _run_with(monkeypatch, upload, caption)
     assert log == ['va'] and not state['a'].get('caption')
 
 
@@ -455,3 +458,11 @@ def test_a_second_run_does_not_start(monkeypatch, tmp_path):
     with pytest.raises(SystemExit):
         publish.only_one()
     held.close()
+
+
+def test_the_daily_upload_counter_is_told_apart_from_a_hurry():
+    import publish
+    day = "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com'"
+    assert publish.out_of_quota(day + ' rateLimitExceeded')
+    assert publish.out_of_quota('quotaExceeded')
+    assert not publish.out_of_quota("Quota exceeded for quota metric 'Queries' and limit 'Queries per minute' rateLimitExceeded")
