@@ -35,6 +35,7 @@ import series_x
 import series_y
 import series_z
 import series_aa
+import series_ab
 
 SERIES = [
     series_a.EP01, series_a.EP02,                   # find your way around, set the rules
@@ -68,6 +69,8 @@ SERIES = [
 
 SERIES += [series_aa.EP65, series_aa.EP66]        # new 24.12: voice commands, the car's own insurance
 
+SERIES += series_ab.EPISODES                       # new 29.12: the owner's site on My E-Z Wheels
+
 BY_NUM = dict((e.num, e) for e in SERIES)
 
 
@@ -95,13 +98,14 @@ def _load_translations():
         for num, t in mod.EPISODES.items():
             BY_NUM[num].translate(m.group(1), t['title'], t['sub'], t['lines'])
 
-    # Whole-language batches (24.12.2026 on): langs/<lang>_dec.json, the same shape.
+    # Whole-language batches (24.12.2026 on): langs/<lang>_dec.json and _ab.json (67-71, under "films"), the same shape.
     for fn in sorted(os.listdir(here)):
-        m = re.match(r'^([a-z]{2}(?:-[A-Za-z]+)?)_dec\.json$', fn)
+        m = re.match(r'^([a-z]{2}(?:-[A-Za-z]+)?)_(?:dec|ab)\.json$', fn)
         if not m:
             continue
         with io.open(os.path.join(here, fn), encoding='utf-8') as f:
-            for num, t in json.load(f).items():
+            batch = json.load(f)
+            for num, t in batch.get('films', batch).items():
                 if len(t.get('lines') or []) != len(BY_NUM[int(num)].beats):
                     print('%s: episode %s is not complete, left out' % (fn, num))
                     continue

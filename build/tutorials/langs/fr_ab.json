@@ -1,0 +1,302 @@
+{
+ "demo": {
+  "carDescription": "Berline confortable de taille moyenne",
+  "templateName": "Notre été",
+  "sedan": "Berline",
+  "suv": "SUV",
+  "sports": "Sportive",
+  "heroTitle": "Votre voiture à Newark",
+  "heroText": "Réservez en ligne en quelques minutes",
+  "n1": "Livraison gratuite",
+  "n1t": "À l'aéroport et à votre hôtel",
+  "n2": "Voitures récentes",
+  "n2t": "Toutes les voitures sont de 2024 ou plus récentes",
+  "n3": "Nous répondons",
+  "n3t": "Par téléphone, tous les jours"
+ },
+ "films": {
+  "67": {
+   "title": "Votre propre page sur la place de marché My E-Z Wheels",
+   "sub": "Choisissez l'adresse, cliquez sur un bouton, et le site est ouvert",
+   "lines": [
+    {
+     "text": "My E-Z Wheels est une place de marché pour la location de voitures. Vous y avez votre page, à votre adresse, où les clients voient vos voitures et les réservent.",
+     "label": "Une place de marché, et votre page"
+    },
+    {
+     "text": "Dans le portail, ouvrez Entreprise, puis Paramètres.",
+     "label": "Entreprise · Paramètres"
+    },
+    {
+     "text": "Trouvez Entreprise et domaine. Saisissez le nom de votre société, comme les clients doivent le voir.",
+     "label": "Entreprise et domaine"
+    },
+    {
+     "text": "Puis saisissez l'adresse du site : minuscules, chiffres et tirets. Choisissez-la bien. Une fois le site créé, le nom et l'adresse sont verrouillés.",
+     "label": "L'adresse"
+    },
+    {
+     "text": "Cliquez sur Créer le domaine."
+    },
+    {
+     "text": "Les étapes s'affichent l'une après l'autre. Attendez la fin. La dernière, le certificat de sécurité, peut prendre environ deux minutes.",
+     "label": "Attendez la fin des étapes"
+    },
+    {
+     "text": "Quand vous voyez Actif, le site est ouvert. Cliquez sur le lien pour le voir.",
+     "label": "Le site est ouvert"
+    },
+    {
+     "text": "Voici à quoi il ressemble le premier jour : noir et jaune, avec les textes standard.",
+     "label": "Le premier jour"
+    },
+    {
+     "text": "Combien ça coûte ? Avec votre propre système de réservation, My E-Z Wheels est gratuit, et les réservations y arrivent. Si vous utilisez notre système de réservation, vous nous versez un petit pourcentage convenu sur chaque réservation.",
+     "label": "Combien ça coûte"
+    },
+    {
+     "text": "Un nouveau site n'a pas encore de voitures. Vous décidez lesquelles y figurent : c'est le prochain épisode.",
+     "label": "Ensuite : vos voitures"
+    }
+   ]
+  },
+  "68": {
+   "title": "Mettre une voiture sur votre site, ou la retirer",
+   "sub": "Un clic sur le globe : vert, elle est sur le site ; gris, elle n'y est pas",
+   "lines": [
+    {
+     "text": "Une voiture n'apparaît sur votre site que si vous le décidez. Ouvrez Tous les Vehicules et regardez le globe de chaque ligne.",
+     "label": "Tous les Vehicules",
+     "say": "Une voiture n'apparaît sur votre site que si vous le décidez. Ouvrez Tous les Véhicules et regardez le globe de chaque ligne."
+    },
+    {
+     "text": "Vert : la voiture est sur le site, on peut la réserver.",
+     "label": "Vert : sur le site"
+    },
+    {
+     "text": "Gris : elle n'est pas sur le site.",
+     "label": "Gris : pas sur le site"
+    },
+    {
+     "text": "Orange : elle est activée, mais les clients ne la voient pas encore. Elle n'a pas de prix, ou n'est pas publiée. Passez la souris sur le globe, il vous dira pourquoi.",
+     "label": "Orange : il manque quelque chose"
+    },
+    {
+     "text": "Pour mettre une voiture sur le site, cliquez sur son globe gris ou orange. C'est tout.",
+     "label": "La mettre sur le site"
+    },
+    {
+     "text": "Si elle n'a pas de prix, un prix par jour vous est demandé. Saisissez-le et cliquez sur Définir le prix et publier.",
+     "label": "Il faut un prix"
+    },
+    {
+     "text": "Pour retirer une voiture du site, cliquez sur le globe vert.",
+     "label": "La retirer du site"
+    },
+    {
+     "text": "Il devient gris, et les clients ne voient plus la voiture. Elle reste dans votre liste, avec ses réservations et ses péages."
+    },
+    {
+     "text": "C'est aussi dans le menu de la ligne : faites un clic droit et choisissez Masquer de My E-Z Wheels.",
+     "label": "Le menu de la ligne"
+    },
+    {
+     "text": "Et c'est dans la fiche de la voiture. Deux cases doivent être cochées : Publier l'annonce, et Afficher sur My E-Z Wheels. Décochez la seconde pour retirer la voiture. Puis cliquez sur Enregistrer le Véhicule.",
+     "label": "Dans la fiche de la voiture"
+    },
+    {
+     "text": "Les prix sont dans l'onglet Tarification : par jour, par semaine et par mois. Indiquez-en au moins un.",
+     "label": "Tarification"
+    },
+    {
+     "text": "Et voici ce que voient les clients : la photo, l'année, la ville, les prix et le bouton Réserver.",
+     "label": "Sur le site"
+    },
+    {
+     "text": "Si vous ne voyez aucun globe, votre site n'est pas encore créé. L'épisode soixante-sept montre comment faire.",
+     "label": "Pas de globes ?"
+    }
+   ]
+  },
+  "69": {
+   "title": "Comment un client réserve une voiture sur votre site",
+   "sub": "De la recherche au contrat signé, et ce que vous voyez dans le portail",
+   "lines": [
+    {
+     "text": "Réservons une voiture comme le fait votre client. Il ouvre votre site et choisit les dates, la catégorie et la ville.",
+     "label": "Trouver une voiture"
+    },
+    {
+     "text": "En dessous, vos voitures, avec les prix. Le client clique sur Réserver.",
+     "label": "Vos voitures"
+    },
+    {
+     "text": "Le calendrier montre les jours libres. Les jours où la voiture est déjà réservée sont pâles et ne peuvent pas être choisis.",
+     "label": "Les dates"
+    },
+    {
+     "text": "Puis les options que vous proposez, comme un siège enfant ou la livraison à l'aéroport. Le total change aussitôt.",
+     "label": "Options et total"
+    },
+    {
+     "text": "Finaliser la réservation."
+    },
+    {
+     "text": "Le site demande un e-mail. Le client qui a un compte se connecte. Le nouveau client s'inscrit, ajoute une carte et signe votre contrat, le tout sur le même site.",
+     "label": "Qui réserve"
+    },
+    {
+     "text": "S'il s'arrête en route, il reçoit un lien par e-mail et peut finir plus tard.",
+     "label": "Il peut finir plus tard"
+    },
+    {
+     "text": "Pour le client, tout est dans Mes réservations. Il peut y changer la date de retour, ou annuler.",
+     "label": "Mes réservations"
+    },
+    {
+     "text": "Et vous voyez la réservation dans le portail, dans Réservations, avec toutes les autres.",
+     "label": "Dans votre portail"
+    },
+    {
+     "text": "Si vous avez un système de réservation connecté au portail, la réservation y arrive.",
+     "label": "Votre système de réservation"
+    }
+   ]
+  },
+  "70": {
+   "title": "Changer l'aspect de votre site : couleurs, logo, photo et textes",
+   "sub": "Tout est sur une seule page du portail : Conception de la vitrine",
+   "lines": [
+    {
+     "text": "Voici un nouveau site. Donnons-lui le logo, les couleurs et la photo de la société.",
+     "label": "Avant"
+    },
+    {
+     "text": "Dans le portail, ouvrez Entreprise, puis Conception de la vitrine.",
+     "label": "Entreprise · Conception de la vitrine"
+    },
+    {
+     "text": "Dans le premier onglet, vous choisissez comment les voitures sont présentées : par modèles, par voitures, ou les deux, au choix du visiteur.",
+     "label": "Comment montrer vos véhicules"
+    },
+    {
+     "text": "Ouvrez l'onglet Conception. En haut, il y a quatre couleurs. La couleur principale sert aux boutons et aux prix. La dernière est le fond de la page.",
+     "label": "Quatre couleurs"
+    },
+    {
+     "text": "Cliquez sur un carré pour choisir une couleur, ou saisissez son code. Si un texte est difficile à lire sur votre fond, le site le met lui-même en noir ou en blanc."
+    },
+    {
+     "text": "Ensuite, les images. Cliquez sur Téléverser à côté de Logo, et choisissez le fichier.",
+     "label": "Logo"
+    },
+    {
+     "text": "La bannière est la grande photo en haut de la page d'accueil. L'image d'arrière-plan se voit derrière les autres pages.",
+     "label": "Bannière et arrière-plan"
+    },
+    {
+     "text": "Plus bas, indiquez l'e-mail de contact, le téléphone et l'adresse. Les clients les voient sur la page Contact.",
+     "label": "Contact"
+    },
+    {
+     "text": "L'onglet Contenu, c'est le grand titre de la page d'accueil et les petits textes en dessous. À propos est la page sur votre société.",
+     "label": "Vos textes"
+    },
+    {
+     "text": "Conditions : vos règles de location.",
+     "label": "Conditions"
+    },
+    {
+     "text": "Et dans Langues, vous ajoutez les langues du site. Écrivez dans une langue : le reste est traduit à l'enregistrement.",
+     "label": "Langues"
+    },
+    {
+     "text": "Avant d'enregistrer, cliquez sur Aperçu. Vous voyez votre site avec le nouveau design, sur ordinateur ou téléphone. Les visiteurs ne le voient pas encore.",
+     "label": "Aperçu"
+    },
+    {
+     "text": "La dernière étape est Enregistrer. Avant ce clic, rien ne change sur le site.",
+     "label": "Enregistrer"
+    },
+    {
+     "text": "Et voici le résultat.",
+     "label": "Après"
+    },
+    {
+     "text": "Pas le temps de choisir des couleurs ? Prenez un modèle tout prêt : c'est le prochain épisode.",
+     "label": "Ensuite : les modèles"
+    }
+   ]
+  },
+  "71": {
+   "title": "Modèles de design : un nouveau look pour votre site",
+   "sub": "Choisissez une ville ou une voiture, regardez l'aperçu, cliquez sur Utiliser et Enregistrer",
+   "lines": [
+    {
+     "text": "Pas besoin de choisir les couleurs vous-même. Dans Conception de la vitrine, ouvrez l'onglet Modèles.",
+     "label": "L'onglet Modèles"
+    },
+    {
+     "text": "Un modèle est une photo avec des couleurs assorties. Il y a des villes des États-Unis et de Grande-Bretagne, la Norvège et ses fjords, des routes et des voitures.",
+     "label": "Villes, routes et voitures"
+    },
+    {
+     "text": "Avec les boutons du haut, vous ne voyez qu’un seul pays. Ici, la Grande-Bretagne.",
+     "label": "Par pays"
+    },
+    {
+     "text": "Sous chacun, il y a trois boutons : Utiliser, Aperçu et Modifier.",
+     "label": "Trois boutons"
+    },
+    {
+     "text": "Aperçu montre votre propre site, avec vos voitures et vos textes, dans ce design. Les visiteurs ne le voient pas.",
+     "label": "Aperçu"
+    },
+    {
+     "text": "Cliquez sur Téléphone pour voir le site sur un téléphone.",
+     "label": "Sur un téléphone"
+    },
+    {
+     "text": "Il vous plaît ? Cliquez sur Utiliser. Si votre design actuel n'est pas parmi les modèles, on vous demande d'abord : les couleurs, la bannière et l'arrière-plan seront remplacés.",
+     "label": "Utiliser"
+    },
+    {
+     "text": "Pour garder l'ancien design, cliquez sur Annuler, puis sur Enregistrer le design actuel comme modèle.",
+     "label": "Garder l'ancien design"
+    },
+    {
+     "text": "Le modèle est maintenant marqué Sélectionné. Cliquez sur Enregistrer. Votre site ne change qu'à ce moment-là.",
+     "label": "Enregistrer"
+    },
+    {
+     "text": "Le site a ses nouvelles couleurs. Votre logo, vos textes, vos contacts et vos voitures sont les mêmes qu'avant.",
+     "label": "Le nouveau look"
+    },
+    {
+     "text": "Voici le même site avec le modèle Londres.",
+     "label": "Londres"
+    },
+    {
+     "text": "Et avec le fjord norvégien.",
+     "label": "Fjord norvégien"
+    },
+    {
+     "text": "Vous pouvez changer un modèle. Cliquez sur Modifier. L'image en haut montre aussitôt chaque changement.",
+     "label": "Modifier un modèle"
+    },
+    {
+     "text": "Dans Palette de couleurs, prenez les couleurs d'un autre modèle. La photo reste. Ici, Miami aux couleurs de San Francisco.",
+     "label": "Palette de couleurs"
+    },
+    {
+     "text": "Donnez-lui un nom, et cliquez sur Enregistrer comme nouveau modèle. Enregistrer le modèle changerait celui-ci, et seulement pour vous.",
+     "label": "Enregistrer comme nouveau modèle"
+    },
+    {
+     "text": "Votre modèle est à la fin de la liste, marqué Personnel. Il n'est visible que par vous. Cliquez sur Utiliser quand vous voulez ce look.",
+     "label": "Votre propre modèle"
+    }
+   ]
+  }
+ }
+}

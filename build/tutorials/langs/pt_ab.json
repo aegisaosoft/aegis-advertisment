@@ -1,0 +1,302 @@
+{
+ "demo": {
+  "carDescription": "Sedã médio e confortável",
+  "templateName": "Nosso verão",
+  "sedan": "Sedã",
+  "suv": "SUV",
+  "sports": "Esportivo",
+  "heroTitle": "Seu carro em Newark",
+  "heroText": "Reserve online em minutos",
+  "n1": "Entrega grátis",
+  "n1t": "No aeroporto e no seu hotel",
+  "n2": "Carros novos",
+  "n2t": "Todos os carros são de 2024 ou mais novos",
+  "n3": "Nós atendemos",
+  "n3t": "Por telefone, todos os dias"
+ },
+ "films": {
+  "67": {
+   "title": "Sua própria página no marketplace My E-Z Wheels",
+   "sub": "Escolha o endereço, clique em um botão, e o site está aberto",
+   "lines": [
+    {
+     "text": "O My E-Z Wheels é um marketplace de aluguel de carros. Lá você tem sua própria página, no seu próprio endereço, onde os clientes veem seus carros e fazem a reserva.",
+     "label": "Um marketplace, e a sua página nele"
+    },
+    {
+     "text": "No portal, abra Empresa e depois Configurações.",
+     "label": "Empresa · Configurações"
+    },
+    {
+     "text": "Encontre Empresa e domínio. Digite o nome da sua empresa, como os clientes devem ver.",
+     "label": "Empresa e domínio"
+    },
+    {
+     "text": "Depois digite o endereço do site: letras minúsculas, números e hifens. Escolha com cuidado. Depois que o site é criado, o nome e o endereço ficam bloqueados.",
+     "label": "O endereço"
+    },
+    {
+     "text": "Clique em Criar domínio."
+    },
+    {
+     "text": "As etapas aparecem uma após a outra. Espere até terminarem. A última, o certificado de segurança, pode levar cerca de dois minutos.",
+     "label": "Espere as etapas"
+    },
+    {
+     "text": "Quando aparecer Ativo, o site está aberto. Clique no link para ver.",
+     "label": "O site está aberto"
+    },
+    {
+     "text": "É assim que ele fica no primeiro dia: preto e amarelo, com os textos padrão.",
+     "label": "O primeiro dia"
+    },
+    {
+     "text": "Quanto custa? Se você trabalha com seu próprio sistema de reservas, o My E-Z Wheels é grátis, e as reservas vão para o seu sistema. Se você usa o nosso sistema de reservas, você nos paga uma pequena porcentagem combinada de cada reserva.",
+     "label": "Quanto custa"
+    },
+    {
+     "text": "Um site novo ainda não tem carros. Você decide quais aparecem nele. Esse é o próximo episódio.",
+     "label": "A seguir: seus carros"
+    }
+   ]
+  },
+  "68": {
+   "title": "Coloque um carro no seu site, ou tire-o de lá",
+   "sub": "Um clique no globo: verde está no site, cinza não está",
+   "lines": [
+    {
+     "text": "Um carro só aparece no seu site quando você quer. Abra Todos os Veiculos e veja o globo em cada linha.",
+     "label": "Todos os Veiculos",
+     "say": "Um carro só aparece no seu site quando você quer. Abra Todos os Veículos e veja o globo em cada linha."
+    },
+    {
+     "text": "Verde: o carro está no site, e os clientes podem reservar.",
+     "label": "Verde: no site"
+    },
+    {
+     "text": "Cinza: o carro não está no site.",
+     "label": "Cinza: fora do site"
+    },
+    {
+     "text": "Laranja: está ativado, mas os clientes ainda não o veem. Ele não tem preço ou não está publicado. Passe o mouse sobre o globo, e ele mostra o motivo.",
+     "label": "Laranja: falta alguma coisa"
+    },
+    {
+     "text": "Para colocar um carro no site, clique no globo cinza ou laranja dele. Só isso.",
+     "label": "Colocar no site"
+    },
+    {
+     "text": "Se o carro não tem preço, o portal pede um preço por dia. Digite e clique em Definir preço e publicar.",
+     "label": "É preciso ter um preço"
+    },
+    {
+     "text": "Para tirar um carro do site, clique no globo verde.",
+     "label": "Tirar do site"
+    },
+    {
+     "text": "Ele fica cinza, e os clientes não veem mais o carro. O carro continua na sua lista, com suas reservas e seus pedágios."
+    },
+    {
+     "text": "O mesmo está no menu da linha: clique com o botão direito e escolha Ocultar do My E-Z Wheels.",
+     "label": "O menu da linha"
+    },
+    {
+     "text": "E está na ficha do carro. Duas caixas precisam estar marcadas: Publicar anúncio e Mostrar no My E-Z Wheels. Desmarque a segunda para tirar o carro. Depois clique em Salvar Veículo.",
+     "label": "Na ficha do carro"
+    },
+    {
+     "text": "Os preços estão na aba Preços: por dia, por semana e por mês. Preencha pelo menos um.",
+     "label": "Preços"
+    },
+    {
+     "text": "E é isto que os clientes veem: a foto, o ano, a cidade, os preços e o botão Reservar.",
+     "label": "No site"
+    },
+    {
+     "text": "Se você não vê nenhum globo, seu site ainda não foi criado. O episódio sessenta e sete mostra como fazer.",
+     "label": "Nenhum globo?"
+    }
+   ]
+  },
+  "69": {
+   "title": "Como um cliente reserva um carro no seu site",
+   "sub": "Da busca ao contrato assinado, e o que você vê no portal",
+   "lines": [
+    {
+     "text": "Vamos reservar um carro como o seu cliente faz. Ele abre o seu site e escolhe as datas, a categoria e a cidade.",
+     "label": "Encontrar um carro"
+    },
+    {
+     "text": "Abaixo estão seus carros, com os preços. O cliente clica em Reservar.",
+     "label": "Seus carros"
+    },
+    {
+     "text": "O calendário mostra os dias livres. Os dias em que o carro já está reservado ficam apagados e não podem ser escolhidos.",
+     "label": "As datas"
+    },
+    {
+     "text": "Depois, os extras que você oferece, como cadeirinha infantil ou entrega no aeroporto. O total muda na hora.",
+     "label": "Extras e total"
+    },
+    {
+     "text": "Concluir reserva."
+    },
+    {
+     "text": "O site pede um e-mail. Quem já tem conta entra nela. Quem é novo se cadastra, adiciona um cartão e assina o seu contrato, tudo no mesmo site.",
+     "label": "Quem está reservando"
+    },
+    {
+     "text": "Se o cliente parar no meio, recebe um link por e-mail e pode terminar depois.",
+     "label": "Dá para terminar depois"
+    },
+    {
+     "text": "Para o cliente, tudo fica em Minhas reservas. Lá ele pode mudar a data de devolução ou cancelar.",
+     "label": "Minhas reservas"
+    },
+    {
+     "text": "E você vê a reserva no portal, em Reservas, junto com todas as outras.",
+     "label": "No seu portal"
+    },
+    {
+     "text": "Se você trabalha com um sistema de reservas conectado ao portal, a reserva vai para lá.",
+     "label": "Seu sistema de reservas"
+    }
+   ]
+  },
+  "70": {
+   "title": "Mude o visual do seu site: cores, logotipo, foto e textos",
+   "sub": "Tudo fica em uma só página do portal: Design da Vitrine",
+   "lines": [
+    {
+     "text": "Este é um site novo. Vamos dar a ele o logotipo, as cores e a foto da empresa.",
+     "label": "Antes"
+    },
+    {
+     "text": "No portal, abra Empresa e depois Design da Vitrine.",
+     "label": "Empresa · Design da Vitrine"
+    },
+    {
+     "text": "Na primeira aba, você escolhe como os carros são listados: por modelos, por carros ou ambos, e aí o visitante alterna.",
+     "label": "Como mostrar seus veículos"
+    },
+    {
+     "text": "Abra a aba Design. No alto há quatro cores. A cor principal é a dos botões e dos preços. A última é o fundo da página.",
+     "label": "Quatro cores"
+    },
+    {
+     "text": "Clique em um quadrado para escolher uma cor, ou digite o código dela. Se um texto ficar difícil de ler no seu fundo, o próprio site o deixa preto ou branco."
+    },
+    {
+     "text": "Agora, as imagens. Clique em Enviar ao lado de Logotipo e escolha o arquivo.",
+     "label": "Logotipo"
+    },
+    {
+     "text": "O banner é a foto grande no alto da página principal. A imagem de fundo aparece atrás das outras páginas.",
+     "label": "Banner e fundo"
+    },
+    {
+     "text": "Mais abaixo, preencha o e-mail de contato, o telefone e o endereço. Os clientes os veem na página Contacto.",
+     "label": "Contacto"
+    },
+    {
+     "text": "A aba Conteúdo é o título grande da página principal e os textos curtos abaixo dele. Sobre é a página da sua empresa.",
+     "label": "Seus textos"
+    },
+    {
+     "text": "Termos é para as suas regras de aluguel.",
+     "label": "Termos"
+    },
+    {
+     "text": "E em Idiomas você adiciona os idiomas do site. Escreva em um idioma: o resto é traduzido quando você salva.",
+     "label": "Idiomas"
+    },
+    {
+     "text": "Antes de salvar, clique em Pré-visualização. Você vê o seu próprio site com o novo design, no computador ou no celular. Os visitantes ainda não o veem.",
+     "label": "Pré-visualização"
+    },
+    {
+     "text": "O último passo é Salvar. Enquanto você não clicar, nada muda no site.",
+     "label": "Salvar"
+    },
+    {
+     "text": "E aqui está o resultado.",
+     "label": "Depois"
+    },
+    {
+     "text": "Sem tempo para escolher cores? Use um modelo pronto: esse é o próximo episódio.",
+     "label": "A seguir: modelos"
+    }
+   ]
+  },
+  "71": {
+   "title": "Modelos de design: um novo visual para o seu site em um minuto",
+   "sub": "Escolha uma cidade ou um carro, veja a prévia, clique em Usar e Salvar",
+   "lines": [
+    {
+     "text": "Você não precisa escolher as cores por conta própria. Em Design da Vitrine, abra a aba Modelos.",
+     "label": "A aba Modelos"
+    },
+    {
+     "text": "Um modelo é uma foto com cores que combinam com ela. Há cidades dos Estados Unidos e da Grã-Bretanha, a Noruega com seus fiordes, estradas e carros.",
+     "label": "Cidades, estradas e carros"
+    },
+    {
+     "text": "Com os botões acima, você vê só um país. Aqui, a Grã-Bretanha.",
+     "label": "Por país"
+    },
+    {
+     "text": "Abaixo de cada um há três botões: Usar, Pré-visualização e Editar.",
+     "label": "Três botões"
+    },
+    {
+     "text": "Pré-visualização mostra o seu próprio site, com seus carros e seus textos, neste design. Os visitantes não o veem.",
+     "label": "Pré-visualização"
+    },
+    {
+     "text": "Clique em Celular para ver como fica no celular.",
+     "label": "No celular"
+    },
+    {
+     "text": "Gostou? Clique em Usar. Se o seu design atual não está entre os modelos, o portal pergunta antes: as cores, o banner e o fundo serão substituídos.",
+     "label": "Usar"
+    },
+    {
+     "text": "Para guardar o design antigo, clique em Cancelar e depois em Salvar o design atual como modelo.",
+     "label": "Guardar o design antigo"
+    },
+    {
+     "text": "O modelo agora está marcado como Selecionado. Clique em Salvar. Só então o seu site muda.",
+     "label": "Salvar"
+    },
+    {
+     "text": "O site está com as novas cores. Seu logotipo, seus textos, seus contatos e seus carros são os mesmos de antes.",
+     "label": "O novo visual"
+    },
+    {
+     "text": "Este é o mesmo site com o modelo Londres.",
+     "label": "Londres"
+    },
+    {
+     "text": "E com o fiorde norueguês.",
+     "label": "Fiorde norueguês"
+    },
+    {
+     "text": "Você pode mudar um modelo. Clique em Editar. A imagem no alto mostra cada mudança na hora.",
+     "label": "Editar um modelo"
+    },
+    {
+     "text": "Em Esquema de cores, use as cores de qualquer outro modelo. A foto fica. Aqui, Miami com as cores de São Francisco.",
+     "label": "Esquema de cores"
+    },
+    {
+     "text": "Dê a ele um nome e clique em Salvar como novo modelo. Já Salvar modelo mudaria este aqui, e só para você.",
+     "label": "Salvar como novo modelo"
+    },
+    {
+     "text": "Seu modelo está no fim da lista, marcado como Meu. Só você o vê. Clique em Usar sempre que quiser este visual.",
+     "label": "Seu próprio modelo"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "demo": {
+  "carDescription": "Konforlu orta boy sedan",
+  "templateName": "Yaz tasarımımız",
+  "sedan": "Sedan",
+  "suv": "SUV",
+  "sports": "Spor",
+  "heroTitle": "Newark'ta aracınız",
+  "heroText": "Dakikalar içinde online rezervasyon yapın",
+  "n1": "Ücretsiz teslimat",
+  "n1t": "Havalimanına ve otelinize",
+  "n2": "Yeni araçlar",
+  "n2t": "Her araç 2024 model ya da daha yeni",
+  "n3": "Yanıt veriyoruz",
+  "n3t": "Telefonla, her gün"
+ },
+ "films": {
+  "67": {
+   "title": "My E-Z Wheels pazaryerinde kendi sayfanız",
+   "sub": "Adresi seçin, bir düğmeye basın, siteniz açılsın",
+   "lines": [
+    {
+     "text": "My E-Z Wheels, araç kiralama için bir pazaryeridir. Orada kendi adresinizde kendi sayfanız olur; müşteriler araçlarınızı görür ve rezervasyon yapar.",
+     "label": "Bir pazaryeri ve oradaki sayfanız"
+    },
+    {
+     "text": "Portalda Şirket'i, sonra Ayarlar'ı açın.",
+     "label": "Şirket · Ayarlar"
+    },
+    {
+     "text": "Şirket ve Alan Adı'nı bulun. Şirketinizin adını, müşterilerin göreceği şekilde yazın.",
+     "label": "Şirket ve Alan Adı"
+    },
+    {
+     "text": "Sonra sitenin adresini yazın: küçük harfler, rakamlar ve kısa çizgi. Dikkatli seçin. Site oluşturulduktan sonra ad ve adres kilitlenir.",
+     "label": "Adres"
+    },
+    {
+     "text": "Alan adı oluştur'a basın."
+    },
+    {
+     "text": "Adımlar birbiri ardına gösterilir. Bitmelerini bekleyin. Sonuncusu, güvenlik sertifikası, yaklaşık iki dakika sürebilir.",
+     "label": "Adımları bekleyin"
+    },
+    {
+     "text": "Etkin yazısını görünce site açılmış demektir. Bakmak için bağlantıya tıklayın.",
+     "label": "Site açık"
+    },
+    {
+     "text": "İlk gün böyle görünür: siyah ve sarı, standart metinlerle.",
+     "label": "İlk gün"
+    },
+    {
+     "text": "Ücreti ne kadar? Kendi rezervasyon sisteminizle çalışıyorsanız My E-Z Wheels ücretsizdir ve rezervasyonlar sizin sisteminize gider. Bizim rezervasyon sistemimizi kullanırsanız, bize her rezervasyondan üzerinde anlaşılan küçük bir yüzde ödersiniz.",
+     "label": "Ücreti ne kadar"
+    },
+    {
+     "text": "Yeni sitede henüz araç yoktur. Hangi araçların görüneceğine siz karar verirsiniz. Bu da sonraki bölümde.",
+     "label": "Sırada: araçlarınız"
+    }
+   ]
+  },
+  "68": {
+   "title": "Bir aracı sitenize koyun ya da siteden kaldırın",
+   "sub": "Küreye tek tıklama: yeşil sitede, gri sitede değil",
+   "lines": [
+    {
+     "text": "Bir araç sitenizde yalnızca siz isterseniz görünür. Tum Araclar'ı açın ve her satırdaki küreye bakın.",
+     "label": "Tum Araclar",
+     "say": "Bir araç sitenizde yalnızca siz isterseniz görünür. Tüm Araçlar'ı açın ve her satırdaki küreye bakın."
+    },
+    {
+     "text": "Yeşil: araç sitede, müşteriler rezervasyon yapabilir.",
+     "label": "Yeşil: sitede"
+    },
+    {
+     "text": "Gri: araç sitede değil.",
+     "label": "Gri: sitede değil"
+    },
+    {
+     "text": "Turuncu: araç etkin, ama müşteriler onu hâlâ görmüyor. Fiyatı yok ya da yayınlanmamış. Fareyi kürenin üzerinde tutun, nedenini size söyler.",
+     "label": "Turuncu: bir şey eksik"
+    },
+    {
+     "text": "Bir aracı siteye koymak için gri ya da turuncu küresine tıklayın. Hepsi bu.",
+     "label": "Siteye koyun"
+    },
+    {
+     "text": "Aracın fiyatı yoksa sizden günlük fiyat istenir. Yazın ve Fiyatı belirle ve yayınla'ya basın.",
+     "label": "Fiyat gerekli"
+    },
+    {
+     "text": "Bir aracı siteden kaldırmak için yeşil küreye tıklayın.",
+     "label": "Siteden kaldırın"
+    },
+    {
+     "text": "Küre griye döner ve müşteriler aracı artık görmez. Araç, rezervasyonları ve geçiş ücretleriyle birlikte listenizde kalır."
+    },
+    {
+     "text": "Aynısı satırın menüsünde de var: sağ tıklayın ve My E-Z Wheels’tan gizle'yi seçin.",
+     "label": "Satır menüsü"
+    },
+    {
+     "text": "Aracın kartında da var. İki kutu işaretli olmalı: İlanı yayınla ve My E-Z Wheels’ta göster. Aracı kaldırmak için ikincisinin işaretini kaldırın. Sonra Aracı Kaydet'e basın.",
+     "label": "Aracın kartında"
+    },
+    {
+     "text": "Fiyatlar Fiyatlandırma sekmesindedir: günlük, haftalık ve aylık. En az birini doldurun.",
+     "label": "Fiyatlandırma"
+    },
+    {
+     "text": "Müşterilerin gördüğü de budur: resim, yıl, şehir, fiyatlar ve Book düğmesi.",
+     "label": "Sitede"
+    },
+    {
+     "text": "Küreleri hiç görmüyorsanız siteniz henüz oluşturulmamıştır. Nasıl yapılacağı altmış yedinci bölümde.",
+     "label": "Küre yok mu?"
+    }
+   ]
+  },
+  "69": {
+   "title": "Müşteri sitenizden nasıl araç rezervasyonu yapar",
+   "sub": "Aramadan imzalı sözleşmeye kadar ve sizin portalda gördükleriniz",
+   "lines": [
+    {
+     "text": "Müşterinizin yaptığı gibi bir araç rezervasyonu yapalım. Sitenizi açar; tarihleri, kategoriyi ve şehri seçer.",
+     "label": "Araç bulma"
+    },
+    {
+     "text": "Aşağıda araçlarınız ve fiyatları var. Müşteri Book'a basar.",
+     "label": "Araçlarınız"
+    },
+    {
+     "text": "Takvim boş günleri gösterir. Aracın dolu olduğu günler soluktur ve seçilemez.",
+     "label": "Tarihler"
+    },
+    {
+     "text": "Sonra sunduğunuz ekstralar gelir, örneğin çocuk koltuğu ya da havalimanına teslimat. Toplam hemen değişir.",
+     "label": "Ekstralar ve toplam"
+    },
+    {
+     "text": "Complete booking."
+    },
+    {
+     "text": "Site bir e-posta ister. Hesabı olan müşteri giriş yapar. Yeni müşteri kaydolur, kart ekler ve sözleşmenizi imzalar; hepsi aynı sitede.",
+     "label": "Kim rezervasyon yapıyor"
+    },
+    {
+     "text": "Yarıda bırakırsa e-postayla bir bağlantı alır ve sonra tamamlayabilir.",
+     "label": "Sonra tamamlayabilir"
+    },
+    {
+     "text": "Müşteri için her şey My bookings sayfasındadır. Orada dönüş tarihini değiştirebilir ya da iptal edebilir.",
+     "label": "My bookings"
+    },
+    {
+     "text": "Siz de rezervasyonu portalda, Rezervasyonlar'da, diğerlerinin yanında görürsünüz.",
+     "label": "Portalınızda"
+    },
+    {
+     "text": "Portala bağlı bir rezervasyon sistemiyle çalışıyorsanız rezervasyon oraya gider.",
+     "label": "Rezervasyon sisteminiz"
+    }
+   ]
+  },
+  "70": {
+   "title": "Sitenizin görünümünü değiştirin: renkler, logo, metinler",
+   "sub": "Her şey portalın tek bir sayfasında: Vitrin Tasarımı",
+   "lines": [
+    {
+     "text": "Bu yeni bir site. Ona şirketin kendi logosunu, renklerini ve fotoğrafını verelim.",
+     "label": "Önce"
+    },
+    {
+     "text": "Portalda Şirket'i, sonra Vitrin Tasarımı'nı açın.",
+     "label": "Şirket · Vitrin Tasarımı"
+    },
+    {
+     "text": "İlk sekmede araçların nasıl listeleneceğini seçersiniz: modellere göre, araçlara göre ya da her ikisi; o zaman ziyaretçi geçiş yapar.",
+     "label": "Araçlarınız nasıl gösterilsin"
+    },
+    {
+     "text": "Tasarım sekmesini açın. Üstte dört renk var. Ana renk düğmeler ve fiyatlar içindir. Sonuncusu sayfanın arka planıdır.",
+     "label": "Dört renk"
+    },
+    {
+     "text": "Renk seçmek için bir kareye tıklayın ya da kodunu yazın. Bir metin arka planınızda zor okunacaksa site onu kendisi siyah ya da beyaz yapar."
+    },
+    {
+     "text": "Sırada resimler var. Logo'nun yanındaki Yükle'ye basın ve dosyayı seçin.",
+     "label": "Logo"
+    },
+    {
+     "text": "Banner, ana sayfanın üstündeki büyük fotoğraftır. Arka plan görseli diğer sayfaların arkasında görünür.",
+     "label": "Banner ve arka plan"
+    },
+    {
+     "text": "Daha aşağıda iletişim e-postasını, telefonu ve adresi doldurun. Müşteriler bunları Contact sayfasında görür.",
+     "label": "Contact"
+    },
+    {
+     "text": "İçerik sekmesi, ana sayfadaki büyük başlık ve altındaki kısa notlardır. Hakkında, şirketinizi anlatan sayfadır.",
+     "label": "Metinleriniz"
+    },
+    {
+     "text": "Koşullar, kiralama kurallarınız içindir.",
+     "label": "Koşullar"
+    },
+    {
+     "text": "Diller'de sitenin dillerini eklersiniz. Tek dilde yazın: kaydettiğinizde gerisi çevrilir.",
+     "label": "Diller"
+    },
+    {
+     "text": "Kaydetmeden önce Önizleme'ye basın. Kendi sitenizi yeni tasarımla, bilgisayarda ya da telefonda görürsünüz. Ziyaretçiler henüz görmez.",
+     "label": "Önizleme"
+    },
+    {
+     "text": "Son adım Kaydet. Siz basana kadar sitede hiçbir şey değişmez.",
+     "label": "Kaydet"
+    },
+    {
+     "text": "İşte sonuç.",
+     "label": "Sonra"
+    },
+    {
+     "text": "Renk seçecek vaktiniz yok mu? Hazır bir şablon alın: o da sonraki bölümde.",
+     "label": "Sırada: şablonlar"
+    }
+   ]
+  },
+  "71": {
+   "title": "Tasarım şablonları: siteniz için bir dakikada yeni görünüm",
+   "sub": "Bir şehir ya da araç seçin, önizlemeye bakın, Kullan'a ve Kaydet'e basın",
+   "lines": [
+    {
+     "text": "Renkleri kendiniz seçmek zorunda değilsiniz. Vitrin Tasarımı'nda Şablonlar sekmesini açın.",
+     "label": "Şablonlar sekmesi"
+    },
+    {
+     "text": "Şablon, bir fotoğraf ve ona yakışan renklerdir. Amerika Birleşik Devletleri ve Britanya şehirleri, fiyortlarıyla Norveç, yollar ve araçlar var.",
+     "label": "Şehirler, yollar ve araçlar"
+    },
+    {
+     "text": "Yukarıdaki düğmelerle yalnızca bir ülkeyi görürsünüz. Burada Britanya.",
+     "label": "Ülkeye göre"
+    },
+    {
+     "text": "Her birinin altında üç düğme var: Kullan, Önizleme ve Düzenle.",
+     "label": "Üç düğme"
+    },
+    {
+     "text": "Önizleme kendi sitenizi, araçlarınız ve metinlerinizle, bu tasarımda gösterir. Ziyaretçiler bunu görmez.",
+     "label": "Önizleme"
+    },
+    {
+     "text": "Telefonda nasıl göründüğüne bakmak için Telefon'a basın.",
+     "label": "Telefonda"
+    },
+    {
+     "text": "Beğendiniz mi? Kullan'a basın. Şu anki tasarımınız şablonlar arasında yoksa önce size sorulur: renkler, banner ve arka plan değiştirilecektir.",
+     "label": "Kullan"
+    },
+    {
+     "text": "Eski tasarımı saklamak için İptal'e, sonra Mevcut tasarımı şablon olarak kaydet'e basın.",
+     "label": "Eski tasarımı saklayın"
+    },
+    {
+     "text": "Şablon artık Seçili olarak işaretli. Kaydet'e basın. Siteniz ancak o zaman değişir.",
+     "label": "Kaydet"
+    },
+    {
+     "text": "Site yeni renklerinde. Logonuz, metinleriniz, iletişim bilgileriniz ve araçlarınız eskisi gibi.",
+     "label": "Yeni görünüm"
+    },
+    {
+     "text": "Bu, aynı site, Londra şablonuyla.",
+     "label": "Londra"
+    },
+    {
+     "text": "Bu da Norveç fiyorduyla.",
+     "label": "Norveç Fiyordu"
+    },
+    {
+     "text": "Şablonu değiştirebilirsiniz. Düzenle'ye basın. Üstteki resim her değişikliği hemen gösterir.",
+     "label": "Şablonu düzenleyin"
+    },
+    {
+     "text": "Renk şeması'nda başka herhangi bir şablonun renklerini alın. Fotoğraf kalır. Burada Miami, San Francisco'nun renklerinde.",
+     "label": "Renk şeması"
+    },
+    {
+     "text": "Ona kendi adınızı verin ve Yeni şablon olarak kaydet'e basın. Şablonu kaydet ise bu şablonu değiştirirdi, o da yalnızca sizin için.",
+     "label": "Yeni şablon olarak kaydet"
+    },
+    {
+     "text": "Şablonunuz listenin sonunda, Benim işaretiyle durur. Onu yalnızca siz görürsünüz. Bu görünümü istediğinizde Kullan'a basın.",
+     "label": "Kendi şablonunuz"
+    }
+   ]
+  }
+ }
+}

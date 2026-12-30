@@ -53,6 +53,7 @@ same image.
 | `capture-payments.js` | Episodes 36-40: photographs one admin card per frame (Who collects payments, Distribution Settings, the fee cards) from a Chrome started with `--remote-debugging-port=9223` in which an administrator has signed in on dev. **Read-only by construction**: every non-GET API request is aborted, so pressing "Pay per plate" for the picture saves nothing. |
 | `compose_card.py` | Lays a captured card on a plain 3200x2000 frame and prints where it landed; the boxes go to `shots/_pay_boxes.json`, which `series_m.py` turns into per-language rings. |
 | `api-cards.js` | Episodes 41-45: the Partner API code frames — each catalog function's curl and response from `api/catalog.prod.json` (the API's own `GET /api/partner/v1/functions`), plus two snippets of ours, with the lines to point at highlighted and measured into `shots/_api_boxes.json`; and the public Swagger UI. One picture per frame serves both languages. |
+| `capture-storefront.js` | Episodes 67-71 (`series_ab.py`): the owner's page on My E-Z Wheels. The real owner-web and myezwheels builds with every request answered in the script, so no sign-in, no customer data, nothing saved. Its header says which builds and folders it needs. Boxes go to `shots/_sf_boxes.json`; texts of the other 16 languages, the made-up company's own words included, are in `langs/<lang>_ab.json`. |
 
 ## Writing an episode
 
@@ -142,6 +143,10 @@ in `publish.py`): `Get Started` holds episodes 34-35 in each language. `python p
 --create-playlists` creates the ones that do not exist yet (ids land in `mp4/playlists.json`)
 and puts every already-uploaded member into them; a normal run adds new members as they go up. The numbering is the running order:
 1 to 8 is a first week, 9 to 14 is the money, 15 to 21 is everything else.
+
+`python publish.py` uploads every waiting video first and the subtitles after them: a caption track costs 400 of the
+10,000 daily units, more than the video and its playlist entry. A lock (`mp4/.publish.lock`) keeps a second run from
+uploading the same films.
 
 ### Partner episodes
 

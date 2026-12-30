@@ -1,0 +1,301 @@
+{
+ "demo": {
+  "carDescription": "Comoda berlina di medie dimensioni",
+  "templateName": "La nostra estate",
+  "sedan": "Berlina",
+  "suv": "SUV",
+  "sports": "Sportiva",
+  "heroTitle": "La tua auto a Newark",
+  "heroText": "Prenota online in pochi minuti",
+  "n1": "Consegna gratuita",
+  "n1t": "In aeroporto e al tuo hotel",
+  "n2": "Auto nuove",
+  "n2t": "Tutte le auto sono del 2024 o più recenti",
+  "n3": "Rispondiamo",
+  "n3t": "Al telefono, ogni giorno"
+ },
+ "films": {
+  "67": {
+   "title": "La Sua pagina sul marketplace My E-Z Wheels",
+   "sub": "Scelga l'indirizzo, prema un pulsante, e il sito è aperto",
+   "lines": [
+    {
+     "text": "My E-Z Wheels è un marketplace per il noleggio auto. Lì ha una pagina tutta Sua, al Suo indirizzo, dove i clienti vedono le Sue auto e le prenotano.",
+     "label": "Un marketplace, e la Sua pagina"
+    },
+    {
+     "text": "Nel portale, apra Azienda, poi Impostazioni.",
+     "label": "Azienda · Impostazioni"
+    },
+    {
+     "text": "Trovi Azienda e dominio. Scriva il nome della Sua azienda, come devono vederlo i clienti.",
+     "label": "Azienda e dominio"
+    },
+    {
+     "text": "Poi scriva l'indirizzo del sito: lettere minuscole, cifre e trattini. Lo scelga con cura. Una volta creato il sito, nome e indirizzo sono bloccati.",
+     "label": "L'indirizzo"
+    },
+    {
+     "text": "Prema Crea dominio."
+    },
+    {
+     "text": "I passaggi compaiono uno dopo l'altro. Aspetti che finiscano. L'ultimo, il certificato di sicurezza, può richiedere circa due minuti.",
+     "label": "Aspetti la fine dei passaggi"
+    },
+    {
+     "text": "Quando vede Attivo, il sito è aperto. Faccia clic sul link per vederlo.",
+     "label": "Il sito è aperto"
+    },
+    {
+     "text": "Ecco come appare il primo giorno: nero e giallo, con i testi standard.",
+     "label": "Il primo giorno"
+    },
+    {
+     "text": "Quanto costa? Se lavora con un Suo sistema di prenotazione, My E-Z Wheels è gratis e le prenotazioni arrivano nel Suo sistema. Se usa il nostro sistema di prenotazione, ci paga una piccola percentuale concordata su ogni prenotazione.",
+     "label": "Quanto costa"
+    },
+    {
+     "text": "Un sito nuovo non ha ancora auto. È Lei a decidere quali compaiono. Lo vediamo nel prossimo episodio.",
+     "label": "Poi: le Sue auto"
+    }
+   ]
+  },
+  "68": {
+   "title": "Mettere un'auto sul Suo sito, o toglierla",
+   "sub": "Un clic sul globo: verde è sul sito, grigio no",
+   "lines": [
+    {
+     "text": "Un'auto compare sul Suo sito solo quando lo decide Lei. Apra Tutti i veicoli e guardi il globo in ogni riga.",
+     "label": "Tutti i veicoli"
+    },
+    {
+     "text": "Verde: l'auto è sul sito e i clienti possono prenotarla.",
+     "label": "Verde: sul sito"
+    },
+    {
+     "text": "Grigio: l'auto non è sul sito.",
+     "label": "Grigio: non sul sito"
+    },
+    {
+     "text": "Arancione: è attivata, ma i clienti ancora non la vedono. Non ha un prezzo, oppure non è pubblicata. Passi il mouse sul globo e saprà il motivo.",
+     "label": "Arancione: manca qualcosa"
+    },
+    {
+     "text": "Per mettere un'auto sul sito, faccia clic sul suo globo grigio o arancione. Tutto qui.",
+     "label": "Metterla sul sito"
+    },
+    {
+     "text": "Se l'auto non ha un prezzo, Le viene chiesto il prezzo al giorno. Lo scriva e prema Imposta prezzo e pubblica.",
+     "label": "Serve un prezzo"
+    },
+    {
+     "text": "Per togliere un'auto dal sito, faccia clic sul globo verde.",
+     "label": "Toglierla dal sito"
+    },
+    {
+     "text": "Diventa grigio e i clienti non vedono più l'auto. L'auto resta nel Suo elenco, con le sue prenotazioni e i suoi pedaggi."
+    },
+    {
+     "text": "Lo stesso è nel menu della riga: faccia clic con il tasto destro e scelga Nascondi da My E-Z Wheels.",
+     "label": "Il menu della riga"
+    },
+    {
+     "text": "Ed è nella scheda dell'auto. Devono essere spuntate due caselle: Pubblica annuncio e Mostra su My E-Z Wheels. Per togliere l'auto, tolga la spunta alla seconda. Poi prema Salva veicolo.",
+     "label": "Nella scheda dell'auto"
+    },
+    {
+     "text": "I prezzi sono nella scheda Prezzi: al giorno, alla settimana e al mese. Ne inserisca almeno uno.",
+     "label": "Prezzi"
+    },
+    {
+     "text": "Ed ecco che cosa vedono i clienti: la foto, l'anno, la città, i prezzi e il pulsante Prenota.",
+     "label": "Sul sito"
+    },
+    {
+     "text": "Se non vede nessun globo, il Suo sito non è ancora stato creato. L'episodio sessantasette spiega come fare.",
+     "label": "Nessun globo?"
+    }
+   ]
+  },
+  "69": {
+   "title": "Come un cliente prenota un'auto sul Suo sito",
+   "sub": "Dalla ricerca al contratto firmato, e che cosa vede Lei nel portale",
+   "lines": [
+    {
+     "text": "Prenotiamo un'auto come fa il Suo cliente. Apre il Suo sito e sceglie le date, la categoria e la città.",
+     "label": "Trovare un'auto"
+    },
+    {
+     "text": "Sotto ci sono le Sue auto, con i prezzi. Il cliente preme Prenota.",
+     "label": "Le Sue auto"
+    },
+    {
+     "text": "Il calendario mostra i giorni liberi. I giorni in cui l'auto è già prenotata sono sbiaditi e non si possono scegliere.",
+     "label": "Le date"
+    },
+    {
+     "text": "Poi gli extra che offre, come un seggiolino per bambini o la consegna in aeroporto. Il totale cambia subito.",
+     "label": "Extra e totale"
+    },
+    {
+     "text": "Completa la prenotazione."
+    },
+    {
+     "text": "Il sito chiede un'e-mail. Chi ha già un account accede. Chi è nuovo si registra, aggiunge una carta e firma il Suo contratto, tutto sullo stesso sito.",
+     "label": "Chi prenota"
+    },
+    {
+     "text": "Se si ferma a metà, riceve un link per e-mail e può finire più tardi.",
+     "label": "Può finire più tardi"
+    },
+    {
+     "text": "Per il cliente è tutto in Le mie prenotazioni. Lì può cambiare la data di restituzione o annullare.",
+     "label": "Le mie prenotazioni"
+    },
+    {
+     "text": "E Lei vede la prenotazione nel portale, in Prenotazioni, accanto a tutte le altre.",
+     "label": "Nel Suo portale"
+    },
+    {
+     "text": "Se lavora con un sistema di prenotazione collegato al portale, la prenotazione arriva lì.",
+     "label": "Il Suo sistema di prenotazione"
+    }
+   ]
+  },
+  "70": {
+   "title": "Cambiare l'aspetto del Suo sito: colori, logo, foto e testi",
+   "sub": "È tutto in una sola pagina del portale: Design della vetrina",
+   "lines": [
+    {
+     "text": "Questo è un sito nuovo. Diamogli il logo, i colori e la foto dell'azienda.",
+     "label": "Prima"
+    },
+    {
+     "text": "Nel portale, apra Azienda, poi Design della vetrina.",
+     "label": "Azienda · Design della vetrina"
+    },
+    {
+     "text": "Nella prima scheda sceglie come elencare le auto: per modelli, per auto o entrambi, e allora sceglie il visitatore.",
+     "label": "Come mostrare i veicoli"
+    },
+    {
+     "text": "Apra la scheda Design. In alto ci sono quattro colori. Il colore principale è per i pulsanti e i prezzi. L'ultimo è lo sfondo della pagina.",
+     "label": "Quattro colori"
+    },
+    {
+     "text": "Faccia clic su un quadrato per scegliere un colore, o ne scriva il codice. Se un testo si legge male sul Suo sfondo, il sito lo rende da solo nero o bianco."
+    },
+    {
+     "text": "Ora le immagini. Prema Carica accanto a Logo e scelga il file.",
+     "label": "Logo"
+    },
+    {
+     "text": "Il banner è la grande foto in cima alla pagina principale. L'immagine di sfondo si vede dietro le altre pagine.",
+     "label": "Banner e sfondo"
+    },
+    {
+     "text": "Più in basso, inserisca l'e-mail di contatto, il telefono e l'indirizzo. I clienti li vedono nella pagina Contatti.",
+     "label": "Contatti"
+    },
+    {
+     "text": "La scheda Contenuti è il titolo grande della pagina principale, con i brevi testi sotto. Chi siamo è la pagina sulla Sua azienda.",
+     "label": "I Suoi testi"
+    },
+    {
+     "text": "Termini è per le Sue regole di noleggio.",
+     "label": "Termini"
+    },
+    {
+     "text": "E in Lingue aggiunge le lingue del sito. Scriva in una lingua: il resto viene tradotto quando salva.",
+     "label": "Lingue"
+    },
+    {
+     "text": "Prima di salvare, prema Anteprima. Vede il Suo sito con il nuovo design, su un computer o su un telefono. I visitatori non lo vedono ancora.",
+     "label": "Anteprima"
+    },
+    {
+     "text": "L'ultimo passo è Salva. Finché non lo preme, sul sito non cambia nulla.",
+     "label": "Salva"
+    },
+    {
+     "text": "Ed ecco il risultato.",
+     "label": "Dopo"
+    },
+    {
+     "text": "Non ha tempo di scegliere i colori? Prenda un modello già pronto: lo vediamo nel prossimo episodio.",
+     "label": "Poi: i modelli"
+    }
+   ]
+  },
+  "71": {
+   "title": "Modelli di design: un nuovo look per il Suo sito in un minuto",
+   "sub": "Scelga una città o un'auto, guardi l'anteprima, prema Usa e Salva",
+   "lines": [
+    {
+     "text": "I colori non deve per forza sceglierli Lei. In Design della vetrina, apra la scheda Modelli.",
+     "label": "La scheda Modelli"
+    },
+    {
+     "text": "Un modello è una foto con colori che le stanno bene. Ci sono città degli Stati Uniti e della Gran Bretagna, la Norvegia con i suoi fiordi, strade e auto.",
+     "label": "Città, strade e auto"
+    },
+    {
+     "text": "Con i pulsanti in alto vede un solo Paese. Qui, la Gran Bretagna.",
+     "label": "Per Paese"
+    },
+    {
+     "text": "Sotto ognuno ci sono tre pulsanti: Usa, Anteprima e Modifica.",
+     "label": "Tre pulsanti"
+    },
+    {
+     "text": "Anteprima mostra il Suo sito, con le Sue auto e i Suoi testi, in questo design. I visitatori non lo vedono.",
+     "label": "Anteprima"
+    },
+    {
+     "text": "Prema Telefono per vedere come appare su un telefono.",
+     "label": "Su un telefono"
+    },
+    {
+     "text": "Le piace? Prema Usa. Se il Suo design attuale non è tra i modelli, prima Le viene chiesto: i colori, il banner e lo sfondo saranno sostituiti.",
+     "label": "Usa"
+    },
+    {
+     "text": "Per conservare il vecchio design, prema Annulla e poi Salva il design attuale come modello.",
+     "label": "Conservare il vecchio design"
+    },
+    {
+     "text": "Ora il modello è segnato come Selezionato. Prema Salva. Solo allora il Suo sito cambia.",
+     "label": "Salva"
+    },
+    {
+     "text": "Il sito ha i nuovi colori. Il logo, i testi, i contatti e le auto sono gli stessi di prima.",
+     "label": "Il nuovo look"
+    },
+    {
+     "text": "Questo è lo stesso sito con il modello Londra.",
+     "label": "Londra"
+    },
+    {
+     "text": "E con il fiordo norvegese.",
+     "label": "Fiordo norvegese"
+    },
+    {
+     "text": "Può cambiare un modello. Prema Modifica. L'immagine in alto mostra subito ogni cambiamento.",
+     "label": "Modificare un modello"
+    },
+    {
+     "text": "In Combinazione di colori, prenda i colori di un altro modello. La foto resta. Qui, Miami con i colori di San Francisco.",
+     "label": "Combinazione di colori"
+    },
+    {
+     "text": "Gli dia un nome e prema Salva come nuovo modello. Salva modello cambierebbe invece questo, e solo per Lei.",
+     "label": "Salva come nuovo modello"
+    },
+    {
+     "text": "Il Suo modello è in fondo all'elenco, con la scritta Mio. Lo vede solo Lei. Prema Usa ogni volta che vuole questo look.",
+     "label": "Il Suo modello"
+    }
+   ]
+  }
+ }
+}

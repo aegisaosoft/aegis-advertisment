@@ -401,3 +401,57 @@ def test_only_keeps_the_named_episodes():
     import publish
     q = {'myeztoll-tutorial-59-x-hy': 1, 'myeztoll-tutorial-63-add-driver-en': 2, 'myeztoll-tutorial-64-hq-own-keys-es': 3}
     assert publish.only(q, ['-63-', '-64-']) == {'myeztoll-tutorial-63-add-driver-en': 2, 'myeztoll-tutorial-64-hq-own-keys-es': 3}
+
+
+def _run_with(monkeypatch, upload, caption):
+    import publish
+    queue = {k: {'num': n, 'lang': 'en', 'file': __file__} for n, k in enumerate(('a', 'b', 'c'), 1)}
+    log, state = [], {}
+    monkeypatch.setattr(publish, 'order', lambda: list(queue))
+    monkeypatch.setattr(publish, 'save_state', lambda s: None)
+    monkeypatch.setattr(publish, 'add_to_groups', lambda *a: None)
+    monkeypatch.setattr(publish, 'add_to_series', lambda yt, st, e: st.update(playlist=True))
+    monkeypatch.setattr(publish, 'upload_video', lambda yt, e, key: upload(log, key))
+    monkeypatch.setattr(publish, 'upload_caption', lambda yt, vid, key, lang: caption(log, key))
+    publish.run(None, queue, state, None)
+    return log, state
+
+
+def test_every_video_goes_up_before_the_first_subtitles(monkeypatch):
+    log, state = _run_with(monkeypatch, lambda log, k: log.append('v' + k) or 'id' + k, lambda log, k: log.append('s' + k) or True)
+    assert log == ['va', 'vb', 'vc', 'sa', 'sb', 'sc']
+    assert all(st['caption'] and st['playlist'] for st in state.values())
+
+
+def test_subtitles_go_on_when_youtube_takes_no_more_videos(monkeypatch):
+    import publish
+
+    def upload(log, k):
+        if k == 'b':
+            raise publish.QuotaOut('uploadLimitExceeded')
+        log.append('v' + k)
+        return 'id' + k
+    log, state = _run_with(monkeypatch, upload, lambda log, k: log.append('s' + k) or True)
+    assert log == ['va', 'sa'] and not state['b'].get('videoId')
+
+
+def test_everything_stops_when_the_units_are_spent(monkeypatch):
+    import publish
+
+    def upload(log, k):
+        if k == 'b':
+            raise publish.QuotaOut('quotaExceeded')
+        log.append('v' + k)
+        return 'id' + k
+    log, state = _run_with(monkeypatch, upload, lambda log, k: log.append('s' + k) or True)
+    assert log == ['va'] and not state['a'].get('caption')
+
+
+def test_a_second_run_does_not_start(monkeypatch, tmp_path):
+    import publish
+    import pytest
+    monkeypatch.setattr(publish, 'LOCK', str(tmp_path / 'lock'))
+    held = publish.only_one()
+    with pytest.raises(SystemExit):
+        publish.only_one()
+    held.close()
